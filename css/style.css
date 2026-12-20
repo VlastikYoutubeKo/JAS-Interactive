@@ -557,6 +557,12 @@ a:hover { text-decoration: underline; }
   color: var(--ink-2);
 }
 .card li:first-child { border-top: 0; padding-top: 0; }
+.card p {
+  font-size: 17px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--ink-2);
+}
 
 .statement {
   max-width: 16em;
