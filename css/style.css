@@ -565,6 +565,13 @@ a:hover { text-decoration: underline; }
 }
 .card p + ul { margin-top: 18px; }
 
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 24px;
+}
+
 .extras {
   max-width: 46em;
   margin: 48px auto 0;
