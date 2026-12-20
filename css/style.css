@@ -565,6 +565,16 @@ a:hover { text-decoration: underline; }
 }
 .card p + ul { margin-top: 18px; }
 
+.extras {
+  max-width: 46em;
+  margin: 48px auto 0;
+  font-size: 19px;
+  line-height: 1.42;
+  letter-spacing: -0.015em;
+  color: var(--ink-2);
+  text-align: center;
+}
+
 .statement {
   max-width: 16em;
   margin: 0 auto;
