@@ -307,6 +307,12 @@ a:hover { text-decoration: underline; }
   gap: 20px;
 }
 
+.tiles-three { grid-template-columns: repeat(3, 1fr); }
+.tiles-three .tile-body { padding: 28px 26px 30px; }
+.tiles-three .tile-body h3 { font-size: 40px; }
+.tiles-three .tile-text { font-size: 17px; }
+.tiles-three .numeral { font-size: 150px; }
+
 .tile {
   display: flex;
   flex-direction: column;
