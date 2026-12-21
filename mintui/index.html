@@ -35,7 +35,8 @@
         <a href="#apps">Built-in apps</a>
         <a href="#look">Look</a>
         <a href="#status">Status</a>
-        <a href="#preview">Preview</a>
+        <a href="#rom">Custom ROM</a>
+        <a href="#preview">Beta 1</a>
       </nav>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
         <span></span><span></span>
@@ -50,9 +51,10 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <img class="wordmark reveal" src="../assets/wordmark-mintui-black.png?v=3" width="220" height="57" alt="MintUI">
-        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>In development &middot; 4.4 &ldquo;Vltava&rdquo;</p>
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Paused &middot; 5.0 beta 1 &ldquo;Vltava&rdquo;</p>
         <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">mintUI for Android.<br><span class="dim">The MintDE look, on your tablet.</span></h1>
         <p class="lede reveal">MintDE can&rsquo;t run on phone or tablet hardware. mintUI brings its look and feel to Android as ordinary apps, in three parts so far.</p>
+        <p class="lede reveal"><strong>Development of the launcher is paused after 5.0 beta 1.</strong> The work moves to a custom Android ROM that builds these apps into the system.</p>
         <div class="cta reveal">
           <a class="btn btn-primary" href="#launcher">See the launcher</a>
           <a class="link-arrow" href="../mintos27/">Read about MintOS 27</a>
@@ -238,7 +240,36 @@
     <!-- ============ STATUS ============ -->
     <section class="section section-dark" aria-label="Status">
       <div class="wrap">
-        <p class="statement reveal">Still in development. <span class="dim">Now running on a tablet, and still being tested.</span></p>
+        <p class="statement reveal">Paused after beta 1. <span class="dim">Next: a custom ROM with these apps built in.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ CUSTOM ROM ============ -->
+    <section class="section section-alt" id="rom" aria-labelledby="rom-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">What comes next</p>
+          <h2 class="h2" id="rom-title">From a launcher to a custom ROM.</h2>
+          <p class="lede">A launcher is an ordinary app. It can&rsquo;t own the status bar, the notifications, the lock screen or the system settings. A custom ROM can, so the mintUI apps move into the system itself.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>The launcher</h3>
+            <p>Development is paused after 5.0 beta 1. The beta stays available for testing, and no new builds are planned for now.</p>
+          </article>
+          <article class="card reveal">
+            <h3>The custom ROM</h3>
+            <p>An Android system with the mintUI apps and look built in. The device, the base and the name are not chosen yet.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Feedback still helps</h3>
+            <p>What works and what breaks in beta 1 goes straight into the ROM.</p>
+            <div class="card-links">
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/issues">Open an issue on GitHub</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -250,8 +281,8 @@
         </header>
 
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Stage</dt><dd>In development</dd></div>
-          <div class="spec-row"><dt>Version</dt><dd>4.4 &ldquo;Vltava&rdquo;, build 12</dd></div>
+          <div class="spec-row"><dt>Stage</dt><dd>Paused after 5.0 beta 1, for a custom ROM</dd></div>
+          <div class="spec-row"><dt>Version</dt><dd>5.0 beta 1 &ldquo;Vltava&rdquo;, build 16. The last stable line is 4.4, build 12.</dd></div>
           <div class="spec-row"><dt>Android</dt><dd>Runs on Android 5 and up. Built against Android 14 (SDK 34).</dd></div>
           <div class="spec-row"><dt>Aimed at</dt><dd>Mainly the Redmi Pad Pro, and other Android phones and tablets</dd></div>
           <div class="spec-row"><dt>Checked so far</dt><dd>The build passes, and the launcher has been run on a tablet. Wider testing is still to come.</dd></div>
@@ -276,8 +307,8 @@
         <header class="section-head reveal">
           <img class="product-logo reveal" src="../assets/logo-mintui5.png?v=3" width="256" height="256" alt="The UI 5 logo, a squircle with the number 5 over a teal wave.">
           <p class="eyebrow">mintUI 5.0</p>
-          <h2 class="h2" id="mintui-5-title">Alpha 3 is out for testing.</h2>
-          <p class="lede">The newest build is mintUI 5.0 alpha 3, build 15. It is a preview for testing, not a stable release, and it is not recommended for general use.</p>
+          <h2 class="h2" id="mintui-5-title">Beta 1 is the last build for now.</h2>
+          <p class="lede">The newest build is mintUI 5.0 beta 1 &ldquo;Vltava&rdquo;, build 16. It is a test build, not a stable release, and it is not recommended for general use. Development pauses after it.</p>
         </header>
 
         <div class="shots reveal">
@@ -300,6 +331,16 @@
         </div>
 
         <div class="cards">
+          <article class="card reveal">
+            <h3>New in beta 1</h3>
+            <ul>
+              <li>The island: a new notification shows for a few seconds, then the newest live activity, such as music, a download or a timer, with a progress bar</li>
+              <li>Tap the island for a card with the music controls, or Open and Dismiss for a notification</li>
+              <li>Vltava, a river landscape wallpaper. The UI 5 waves wallpaper stays the default</li>
+              <li>The codename Vltava, shared with MintOS 27</li>
+            </ul>
+          </article>
+
           <article class="card reveal">
             <h3>Launcher and windows</h3>
             <ul>
@@ -329,7 +370,7 @@
           </article>
         </div>
 
-        <p class="extras reveal">Not yet tested on a device: replies and live notifications. On Xiaomi tablets, notifications also need Autostart for mintUI. Alpha 2 added the Calculator, Notes, Files, Calendar, Music and Weather apps, and the control panel. Still planned: a reworked app suite, system back, home and recents gestures, and more wallpapers.</p>
+        <p class="extras reveal">Not yet tested on a device: the island card, the music card, the Vltava wallpaper on screen, replies and live notifications. On Xiaomi tablets, notifications also need Autostart for mintUI. Alpha 3 brought the full-screen apps, the widget panel, live blur, the shade and the new icons. Alpha 2 added the Calculator, Notes, Files, Calendar, Music and Weather apps, and the control panel. Still planned: a reworked app suite, system back, home and recents gestures, and more wallpapers.</p>
       </div>
     </section>
 
@@ -337,19 +378,19 @@
     <section class="section section-alt" id="preview" aria-labelledby="preview-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Preview builds</p>
-          <h2 class="h2" id="preview-title">Try the preview.</h2>
-          <p class="lede">Preview builds are for testing. They are not recommended for general use. Feedback is welcome.</p>
+          <p class="eyebrow">Test builds</p>
+          <h2 class="h2" id="preview-title">Try beta 1.</h2>
+          <p class="lede">Test builds are not recommended for general use. Feedback is welcome, and it carries over to the custom ROM.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
-            <h3>mintUI 5.0 alpha 3</h3>
-            <p>The newest preview, build 15. About 5.9 MB. Later previews install over this one.</p>
+            <h3>mintUI 5.0 beta 1</h3>
+            <p>The last build before the pause, build 16. It installs over earlier mintUI builds and keeps your settings.</p>
             <div class="card-links">
-              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/download/preview/mintui-5.0-alpha-3.apk">Download the APK</a>
-              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/download/preview/mintui-5.0-alpha-2.apk">Alpha 2, to roll back</a>
-              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/tag/preview">Release page</a>
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/download/v5.0-beta-1/mintui-5.0-beta-1.apk">Download the APK</a>
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/tag/v5.0-beta-1">Beta 1 release page</a>
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/tag/preview">Alpha 3, to roll back</a>
             </div>
           </article>
 
@@ -367,7 +408,7 @@
           </article>
         </div>
 
-        <p class="extras reveal">Install it on an Android tablet. Android may warn about apps from outside the Play Store. Newer previews reach the launcher through Settings, under Software Update, on the Preview channel.</p>
+        <p class="extras reveal">Install it on an Android tablet. Android may warn about apps from outside the Play Store. Each build has its own release page on GitHub.</p>
       </div>
     </section>
   </main>

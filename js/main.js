@@ -82,7 +82,7 @@
       state: 'In progress',
       goal: 'Boot the image into the MintDE 6.0 session, a Qt Quick shell on KWin.',
       check: 'The image boots into the MintDE session. The desktop matches the design target. The MintOS menu’s Restart and Shut Down work. A Wayland app, such as foot, opens in a KWin window.',
-      note: 'The shell’s apps are checked in CI on a virtual display. The desktop itself has not been checked in a virtual machine yet.'
+      note: 'Checked in a virtual machine, with the new files copied into a running image: the menu bar, Spotlight, the Launchpad, clicks on the Dock, Settings, and the boot and login screens. An image built with all of it has not been booted from the start yet.'
     },
     {
       name: 'MintOS apps',
@@ -90,7 +90,7 @@
       state: 'In progress',
       goal: 'Build the MintOS apps in Qt Quick, and the menu bar, on the new shell.',
       check: 'Each Dock app launches and does its main task. The top bar shows the focused app’s menus. Windows have MintOS title bars.',
-      note: 'Settings, Files, Firefox and the Terminal are in the image, and every window has a MintOS title bar. The other MintOS apps are planned.'
+      note: 'Settings, Files, Firefox and the Terminal are in the image. The top bar shows the focused app’s name and menus, and every window has a MintOS title bar. The other MintOS apps are planned and stay hidden until they exist.'
     },
     {
       name: 'Polish',
@@ -141,7 +141,7 @@
       state: 'Probíhá',
       goal: 'Spustit relaci MintDE 6.0, shell v Qt Quick na KWin.',
       check: 'Obraz se spustí do relace MintDE. Desktop odpovídá cílovému obrazu. Restartovat a Vypnout v systémovém menu fungují. Aplikace pro Wayland, například foot, se otevře v okně KWin.',
-      note: 'Aplikace shellu jsou ověřeny v CI na virtuálním displeji, jako běžný uživatel. Samotný desktop zatím nebyl ověřen ve virtuálním stroji.'
+      note: 'Ověřeno ve virtuálním stroji, s novými soubory nakopírovanými do běžícího obrazu: lišta menu, Spotlight, Launchpad, kliky na Dok, Nastavení a spouštěcí a přihlašovací obrazovka. Obraz sestavený se vším tímto zatím nebyl spuštěn od začátku.'
     },
     {
       name: 'Aplikace MintOS',
@@ -149,7 +149,7 @@
       state: 'Probíhá',
       goal: 'Postavit aplikace MintOS v Qt Quick a lištu menu na novém shellu.',
       check: 'Každá aplikace z doku se spustí a splní svůj hlavní úkol. Horní lišta ukazuje menu aktivní aplikace. Okna mají titulkové lišty MintOS.',
-      note: 'V obrazu jsou Nastavení, Soubory, Firefox a Terminál a každé okno má titulkovou lištu MintOS. Ostatní aplikace MintOS jsou naplánované.'
+      note: 'V obrazu jsou Nastavení, Soubory, Firefox a Terminál. Horní lišta ukazuje název a nabídky aktivní aplikace a každé okno má titulkovou lištu MintOS. Ostatní aplikace MintOS jsou naplánované a zůstávají skryté, dokud neexistují.'
     },
     {
       name: 'Vyladění',

@@ -85,15 +85,15 @@
         <div class="cards reveal">
           <article class="card">
             <h3>The menu bar</h3>
-            <p>The focused app’s own menus, or its name and a Window menu. The status pill and the clock sit on the right.</p>
+            <p>The focused app’s name, with File, View and Window menus that act through KWin. The magnifier opens Spotlight, and the clock sits on the right.</p>
           </article>
           <article class="card">
             <h3>The Dock</h3>
-            <p>A dark glass strip along the bottom, with white app icons. Firefox fills the browser tile until Chrome or Chromium is installed.</p>
+            <p>A dark glass strip along the bottom. It shows only apps that are installed, plus an Apps tile for the Launchpad.</p>
           </article>
           <article class="card">
             <h3>The windows</h3>
-            <p>KWin draws each title bar from a MintOS theme: traffic lights on the left, a centred title and a soft shadow, in dark and light.</p>
+            <p>KWin draws each title bar from a MintOS theme: a centred title, a soft shadow, and the buttons on the right, in dark and light.</p>
           </article>
         </div>
       </div>
@@ -198,8 +198,11 @@
           <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>Displays is corrected: it lists only the mode in use. Switching the resolution never worked, so the earlier result was wrong.</dd></div>
           <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>MintDE 6.0 replaces the port: a shell in Qt Quick on KWin, following the design target. A CI preview renders the desktop for comparison with the target.</dd></div>
           <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>Files, Settings and Firefox are in the Dock, the Terminal uses MintOS colours, and every window has a MintOS title bar. Checked in CI on a virtual display, as a normal user.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>A menu bar with the focused app’s name and menus, Spotlight (Meta+Space) and the Launchpad (Meta+A). The Dock shows only installed apps. Restart, Shut Down and Log Out ask first. Checked in a virtual machine, with these files copied into a running image.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>Settings is organised like GNOME Settings, with clock options for the top bar, automatic time and a Keyboard page. Checked in a virtual machine: every page opens, and the clock options change the top bar at once.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>A MintOS boot screen and login screen. Checked in a virtual machine: both draw like the concept, a wrong password says so, and a test account logs in to its own desktop.</dd></div>
         </dl>
-        <p class="caption reveal">Not checked yet: MintDE 6.0 in a virtual machine, the desktop against the design target, the MintOS menu’s Restart and Shut Down, Dock clicks, and Files listing /home.</p>
+        <p class="caption reveal">Not checked yet: an image built with all of this and booted from the start, the boot screen during a real boot, and the desktop against the design target.</p>
       </div>
     </section>
 
@@ -218,6 +221,7 @@
             <ul>
               <li>MintDE 6.0, a shell in Qt Quick, run by Quickshell</li>
               <li>KWin manages the windows, with MintOS title bars</li>
+              <li>A menu bar, Spotlight and the Launchpad</li>
               <li>Settings, Files, Firefox and the Terminal are in the image, in a MintOS look</li>
               <li>More MintOS apps in Qt Quick are planned</li>
             </ul>
@@ -230,7 +234,7 @@
               <li>systemd-boot for UEFI boot</li>
               <li>NetworkManager for networking</li>
               <li>Mesa, libdrm and libinput for graphics and input</li>
-              <li>greetd, which starts the session</li>
+              <li>greetd, which starts the MintOS login screen</li>
               <li>pacman for packages, and ext4 on installed systems</li>
             </ul>
           </article>
@@ -270,7 +274,7 @@
           <div class="spec-row"><dt>Desktop</dt><dd>MintDE 6.0, a Qt Quick shell on KWin</dd></div>
           <div class="spec-row"><dt>Look</dt><dd>Light and dark, following the design target. The apps switch with it.</dd></div>
           <div class="spec-row"><dt>Apps</dt><dd>Settings, Files, Firefox and the Terminal in the image. More are planned.</dd></div>
-          <div class="spec-row"><dt>Login</dt><dd>greetd. The live image logs the user mintos in automatically.</dd></div>
+          <div class="spec-row"><dt>Login</dt><dd>A MintOS login screen on greetd. The live image logs the user mintos in automatically.</dd></div>
           <div class="spec-row"><dt>Installer</dt><dd>archinstall, with a MintOS profile</dd></div>
           <div class="spec-row"><dt>Filesystem</dt><dd>ext4 on installed systems</dd></div>
           <div class="spec-row"><dt>Updates</dt><dd>pacman, from a MintOS package repository</dd></div>
@@ -298,6 +302,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=9"></script>
+  <script src="../js/main.js?v=10"></script>
 </body>
 </html>

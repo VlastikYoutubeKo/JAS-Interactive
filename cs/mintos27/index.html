@@ -75,15 +75,15 @@
         <div class="cards reveal">
           <article class="card">
             <h3>Horní lišta</h3>
-            <p>Menu aktivní aplikace, nebo její název a menu Okno. Vpravo stavová pilulka a hodiny.</p>
+            <p>Název aktivní aplikace s nabídkami Soubor, Zobrazení a Okno, které pracují přes KWin. Lupa otevře Spotlight, vpravo jsou hodiny.</p>
           </article>
           <article class="card">
             <h3>Dok</h3>
-            <p>Tmavý skleněný pruh dole, s bílými ikonami aplikací. Firefox vyplňuje dlaždici prohlížeče, dokud se nenainstaluje Chrome nebo Chromium.</p>
+            <p>Tmavý skleněný pruh dole. Ukazuje jen nainstalované aplikace a dlaždici Aplikace pro Launchpad.</p>
           </article>
           <article class="card">
             <h3>Okna</h3>
-            <p>KWin kreslí titulkovou lištu každého okna podle motivu MintOS: semafor vlevo, vycentrovaný název a jemný stín, ve světlé i tmavé verzi.</p>
+            <p>KWin kreslí titulkovou lištu každého okna podle motivu MintOS: vycentrovaný název, jemný stín a tlačítka vpravo, ve světlé i tmavé verzi.</p>
           </article>
         </div>
       </div>
@@ -188,8 +188,11 @@
           <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Panel Displeje je opraven: ukazuje jen aktivní režim. Přepnutí rozlišení nikdy nefungovalo, takže dřívější výsledek byl chybný.</dd></div>
           <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>MintDE 6.0 nahrazuje port: shell v Qt Quick na KWin, podle cílového obrazu. Náhled v CI vykresluje desktop pro srovnání s cílem.</dd></div>
           <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Soubory, Nastavení a Firefox jsou v Docku, Terminál používá barvy MintOS a každé okno má titulkovou lištu MintOS. Ověřeno v CI na virtuálním displeji, jako běžný uživatel.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Lišta menu s názvem a nabídkami aktivní aplikace, Spotlight (Meta+Mezerník) a Launchpad (Meta+A). Dok ukazuje jen nainstalované aplikace. Restartovat, Vypnout a Odhlásit se nejdřív zeptají. Ověřeno ve virtuálním stroji, se soubory nakopírovanými do běžícího obrazu.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Nastavení je uspořádané jako Nastavení GNOME, s volbami hodin v horní liště, automatickým časem a stránkou Klávesnice. Ověřeno ve virtuálním stroji: každá stránka se otevře a volby hodin hned změní horní lištu.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Spouštěcí a přihlašovací obrazovka MintOS. Ověřeno ve virtuálním stroji: obě vypadají jako návrh, špatné heslo se ohlásí a testovací účet se přihlásí do vlastního desktopu.</dd></div>
         </dl>
-        <p class="caption reveal">Ještě neověřeno: MintDE 6.0 ve virtuálním stroji, desktop oproti cílovému obrazu, Restartovat a Vypnout v menu MintOS, kliky na Dock a výpis /home v Souborech.</p>
+        <p class="caption reveal">Ještě neověřeno: obraz sestavený se vším tímto a spuštěný od začátku, spouštěcí obrazovka při skutečném startu a desktop oproti cílovému obrazu.</p>
       </div>
     </section>
 
@@ -208,6 +211,7 @@
             <ul>
               <li>MintDE 6.0, shell v Qt Quick, spouštěný přes Quickshell</li>
               <li>KWin spravuje okna s titulkovými lištami MintOS</li>
+              <li>Lišta menu, Spotlight a Launchpad</li>
               <li>Nastavení, Soubory, Firefox a Terminál jsou v obrazu, v podobě MintOS</li>
               <li>Další aplikace MintOS v Qt Quick jsou naplánované</li>
             </ul>
@@ -220,7 +224,7 @@
               <li>systemd-boot pro start v UEFI</li>
               <li>NetworkManager pro síť</li>
               <li>Mesa, libdrm a libinput pro grafiku a vstup</li>
-              <li>greetd, který spouští relaci</li>
+              <li>greetd, který spouští přihlašovací obrazovku MintOS</li>
               <li>pacman pro balíčky a ext4 na nainstalovaných systémech</li>
             </ul>
           </article>
@@ -260,7 +264,7 @@
           <div class="spec-row"><dt>Desktop</dt><dd>MintDE 6.0, shell v Qt Quick na KWin</dd></div>
           <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim podle cílového obrazu. Aplikace se přepínají s ním.</dd></div>
           <div class="spec-row"><dt>Aplikace</dt><dd>Nastavení, Soubory, Firefox a Terminál jsou v obrazu. Další jsou naplánované.</dd></div>
-          <div class="spec-row"><dt>Přihlášení</dt><dd>greetd. Živý obraz přihlásí uživatele mintos automaticky.</dd></div>
+          <div class="spec-row"><dt>Přihlášení</dt><dd>Přihlašovací obrazovka MintOS na greetd. Živý obraz přihlásí uživatele mintos automaticky.</dd></div>
           <div class="spec-row"><dt>Instalátor</dt><dd>archinstall s profilem MintOS</dd></div>
           <div class="spec-row"><dt>Souborový systém</dt><dd>ext4 na nainstalovaných systémech</dd></div>
           <div class="spec-row"><dt>Aktualizace</dt><dd>pacman, z balíčkového repozitáře MintOS</dd></div>
@@ -288,6 +292,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=9"></script>
+  <script src="../../js/main.js?v=10"></script>
 </body>
 </html>

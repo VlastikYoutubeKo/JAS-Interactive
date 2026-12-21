@@ -78,15 +78,15 @@
         <div class="cards reveal">
           <article class="card">
             <h3>The top bar</h3>
-            <p>Floating dark pills. The focused app’s own menus, or its name and a Window menu, sit on the left. The status pill and the clock sit on the right.</p>
+            <p>Floating dark pills. The focused app’s name and its File, View and Window menus sit on the left, and the menus act through KWin. The magnifier, the status pill and the clock sit on the right.</p>
           </article>
           <article class="card">
             <h3>The Dock</h3>
-            <p>A dark glass strip along the bottom, with white app icons and a soft shadow. Firefox fills the browser tile until Chrome or Chromium is installed. Third-party apps appear once they are installed.</p>
+            <p>A dark glass strip along the bottom, with white app icons and a soft shadow. It shows only apps that are installed, plus an Apps tile that opens the Launchpad.</p>
           </article>
           <article class="card">
             <h3>The system menu</h3>
-            <p>About MintOS, System Settings, Force Quit, Sleep, Restart, Shut Down and Log Out User.</p>
+            <p>About MintOS, System Settings, Force Quit, Sleep, Restart, Shut Down and Log Out User. Restart, Shut Down and Log Out ask first.</p>
           </article>
         </div>
       </div>
@@ -128,7 +128,7 @@
         <div class="cards">
           <article class="card reveal">
             <h3>KWin manages windows</h3>
-            <p>KWin places and stacks the windows, and it draws their title bars from MintOS themes: traffic lights on the left, a centred title and a soft shadow, in dark and light.</p>
+            <p>KWin places and stacks the windows, and it draws their title bars from MintOS themes: a centred title, a soft shadow and the buttons on the right, in dark and light. A KWin script tells the shell which app has the focus.</p>
           </article>
           <article class="card reveal">
             <h3>The shell</h3>
@@ -136,7 +136,7 @@
           </article>
           <article class="card reveal">
             <h3>Login</h3>
-            <p>greetd starts the session. The live image logs in the user mintos automatically, and a log-out returns to a text login.</p>
+            <p>A MintOS boot screen, then a MintOS login screen on greetd. The live image logs in the user mintos automatically, and a log-out returns to the login screen.</p>
           </article>
         </div>
       </div>
@@ -148,14 +148,14 @@
         <header class="section-head reveal">
           <p class="eyebrow">Apps</p>
           <h2 class="h2" id="apps-title">In the image, and planned.</h2>
-          <p class="lede">Four apps are in the image now. The MintOS apps in Qt Quick are planned, and one switch changes all apps between light and dark.</p>
+          <p class="lede">Four apps are in the image now. The other MintOS apps are planned and stay hidden until they exist. One switch changes all apps between light and dark.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
             <h3>In the image</h3>
             <ul>
-              <li>Settings, a MintOS app in Qt Quick</li>
+              <li>Settings, a MintOS app in Qt Quick, organised like GNOME Settings</li>
               <li>Files, PCManFM-Qt in a MintOS skin</li>
               <li>Firefox, in the Dock’s browser tile</li>
               <li>Terminal, foot in MintOS colours</li>
@@ -190,12 +190,12 @@
         <header class="section-head reveal">
           <p class="eyebrow">Status</p>
           <h2 class="h2" id="status-title">What has been checked.</h2>
-          <p class="lede">These results come from the MintOS 27 progress log. The CI checks run on a virtual display, as a normal user.</p>
+          <p class="lede">These results come from the MintOS 27 progress log. The virtual-machine checks ran with the new files copied into a running image.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
-            <h3>MintDE 6.0, checked in CI</h3>
+            <h3>Checked in CI</h3>
             <ul>
               <li>Files opens in its MintOS skin, and its context menu is styled</li>
               <li>Files follows a live switch to light</li>
@@ -205,24 +205,24 @@
           </article>
 
           <article class="card reveal">
-            <h3>The earlier port, checked in QEMU</h3>
+            <h3>MintDE 6.0, checked in a virtual machine</h3>
             <ul>
-              <li>The desktop, the Setup Assistant and the Dock start on the image</li>
-              <li>Keyboard input works, and Spotlight takes it</li>
-              <li>foot runs in a window, with its title</li>
-              <li>Firefox 162 runs in a window, with its tabs, toolbar and page showing</li>
+              <li>Spotlight and the Launchpad open from the keyboard, and Spotlight finds apps and files</li>
+              <li>Clicks on Dock tiles and in the Launchpad</li>
+              <li>The menu bar shows the app name, Window &gt; Tile Left and Quit work</li>
+              <li>The power question appears, and Esc cancels it</li>
+              <li>Every Settings page opens, and the clock options change the top bar</li>
+              <li>The boot and login screens draw, and a test account logs in</li>
             </ul>
           </article>
 
           <article class="card reveal">
             <h3>Not checked yet</h3>
             <ul>
-              <li>MintDE 6.0 in a virtual machine</li>
+              <li>An image built with all of this, booted from the start</li>
+              <li>The boot screen during a real boot</li>
               <li>The desktop against the design target</li>
-              <li>The MintOS menu’s Restart and Shut Down</li>
-              <li>A Wayland app, such as foot, in a KWin window</li>
-              <li>Dock clicks and app launches</li>
-              <li>Files listing /home</li>
+              <li>A keyboard layout change without logging in again</li>
               <li>Blur, running-app dots, and Settings for appearance and displays (phase 4)</li>
             </ul>
           </article>
@@ -282,7 +282,7 @@
           <div class="spec-row"><dt>Shell</dt><dd>Qt Quick, run by Quickshell</dd></div>
           <div class="spec-row"><dt>Windows</dt><dd>KWin, with MintOS title bars</dd></div>
           <div class="spec-row"><dt>Look</dt><dd>Light and dark, following the design target</dd></div>
-          <div class="spec-row"><dt>Login</dt><dd>greetd, with the live user logged in automatically</dd></div>
+          <div class="spec-row"><dt>Login</dt><dd>A MintOS login screen on greetd, with the live user logged in automatically</dd></div>
           <div class="spec-row"><dt>Apps</dt><dd>Settings, Files, Firefox and the Terminal in the image. More are planned.</dd></div>
           <div class="spec-row"><dt>Before</dt><dd>MintDE 2.5 on MintOS 26. The port is retired.</dd></div>
           <div class="spec-row"><dt>Status</dt><dd>In development (alpha). See Status above.</dd></div>
@@ -308,6 +308,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=9"></script>
+  <script src="../js/main.js?v=10"></script>
 </body>
 </html>

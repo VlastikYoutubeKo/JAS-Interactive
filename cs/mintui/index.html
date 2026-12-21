@@ -25,7 +25,8 @@
         <a href="#apps">Aplikace</a>
         <a href="#look">Vzhled</a>
         <a href="#status">Stav</a>
-        <a href="#preview">Náhled</a>
+        <a href="#rom">Vlastní ROM</a>
+        <a href="#preview">Beta 1</a>
       </nav>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu">
         <span></span><span></span>
@@ -40,9 +41,10 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <img class="wordmark reveal" src="../../assets/wordmark-mintui-black.png?v=3" width="220" height="57" alt="MintUI">
-        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Ve vývoji &middot; 4.4 „Vltava“</p>
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Pozastaveno &middot; 5.0 beta 1 „Vltava“</p>
         <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">mintUI pro Android.<br><span class="dim">Vzhled MintDE na vašem tabletu.</span></h1>
         <p class="lede reveal">MintDE nemůže běžet na telefonech ani tabletech. mintUI přináší jeho vzhled a pocit na Android jako běžné aplikace, zatím ve třech částech.</p>
+        <p class="lede reveal"><strong>Vývoj launcheru je po 5.0 beta 1 pozastaven.</strong> Práce se přesouvá na vlastní ROM pro Android, která tyto aplikace zabuduje přímo do systému.</p>
         <div class="cta reveal">
           <a class="btn btn-primary" href="#launcher">Zobrazit launcher</a>
           <a class="link-arrow" href="../../mintos27/">Přečíst o MintOS 27</a>
@@ -228,7 +230,36 @@
     <!-- ============ STAV ============ -->
     <section class="section section-dark" aria-label="Stav">
       <div class="wrap">
-        <p class="statement reveal">Pořád ve vývoji. <span class="dim">Nyní běží na tabletu a stále se testuje.</span></p>
+        <p class="statement reveal">Pozastaveno po betě 1. <span class="dim">Dál: vlastní ROM s těmito aplikacemi uvnitř.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ VLASTNÍ ROM ============ -->
+    <section class="section section-alt" id="rom" aria-labelledby="rom-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Co bude dál</p>
+          <h2 class="h2" id="rom-title">Od launcheru k vlastní ROM.</h2>
+          <p class="lede">Launcher je běžná aplikace. Nemůže ovládat stavový řádek, oznámení, zamykací obrazovku ani systémová nastavení. Vlastní ROM to dokáže, a tak se aplikace mintUI přesouvají přímo do systému.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Launcher</h3>
+            <p>Vývoj je po 5.0 beta 1 pozastaven. Beta zůstává k dispozici pro testování a další sestavení zatím nejsou v plánu.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Vlastní ROM</h3>
+            <p>Systém Android s aplikacemi a vzhledem mintUI uvnitř. Zařízení, základ ani název zatím nejsou vybrané.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Zpětná vazba pořád pomáhá</h3>
+            <p>Co v betě 1 funguje a co ne, se přenese přímo do ROM.</p>
+            <div class="card-links">
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/issues">Otevřít issue na GitHubu</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -240,8 +271,8 @@
         </header>
 
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Fáze</dt><dd>Ve vývoji</dd></div>
-          <div class="spec-row"><dt>Verze</dt><dd>4.4 „Vltava“, build 12</dd></div>
+          <div class="spec-row"><dt>Fáze</dt><dd>Pozastaveno po 5.0 beta 1, kvůli vlastní ROM</dd></div>
+          <div class="spec-row"><dt>Verze</dt><dd>5.0 beta 1 „Vltava“, build 16. Poslední stabilní řada je 4.4, build 12.</dd></div>
           <div class="spec-row"><dt>Android</dt><dd>Běží na Androidu 5 a novějším. Sestaveno proti Androidu 14 (SDK 34).</dd></div>
           <div class="spec-row"><dt>Určeno pro</dt><dd>Hlavně Redmi Pad Pro a další telefony a tablety s Androidem</dd></div>
           <div class="spec-row"><dt>Dosud ověřeno</dt><dd>Sestavení projde a launcher byl spuštěn na tabletu. Širší testování teprve přijde.</dd></div>
@@ -266,8 +297,8 @@
         <header class="section-head reveal">
           <img class="product-logo reveal" src="../../assets/logo-mintui5.png?v=3" width="256" height="256" alt="Logo UI 5: zaoblený čtverec s číslem 5 nad tyrkysovou vlnou.">
           <p class="eyebrow">mintUI 5.0</p>
-          <h2 class="h2" id="mintui-5-title">Alfa 3 je k vyzkoušení.</h2>
-          <p class="lede">Nejnovější sestavení je mintUI 5.0 alfa 3, build 15. Je to náhled k testování, ne stabilní vydání, a není doporučen pro běžné použití.</p>
+          <h2 class="h2" id="mintui-5-title">Beta 1 je zatím poslední sestavení.</h2>
+          <p class="lede">Nejnovější sestavení je mintUI 5.0 beta 1 „Vltava“, build 16. Je to testovací sestavení, ne stabilní vydání, a není doporučeno pro běžné použití. Po něm se vývoj pozastavuje.</p>
         </header>
 
         <div class="shots reveal">
@@ -290,6 +321,16 @@
         </div>
 
         <div class="cards" style="margin-top: 56px;">
+          <article class="card reveal">
+            <h3>Nové v betě 1</h3>
+            <ul>
+              <li>Ostrov: nové oznámení se na pár sekund ukáže, pak nejnovější živá aktivita, například hudba, stahování nebo časovač, s ukazatelem průběhu</li>
+              <li>Klepnutím na ostrov otevřete kartu s ovládáním hudby, u oznámení Otevřít a Zavřít</li>
+              <li>Vltava, tapeta s krajinou u řeky. Výchozí zůstává tapeta s vlnami UI 5</li>
+              <li>Kódové označení Vltava, společné s MintOS 27</li>
+            </ul>
+          </article>
+
           <article class="card reveal">
             <h3>Launcher a okna</h3>
             <ul>
@@ -319,7 +360,7 @@
           </article>
         </div>
 
-        <p class="extras reveal">Ještě netestováno na zařízení: odpovědi na oznámení a živá oznámení. Na tabletech Xiaomi oznámení také vyžadují Autostart pro mintUI. Alfa 2 přidala aplikace Kalkulačka, Poznámky, Soubory, Kalendář, Hudba a Počasí a ovládací panel. Plánováno: přepracovaná sada aplikací, systémová gesta Zpět, Domů a nedávné aplikace a další tapety.</p>
+        <p class="extras reveal">Ještě netestováno na zařízení: karta ostrova, karta hudby, tapeta Vltava na obrazovce, odpovědi na oznámení a živá oznámení. Na tabletech Xiaomi oznámení také vyžadují Autostart pro mintUI. Alfa 3 přinesla aplikace na celou obrazovku, panel widgetů, živé rozmazání, stínítko a nové ikony. Alfa 2 přidala aplikace Kalkulačka, Poznámky, Soubory, Kalendář, Hudba a Počasí a ovládací panel. Plánováno: přepracovaná sada aplikací, systémová gesta Zpět, Domů a nedávné aplikace a další tapety.</p>
       </div>
     </section>
 
@@ -327,19 +368,19 @@
     <section class="section section-alt" id="preview" aria-labelledby="preview-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Náhledová sestavení</p>
-          <h2 class="h2" id="preview-title">Vyzkoušejte náhled.</h2>
-          <p class="lede">Náhledová sestavení slouží k testování. Nedoporučujeme je pro běžné použití. Zpětná vazba je vítána.</p>
+          <p class="eyebrow">Testovací sestavení</p>
+          <h2 class="h2" id="preview-title">Vyzkoušejte betu 1.</h2>
+          <p class="lede">Testovací sestavení nedoporučujeme pro běžné použití. Zpětná vazba je vítána a přenese se i do vlastní ROM.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
-            <h3>mintUI 5.0 alfa 3</h3>
-            <p>Nejnovější náhled, build 15. Přibližně 5,9 MB. Další náhledy se nainstalují přes tento.</p>
+            <h3>mintUI 5.0 beta 1</h3>
+            <p>Poslední sestavení před pauzou, build 16. Nainstaluje se přes dřívější sestavení mintUI a zachová vaše nastavení.</p>
             <div class="card-links">
-              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/download/preview/mintui-5.0-alpha-3.apk">Stáhnout APK</a>
-              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/download/preview/mintui-5.0-alpha-2.apk">Alfa 2, pro návrat</a>
-              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/tag/preview">Stránka vydání</a>
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/download/v5.0-beta-1/mintui-5.0-beta-1.apk">Stáhnout APK</a>
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/tag/v5.0-beta-1">Stránka vydání bety 1</a>
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/tag/preview">Alfa 3, pro návrat</a>
             </div>
           </article>
 
@@ -357,7 +398,7 @@
           </article>
         </div>
 
-        <p class="extras reveal">Nainstalujte na tablet s Androidem. Android může varovat před aplikacemi mimo Obchod Play. Nové náhledy se do launcheru dostanou přes Nastavení, v části Aktualizace softwaru, na kanálu Preview.</p>
+        <p class="extras reveal">Nainstalujte na tablet s Androidem. Android může varovat před aplikacemi mimo Obchod Play. Každé sestavení má na GitHubu vlastní stránku vydání.</p>
       </div>
     </section>
   </main>
