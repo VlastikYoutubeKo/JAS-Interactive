@@ -747,6 +747,11 @@ a:hover { text-decoration: underline; }
 .bento-teal h3 { color: #ffffff; }
 .bento-teal p { color: rgba(255, 255, 255, 0.85); }
 
+.bento-icon { display: block; width: 44px; height: 44px; margin-bottom: 18px; color: var(--ink); }
+.bento-icon-img { display: block; width: 44px; height: 44px; margin-bottom: 18px; }
+.bento-dark .bento-icon { color: #f5f5f7; }
+.bento-teal .bento-icon { color: #ffffff; }
+
 @media (max-width: 900px) {
   .bento { grid-template-columns: repeat(2, 1fr); }
   .bento-card, .bento-tall, .bento-wide { grid-column: auto; grid-row: auto; min-height: 200px; }
