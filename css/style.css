@@ -695,6 +695,38 @@ a:hover { text-decoration: underline; }
 }
 .notice a { color: var(--link); }
 
+/* ---------- Option switch (segmented control) ---------- */
+
+.seg-row { display: flex; justify-content: center; margin-bottom: 8px; }
+.seg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 980px;
+  background: #e8e8ed;
+}
+.seg button {
+  border: 0;
+  padding: 9px 20px;
+  border-radius: 980px;
+  background: transparent;
+  font: inherit;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.seg button:hover { color: var(--ink); }
+.seg button[aria-selected="true"] {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+.showcase { margin-top: 48px; }
+.showcase[hidden] { display: none; }
+
 /* ---------- Reveal on scroll (only when JavaScript runs) ---------- */
 
 .js .reveal {

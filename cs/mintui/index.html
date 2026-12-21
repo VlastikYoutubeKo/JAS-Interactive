@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintui/">
 
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/style.css?v=5">
+  <link rel="stylesheet" href="../../css/style.css?v=8">
 </head>
 <body>
   <a class="skip-link" href="#main">Přeskočit na obsah</a>
@@ -64,9 +64,18 @@
         <header class="section-head reveal">
           <p class="eyebrow">mintUI pro Android</p>
           <h2 class="h2" id="launcher-title">Domovská obrazovka, přepracovaná.</h2>
-          <p class="lede">Launcher nahrazuje vaši domovskou obrazovku. Je jádrem celé rodiny a je určen hlavně pro Redmi Pad Pro.</p>
+          <p class="lede">Vyberte možnost a podívejte se, jak vypadá a jak funguje. Launcher je jádrem celé rodiny a je určen hlavně pro Redmi Pad Pro.</p>
         </header>
 
+        <div class="seg-row reveal">
+          <div class="seg" role="tablist" aria-label="Možnosti" data-tabs>
+            <button type="button" role="tab" id="opt-launcher" aria-controls="panel-launcher" aria-selected="true" tabindex="0">Launcher pro Android</button>
+            <button type="button" role="tab" id="opt-keyboard" aria-controls="panel-keyboard" aria-selected="false" tabindex="-1">Klávesnice</button>
+            <button type="button" role="tab" id="opt-weather" aria-controls="panel-weather" aria-selected="false" tabindex="-1">Počasí</button>
+          </div>
+        </div>
+
+        <div class="showcase" id="panel-launcher" role="tabpanel" aria-labelledby="opt-launcher">
         <div class="cards">
           <article class="card reveal">
             <h3>Domovská obrazovka</h3>
@@ -96,6 +105,46 @@
               <li>Ostatní aplikace Androidu se otevřou v oknech, jen pokud jsou v Možnostech pro vývojáře zapnutá volná okna</li>
             </ul>
           </article>
+        </div>
+        </div>
+
+        <div class="showcase" id="panel-keyboard" role="tabpanel" aria-labelledby="opt-keyboard" hidden>
+          <div class="cards">
+            <article class="card reveal">
+              <h3>Klávesnice na obrazovce</h3>
+              <p>Klávesnice ve stylu iPadOS s bublinami kláves, v podobě mintUI 5.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Nastavení</h3>
+              <p>Seskupené řádky se skleněným leskem, tyrkysovým zvýrazněním a písmem Inter jako u launcheru.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Psaní rukou</h3>
+              <p>Psaní rukou tam, kde to zařízení podporuje.</p>
+            </article>
+          </div>
+          <p class="extras reveal">Snímky klávesnice zatím nejsou zveřejněny.</p>
+        </div>
+
+        <div class="showcase" id="panel-weather" role="tabpanel" aria-labelledby="opt-weather" hidden>
+          <figure class="shot reveal">
+            <img src="../../assets/mintui-weather-alpha3.jpg" width="1600" height="1000" loading="lazy" alt="mintUI Počasí na tabletu: mraky plynoucí za aktuální teplotou, pilulka kvality vzduchu, 24hodinová předpověď a sedmidenní předpověď se sloupci rozsahů.">
+            <figcaption>Počasí: pohybující se mraky, pilulka kvality vzduchu, 24hodinová předpověď a sedmidenní předpověď.</figcaption>
+          </figure>
+          <div class="cards" style="margin-top: 56px;">
+            <article class="card reveal">
+              <h3>Pohybující se mraky</h3>
+              <p>Mraky plynou oblohou za aktuálním počasím.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Předpověď</h3>
+              <p>24 hodin po hodinách, sedmidenní graf a Další podrobnosti.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Vaše město</h3>
+              <p>Město vyberete v Nastavení, v části Počasí. Widget na domovské obrazovce ho sleduje.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -137,31 +186,6 @@
         </div>
 
         <p class="extras reveal">Také v balení: vyhledávání Spotlight, zamykací obrazovka a animace spouštění, Asistent nastavení při prvním spuštění, zobrazení hlasitosti a snímky obrazovky, volitelná navigace třemi tlačítky, klávesové zkratky pro hardwarovou klávesnici a logger pádů, jehož poslední pád se zobrazí v Konzoli.</p>
-      </div>
-    </section>
-
-    <!-- ============ RODINA ============ -->
-    <section class="section section-alt" id="family" aria-labelledby="family-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Rodina</p>
-          <h2 class="h2" id="family-title">Zatím tři části.</h2>
-        </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>mintUI pro Android</h3>
-            <p>Launcher, popsaný výše.</p>
-          </article>
-          <article class="card reveal">
-            <h3>mintUI Keyboard</h3>
-            <p>Klávesnice na obrazovce ve stylu iPadOS, ve stejném vizuálním směru.</p>
-          </article>
-          <article class="card reveal">
-            <h3>mintUI Weather</h3>
-            <p>Aplikace počasí ve stejném stylu.</p>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -355,6 +379,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=5"></script>
+  <script src="../../js/main.js?v=6"></script>
 </body>
 </html>

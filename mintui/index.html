@@ -22,7 +22,7 @@
     })();
   </script>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/style.css?v=5">
+  <link rel="stylesheet" href="../css/style.css?v=8">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -74,9 +74,18 @@
         <header class="section-head reveal">
           <p class="eyebrow">mintUI for Android</p>
           <h2 class="h2" id="launcher-title">A home screen, rebuilt.</h2>
-          <p class="lede">The launcher replaces your home screen. It is the core of the family, and it is aimed mainly at the Redmi Pad Pro.</p>
+          <p class="lede">Choose an option to see how it looks and works. The launcher is the core of the family, and it is aimed mainly at the Redmi Pad Pro.</p>
         </header>
 
+        <div class="seg-row reveal">
+          <div class="seg" role="tablist" aria-label="Options" data-tabs>
+            <button type="button" role="tab" id="opt-launcher" aria-controls="panel-launcher" aria-selected="true" tabindex="0">Launcher for Android</button>
+            <button type="button" role="tab" id="opt-keyboard" aria-controls="panel-keyboard" aria-selected="false" tabindex="-1">Keyboard</button>
+            <button type="button" role="tab" id="opt-weather" aria-controls="panel-weather" aria-selected="false" tabindex="-1">Weather</button>
+          </div>
+        </div>
+
+        <div class="showcase" id="panel-launcher" role="tabpanel" aria-labelledby="opt-launcher">
         <div class="cards">
           <article class="card reveal">
             <h3>Home screen</h3>
@@ -106,6 +115,46 @@
               <li>Other Android apps open in windows only if freeform windows is turned on in Developer options</li>
             </ul>
           </article>
+        </div>
+        </div>
+
+        <div class="showcase" id="panel-keyboard" role="tabpanel" aria-labelledby="opt-keyboard" hidden>
+          <div class="cards">
+            <article class="card reveal">
+              <h3>On-screen keyboard</h3>
+              <p>An iPadOS-style keyboard with key callouts, in the mintUI 5 look.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Settings</h3>
+              <p>Grouped rows with the glass sheen, teal accent and Inter type of the launcher.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Handwriting</h3>
+              <p>Write by hand, where the device supports it.</p>
+            </article>
+          </div>
+          <p class="extras reveal">Keyboard screenshots are not published yet.</p>
+        </div>
+
+        <div class="showcase" id="panel-weather" role="tabpanel" aria-labelledby="opt-weather" hidden>
+          <figure class="shot reveal">
+            <img src="../assets/mintui-weather-alpha3.jpg" width="1600" height="1000" loading="lazy" alt="mintUI Weather on a tablet: clouds drifting behind the current temperature, an air quality pill, a 24-hour forecast and a 7-day forecast with range bars.">
+            <figcaption>Weather: moving clouds, an air quality pill, a 24-hour forecast and a 7-day forecast.</figcaption>
+          </figure>
+          <div class="cards" style="margin-top: 56px;">
+            <article class="card reveal">
+              <h3>Moving clouds</h3>
+              <p>Clouds drift across the sky behind the current weather.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Forecast</h3>
+              <p>24 hours by the hour, a 7-day chart, and More details for the rest.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Your city</h3>
+              <p>Pick a city in Settings, under Weather. The home screen widget follows it.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -147,31 +196,6 @@
         </div>
 
         <p class="extras reveal">Also included: Spotlight search, a lock screen and boot animation, a Setup Assistant on first launch, a volume display and screenshots, optional three-button navigation, keyboard shortcuts for a hardware keyboard, and a crash logger whose last crash shows in Console.</p>
-      </div>
-    </section>
-
-    <!-- ============ THE FAMILY ============ -->
-    <section class="section section-alt" id="family" aria-labelledby="family-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">The family</p>
-          <h2 class="h2" id="family-title">Three parts so far.</h2>
-        </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>mintUI for Android</h3>
-            <p>The launcher, described above.</p>
-          </article>
-          <article class="card reveal">
-            <h3>mintUI Keyboard</h3>
-            <p>An iPadOS-style on-screen keyboard, in the same visual direction.</p>
-          </article>
-          <article class="card reveal">
-            <h3>mintUI Weather</h3>
-            <p>A weather app in the same style.</p>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -365,6 +389,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=5"></script>
+  <script src="../js/main.js?v=6"></script>
 </body>
 </html>
