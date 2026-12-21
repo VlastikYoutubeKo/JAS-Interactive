@@ -585,6 +585,14 @@ a:hover { text-decoration: underline; }
   margin: 0 auto 22px;
 }
 
+.wordmark {
+  display: block;
+  width: 220px;
+  max-width: 70%;
+  height: auto;
+  margin: 0 auto 22px;
+}
+
 .shots {
   display: grid;
   grid-template-columns: 1fr 1fr;
