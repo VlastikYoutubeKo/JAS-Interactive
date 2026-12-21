@@ -22,7 +22,7 @@
     })();
   </script>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/style.css?v=8">
+  <link rel="stylesheet" href="../css/style.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -65,6 +65,60 @@
                alt="mintUI 4.4 on a tablet. The Software Update page is open over the home screen, which shows the clock, a weather widget and the app grid.">
         </figure>
         <p class="caption">mintUI 4.4 &ldquo;Vltava&rdquo; on a tablet, with the Software Update page open over the home screen.</p>
+      </div>
+    </section>
+
+    <!-- ============ DESKTOP (CENTERPIECE) ============ -->
+    <section class="section section-dark desk" id="desktop" aria-labelledby="desktop-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">The desktop</p>
+          <h2 class="h2" id="desktop-title">MintDE, the desktop behind mintUI.</h2>
+          <p class="lede">mintUI takes its look from MintDE. Here is the desktop itself, as it runs on MintOS 26. Pick a screenshot to see it larger.</p>
+        </header>
+
+        <figure class="screen desk-main reveal">
+          <img id="desk-img" src="../assets/mintde-desktop.jpg" width="1600" height="900" alt="MintDE in Dark mode with the Aurora wallpaper and Settings open on the wallpaper collection.">
+        </figure>
+        <p class="caption" id="desk-caption">MintDE in Dark mode, with the Aurora wallpaper and Settings open.</p>
+
+        <div class="desk-thumbs reveal" role="tablist" aria-label="Desktop screenshots" data-gallery data-target="desk-img" data-caption-target="desk-caption">
+          <button type="button" role="tab" aria-selected="true" tabindex="0" data-src="../assets/mintde-desktop.jpg" data-alt="MintDE in Dark mode with the Aurora wallpaper and Settings open on the wallpaper collection." data-caption="MintDE in Dark mode, with the Aurora wallpaper and Settings open.">
+            <img src="../assets/mintde-desktop.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Desktop</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-notes.jpg" data-alt="The Notes app with one note titled Merged release check." data-caption="Notes, a simple editor for your notes.">
+            <img src="../assets/mintde-notes.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Notes</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-web.jpg" data-alt="The MintOS Web app showing a Wikipedia article over HTTPS, with styled text, links and an infobox photo." data-caption="The Web app, rendering a page over HTTPS.">
+            <img src="../assets/mintde-web.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Web</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-terminal.jpg" data-alt="The MintDE Terminal running hello, sysinfo and Lua scripts." data-caption="The Terminal, running small programs and scripts.">
+            <img src="../assets/mintde-terminal.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Terminal</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-setup.jpg" data-alt="The MintOS Setup Assistant welcome page with a large greeting and a Get Started button." data-caption="The Setup Assistant, on first start.">
+            <img src="../assets/mintde-setup.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Setup</span>
+          </button>
+        </div>
+
+        <div class="cards reveal" style="margin-top: 56px;">
+          <article class="card">
+            <h3>Dock and top bar</h3>
+            <p>A dock of built-in apps, and a top bar in the same glass style as mintUI.</p>
+          </article>
+          <article class="card">
+            <h3>Apps on one desktop</h3>
+            <p>Files, Notes, Web, Terminal and Settings, side by side.</p>
+          </article>
+          <article class="card">
+            <h3>First run</h3>
+            <p>A Setup Assistant greets you on first start.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -389,6 +443,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=6"></script>
+  <script src="../js/main.js?v=7"></script>
 </body>
 </html>

@@ -695,6 +695,47 @@ a:hover { text-decoration: underline; }
 }
 .notice a { color: var(--link); }
 
+/* ---------- Desktop centerpiece (mintUI page) ---------- */
+
+.desk-main { margin-top: 8px; }
+.desk .caption { color: #86868b; }
+.desk .lede { color: #a1a1a6; }
+.desk .eyebrow { color: #86868b; }
+.desk .h2 { color: #f5f5f7; }
+.desk-thumbs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  margin-top: 28px;
+}
+.desk-thumbs button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: #a1a1a6;
+  cursor: pointer;
+}
+.desk-thumbs img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  opacity: 0.55;
+  transition: opacity 0.2s, box-shadow 0.2s;
+}
+.desk-thumbs button:hover img { opacity: 0.85; }
+.desk-thumbs button[aria-selected="true"] img {
+  opacity: 1;
+  box-shadow: 0 0 0 3px var(--link-on-dark);
+}
+.desk-thumbs span { display: block; margin-top: 8px; font-size: 14px; }
+.desk-thumbs button[aria-selected="true"] span { color: #f5f5f7; }
+@media (max-width: 720px) {
+  .desk-thumbs { grid-template-columns: repeat(2, 1fr); }
+}
+
 /* ---------- Option switch (segmented control) ---------- */
 
 .seg-row { display: flex; justify-content: center; margin-bottom: 8px; }

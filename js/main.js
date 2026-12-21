@@ -240,6 +240,40 @@
     });
   });
 
+  /* ---------- Desktop gallery (mintUI page): thumbnails switch the large picture ---------- */
+
+  document.querySelectorAll('[data-gallery]').forEach(function (group) {
+    var big = document.getElementById(group.getAttribute('data-target'));
+    var caption = document.getElementById(group.getAttribute('data-caption-target'));
+    var thumbs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
+    if (!big || !caption) return;
+
+    function show(index, moveFocus) {
+      var thumb = thumbs[index];
+      big.src = thumb.getAttribute('data-src');
+      big.alt = thumb.getAttribute('data-alt');
+      caption.textContent = thumb.getAttribute('data-caption');
+      thumbs.forEach(function (t, i) {
+        t.setAttribute('aria-selected', i === index ? 'true' : 'false');
+        t.setAttribute('tabindex', i === index ? '0' : '-1');
+      });
+      if (moveFocus) thumb.focus();
+    }
+
+    thumbs.forEach(function (thumb, i) {
+      thumb.addEventListener('click', function () { show(i, false); });
+      thumb.addEventListener('keydown', function (event) {
+        var next = null;
+        if (event.key === 'ArrowRight') next = (i + 1) % thumbs.length;
+        else if (event.key === 'ArrowLeft') next = (i - 1 + thumbs.length) % thumbs.length;
+        if (next !== null) {
+          event.preventDefault();
+          show(next, true);
+        }
+      });
+    });
+  });
+
   /* ---------- Option switch (mintUI page): one panel shown at a time ---------- */
 
   document.querySelectorAll('[data-tabs]').forEach(function (group) {
