@@ -59,19 +59,19 @@
   var PHASES = [
     {
       name: 'Preparation',
-      current: true,
-      state: 'In progress',
+      current: false,
+      state: 'Done',
       goal: 'Write the plan, list what carries over, map the platform calls and settle the open decisions.',
-      check: 'An Arch build host is chosen. The current plan is an Arch virtual machine.',
+      check: 'An Arch build host is chosen. The image now builds on Arch Linux, on GitHub Actions.',
       note: 'Written so far: the plan, the inventory of MintOS 26 parts, the platform-call map, the decision list and the image skeleton.'
     },
     {
       name: 'Arch base',
-      current: false,
-      state: 'Planned',
+      current: true,
+      state: 'In progress',
       goal: 'Build the Arch live image with archiso and boot it.',
       check: 'The ISO boots to a MintOS login console. The system reports itself as MintOS 27, and pacman -Syu works on the live system.',
-      note: 'Preparation so far: the Arch Linux 2026.12.01 ISO is downloaded, and its SHA-256 checksum matches the official one. The image has not been built yet.'
+      note: 'The image builds on Arch Linux, on GitHub Actions, and the first image boots. The original MintDE desktop from MintOS 26 starts on it. Login, package updates and the other exit checks are still being tested.'
     },
     {
       name: 'MintDE on Linux',
@@ -164,7 +164,7 @@
       });
     });
 
-    select(0, false);
+    select(Math.max(0, PHASES.findIndex(function (p) { return p.current; })), false);
   }
 
   var roadmap = document.getElementById('timeline');

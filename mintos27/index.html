@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MintOS 27, powered by Arch — J.A.S. Interactive</title>
-  <meta name="description" content="MintOS 27 is a desktop distribution built on Arch Linux. It keeps the MintDE desktop and the MintOS apps and runs them on the Arch kernel and userland. In preparation.">
+  <meta name="description" content="MintOS 27 is a desktop distribution built on Arch Linux. It keeps the MintDE desktop and the MintOS apps and runs them on the Arch kernel and userland. In progress.">
   <meta name="theme-color" content="#f5f5f7">
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -34,9 +34,9 @@
       <div class="wrap">
         <img class="product-logo reveal" src="../assets/logo-mintos27.png?v=3" width="256" height="256" alt="The MintOS 27 logo, a squircle with the number 27 over a teal wave.">
         <img class="wordmark reveal" src="../assets/wordmark-mintos-black.png?v=3" width="220" height="50" alt="MintOS">
-        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>In preparation</p>
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>In progress</p>
         <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintOS 27.<br><span class="dim">Powered by Arch.</span></h1>
-        <p class="lede reveal">The MintDE desktop and the MintOS apps, running on the Arch Linux kernel and userland. Nothing is built yet. This page shows the plan and the progress so far.</p>
+        <p class="lede reveal">The MintDE desktop and the MintOS apps, running on the Arch Linux kernel and userland. The first image now boots, with the original MintDE desktop. This page shows the plan and the progress so far.</p>
         <div class="cta reveal">
           <a class="btn btn-primary" href="#phases">Follow the roadmap</a>
           <a class="link-arrow" href="https://thejakubruzicka.github.io/MintOS26/">Visit the original MintOS 26</a>
@@ -64,10 +64,10 @@
         <div class="reveal">
           <div class="timeline-scroll">
             <div class="timeline" id="timeline" role="tablist" aria-label="MintOS 27 phases">
-              <button class="stop is-current" type="button" role="tab" id="stop-0" aria-controls="phase-panel" aria-selected="true" tabindex="0">
+              <button class="stop" type="button" role="tab" id="stop-0" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
                 <span class="stop-dot">0</span><span class="stop-label">Preparation</span>
               </button>
-              <button class="stop" type="button" role="tab" id="stop-1" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
+              <button class="stop is-current" type="button" role="tab" id="stop-1" aria-controls="phase-panel" aria-selected="true" tabindex="0">
                 <span class="stop-dot">1</span><span class="stop-label">Arch base</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-2" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
@@ -90,10 +90,10 @@
 
           <article class="phase-card" id="phase-panel" role="tabpanel" aria-labelledby="stop-0" tabindex="0">
             <div class="phase-head">
-              <p class="kicker" id="phase-kicker">Phase 0</p>
+              <p class="kicker" id="phase-kicker">Phase 1</p>
               <span class="status pill is-current" id="phase-state">In progress</span>
             </div>
-            <h3 class="phase-name" id="phase-name">Preparation</h3>
+            <h3 class="phase-name" id="phase-name">Arch base</h3>
             <div class="phase-grid">
               <div>
                 <h4>Goal</h4>
@@ -194,6 +194,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js"></script>
+  <script src="../js/main.js?v=4"></script>
 </body>
 </html>
