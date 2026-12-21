@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MintOS 27, powered by Arch — J.A.S. Interactive</title>
-  <meta name="description" content="MintOS 27 is a desktop distribution built on Arch Linux. It keeps the MintDE desktop and the MintOS apps and runs them on the Arch kernel and userland. In progress.">
+  <meta name="description" content="MintOS 27 is a desktop operating system built on Arch Linux. Its MintDE desktop is written again for Wayland. In development.">
   <meta name="theme-color" content="#f5f5f7">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
@@ -31,9 +31,10 @@
     <div class="wrap nav-inner">
       <a class="brand" href="../index.html" aria-label="J.A.S. Interactive home"><span class="brand-jas">J.A.S.</span> Interactive</a>
       <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#desktop">Desktop</a>
         <a href="#phases">Roadmap</a>
-        <a href="#carries-over">What changes</a>
         <a href="#progress">Progress</a>
+        <a href="#changes">What changes</a>
         <a href="#specs">At a glance</a>
         <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
       </nav>
@@ -51,73 +52,69 @@
       <div class="wrap">
         <img class="product-logo reveal" src="../assets/logo-mintos27.png?v=3" width="256" height="256" alt="The MintOS 27 logo, a squircle with the number 27 over a teal wave.">
         <img class="wordmark reveal" src="../assets/wordmark-mintos-black.png?v=3" width="220" height="50" alt="MintOS">
-        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>In progress</p>
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>In development</p>
         <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintOS 27.<br><span class="dim">Powered by Arch.</span></h1>
-        <p class="lede reveal">The MintDE desktop and the MintOS apps, running on the Arch Linux kernel and userland. The image boots to a login, and the MintDE desktop runs on it. Much of the system is still unfinished. This page shows the plan and the progress so far.</p>
+        <p class="lede reveal">An operating system on the Arch Linux kernel and userland, with MintDE, a desktop written again for Wayland. The image boots to a login, and the desktop runs on it. Much of the system is still unfinished.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="#phases">Follow the roadmap</a>
+          <a class="btn btn-primary" href="#desktop">See the desktop</a>
         </div>
       </div>
 
       <div class="hero-media reveal">
         <figure class="screen">
-          <img src="../assets/mintde-desktop.jpg" width="1600" height="900"
-               alt="The MintDE desktop in Dark mode with the Aurora wallpaper, Settings open and the app dock along the bottom.">
+          <img src="../assets/mintos27-desktop-target.webp" width="1920" height="1080"
+               alt="The MintDE design target: a dark wallpaper with a glowing 27, floating dark menu pills across the top, the System menu open on the left and a dark glass dock along the bottom.">
         </figure>
-        <p class="caption">Today&rsquo;s MintDE, running on MintOS 26. MintOS 27 keeps this desktop and runs it on Arch.</p>
+        <p class="caption">Design target. This is the look MintDE is being built towards. It is not a capture of the running system.</p>
       </div>
     </section>
 
-    <!-- ============ MINTDE (THE DESKTOP) ============ -->
-    <section class="section section-dark desk" id="mintde" aria-labelledby="mintde-title">
+    <!-- ============ DESKTOP ============ -->
+    <section class="section section-dark" id="desktop" aria-labelledby="desktop-title">
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">The desktop</p>
-          <h2 class="h2" id="mintde-title">MintDE comes with it.</h2>
-          <p class="lede">MintDE is the desktop of MintOS. It was built for MintOS 26, and MintOS 27 carries it over to the Arch kernel and userland. Here it is as it runs on MintOS 26, for reference.</p>
+          <h2 class="h2" id="desktop-title">MintDE, written again for Wayland.</h2>
+          <p class="lede">We stopped porting the MintDE desktop from MintOS 26. MintDE is now its own Wayland server, built to the look above: floating menu pills, dark glass and a wallpaper that works in light and dark. The image is the goal. The progress log lists what has been checked.</p>
         </header>
 
-        <figure class="screen desk-main reveal">
-          <img id="mintde-img" src="../assets/mintde-desktop.jpg" width="1600" height="900" alt="MintDE in Dark mode with the Aurora wallpaper and Settings open on the wallpaper collection.">
-        </figure>
-        <p class="caption" id="mintde-caption">MintDE in Dark mode, with the Aurora wallpaper and Settings open. Captured on MintOS 26.</p>
-
-        <div class="desk-thumbs reveal" role="tablist" aria-label="MintDE screenshots" data-gallery data-target="mintde-img" data-caption-target="mintde-caption">
-          <button type="button" role="tab" aria-selected="true" tabindex="0" data-src="../assets/mintde-desktop.jpg" data-alt="MintDE in Dark mode with the Aurora wallpaper and Settings open on the wallpaper collection." data-caption="MintDE in Dark mode, with the Aurora wallpaper and Settings open. Captured on MintOS 26.">
-            <img src="../assets/mintde-desktop.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Desktop</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-notes.jpg" data-alt="The Notes app with one note titled Merged release check." data-caption="Notes, a simple editor for your notes. Captured on MintOS 26.">
-            <img src="../assets/mintde-notes.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Notes</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-web.jpg" data-alt="The MintOS Web app showing a Wikipedia article over HTTPS, with styled text, links and an infobox photo." data-caption="The Web app, rendering a page over HTTPS. Captured on MintOS 26.">
-            <img src="../assets/mintde-web.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Web</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-terminal.jpg" data-alt="The MintDE Terminal running hello, sysinfo and Lua scripts." data-caption="The Terminal, running small programs and scripts. Captured on MintOS 26.">
-            <img src="../assets/mintde-terminal.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Terminal</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-setup.jpg" data-alt="The MintOS Setup Assistant welcome page with a large greeting and a Get Started button." data-caption="The Setup Assistant, on first start. Captured on MintOS 26.">
-            <img src="../assets/mintde-setup.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Setup</span>
-          </button>
+        <div class="cards reveal">
+          <article class="card">
+            <h3>The menu bar</h3>
+            <p>Floating dark pills across the top. The system menu and the menus of the open app sit on the left, and the status pill and the clock sit on the right.</p>
+          </article>
+          <article class="card">
+            <h3>The dock</h3>
+            <p>A dark glass strip along the bottom, with white app icons and a soft shadow.</p>
+          </article>
+          <article class="card">
+            <h3>The system menu</h3>
+            <p>About MintOS, System Settings, Force Quit, Sleep, Restart, Shut Down and Log Out User.</p>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <div class="cards reveal" style="margin-top: 56px;">
-          <article class="card">
-            <h3>Carried over</h3>
-            <p>MintDE 2.5 keeps its desktop, widgets and apps.</p>
-          </article>
-          <article class="card">
-            <h3>On the Arch kernel</h3>
-            <p>It runs on the Arch kernel and userland. Its display comes from the Linux framebuffer, and it already runs as a Wayland window server.</p>
-          </article>
-          <article class="card">
-            <h3>Still being finished</h3>
-            <p>The desktop starts on the image. Clicks, Files and most apps are still being tested.</p>
-          </article>
+    <!-- ============ WALLPAPER ============ -->
+    <section class="section" id="wallpaper" aria-labelledby="wallpaper-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Wallpaper</p>
+          <h2 class="h2" id="wallpaper-title">Light and dark.</h2>
+          <p class="lede">The MintOS 27 wallpaper comes in a light version and a dark version.</p>
+        </header>
+
+        <div class="shots reveal">
+          <figure class="shot">
+            <img src="../assets/mintos27-wallpaper-light.webp" width="1920" height="1080" loading="lazy"
+                 alt="The MintOS 27 wallpaper in light mode: pale green waves and a glowing 27 at the bottom.">
+            <figcaption>Light</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../assets/mintos27-wallpaper-dark.webp" width="1920" height="1080" loading="lazy"
+                 alt="The MintOS 27 wallpaper in dark mode: teal waves and a glowing 27 at the bottom.">
+            <figcaption>Dark</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -180,52 +177,8 @@
       </div>
     </section>
 
-    <!-- ============ WHAT CHANGES ============ -->
-    <section class="section" id="carries-over" aria-labelledby="carries-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">What changes</p>
-          <h2 class="h2" id="carries-title">What carries over.</h2>
-          <p class="lede">We keep the desktop and the apps. Arch takes over the operating-system layer underneath them.</p>
-        </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>Carried over from MintOS 26</h3>
-            <ul>
-              <li>MintDE 2.5: the desktop, widgets and preferences</li>
-              <li>Files, Notes, Terminal, Settings, Web, TextEdit, Preview, Archive, Calculator, System Monitor and Network</li>
-              <li>The web engine, without JavaScript or video in pages, as in 26.6</li>
-              <li>The Inter font, icons, wallpapers and sounds</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Supplied by Arch</h3>
-            <ul>
-              <li>The Linux kernel, its drivers and hardware support</li>
-              <li>systemd-boot for UEFI boot</li>
-              <li>NetworkManager, with the system TLS library for the Web app</li>
-              <li>Mesa, libdrm and libinput for graphics and input</li>
-              <li>PipeWire for sound, and ext4 on installed systems</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Not carried over</h3>
-            <ul>
-              <li>The MintOS 26 kernel and its drivers</li>
-              <li>MintFS and the FAT16 driver</li>
-              <li>The MintOS bootloader</li>
-              <li>The MintOS 26 hardware diagnostic pages</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ PROGRESS ============ -->
-    <section class="section section-alt" id="progress" aria-labelledby="progress-title">
+    <section class="section" id="progress" aria-labelledby="progress-title">
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">Progress</p>
@@ -241,6 +194,49 @@
           <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>Firefox 162 is in the image. A second disk keeps installed software and the home folder through a reboot. Settings lists the screen modes, and switching resolution works.</dd></div>
         </dl>
         <p class="caption reveal">Not checked yet: clicks on the Dock and Launchpad, Files listing /home, and clicks inside a Firefox page.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHAT CHANGES ============ -->
+    <section class="section section-alt" id="changes" aria-labelledby="changes-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">What changes</p>
+          <h2 class="h2" id="changes-title">What is new, and what is not.</h2>
+          <p class="lede">The desktop is written again. Arch takes over the operating system under it.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Rewritten for Wayland</h3>
+            <ul>
+              <li>MintDE runs as its own Wayland server, built on libwayland-server</li>
+              <li>foot and Firefox run in MintDE windows</li>
+              <li>The MintDE 2.5 port from MintOS 26 is stopped</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Supplied by Arch</h3>
+            <ul>
+              <li>The Linux kernel, its drivers and hardware support</li>
+              <li>systemd-boot for UEFI boot</li>
+              <li>NetworkManager for networking</li>
+              <li>Mesa, libdrm and libinput for graphics and input</li>
+              <li>pacman for packages, and ext4 on installed systems</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Not carried over</h3>
+            <ul>
+              <li>The MintOS 26 kernel and its drivers</li>
+              <li>MintFS and the FAT16 driver</li>
+              <li>The MintOS bootloader</li>
+              <li>The MintOS 26 hardware diagnostic pages</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -262,7 +258,8 @@
         <dl class="specs reveal">
           <div class="spec-row"><dt>Base</dt><dd>Arch Linux, with the stock linux kernel</dd></div>
           <div class="spec-row"><dt>Boot</dt><dd>systemd-boot, UEFI only</dd></div>
-          <div class="spec-row"><dt>Desktop</dt><dd>MintDE 2.5 on the Linux framebuffer, running as a Wayland window server</dd></div>
+          <div class="spec-row"><dt>Desktop</dt><dd>MintDE, a Wayland server written for MintOS 27</dd></div>
+          <div class="spec-row"><dt>Look</dt><dd>Light and dark, with floating menu pills and a dark glass dock, as in the design target</dd></div>
           <div class="spec-row"><dt>Installer</dt><dd>archinstall, with a MintOS profile</dd></div>
           <div class="spec-row"><dt>Filesystem</dt><dd>ext4 on installed systems</dd></div>
           <div class="spec-row"><dt>Updates</dt><dd>pacman, from a MintOS package repository</dd></div>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MintOS 27, založený na Arch — J.A.S. Interactive</title>
-  <meta name="description" content="MintOS 27 je desktopová distribuce postavená na Arch Linuxu. Zachovává desktop MintDE a aplikace MintOS a spouští je na jádře a userlandu Arch. Ve vývoji.">
+  <meta name="description" content="MintOS 27 je desktopová distribuce postavená na Arch Linuxu. Desktop MintDE je napsaný znovu pro Wayland. Ve vývoji.">
   <meta name="theme-color" content="#f5f5f7">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
@@ -21,9 +21,10 @@
     <div class="wrap nav-inner">
       <a class="brand" href="../index.html" aria-label="Domů: J.A.S. Interactive"><span class="brand-jas">J.A.S.</span> Interactive</a>
       <nav class="nav-links" id="nav-links" aria-label="Hlavní">
+        <a href="#desktop">Desktop</a>
         <a href="#phases">Plán</a>
-        <a href="#carries-over">Co se mění</a>
         <a href="#progress">Postup</a>
+        <a href="#changes">Co se mění</a>
         <a href="#specs">Přehled</a>
         <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
       </nav>
@@ -41,73 +42,69 @@
       <div class="wrap">
         <img class="product-logo reveal" src="../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="Logo MintOS 27: zaoblený čtverec s číslem 27 nad tyrkysovou vlnou.">
         <img class="wordmark reveal" src="../../assets/wordmark-mintos-black.png?v=3" width="220" height="50" alt="MintOS">
-        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Probíhá</p>
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Ve vývoji</p>
         <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintOS 27.<br><span class="dim">Postaveno na Arch.</span></h1>
-        <p class="lede reveal">Desktop MintDE a aplikace MintOS na jádře a userlandu Arch Linuxu. Obraz se spouští do přihlášení a na něm běží desktop MintDE. Velká část systému je ještě nedokončená. Tato stránka ukazuje plán a dosavadní postup.</p>
+        <p class="lede reveal">Operační systém na jádře a userlandu Arch Linuxu s desktopem MintDE, který jsme napsali znovu pro Wayland. Obraz se spouští do přihlášení a desktop na něm běží. Velká část systému je ještě nedokončená.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="#phases">Sledovat plán</a>
+          <a class="btn btn-primary" href="#desktop">Zobrazit desktop</a>
         </div>
       </div>
 
       <div class="hero-media reveal">
         <figure class="screen">
-          <img src="../../assets/mintde-desktop.jpg" width="1600" height="900"
-               alt="Desktop MintDE v tmavém režimu s tapetou Aurora, s otevřeným Nastavením a docem dole.">
+          <img src="../../assets/mintos27-desktop-target.webp" width="1920" height="1080"
+               alt="Cílový vzhled MintDE: tmavá tapeta se zářícím 27, plovoucí tmavé pilulky v horní liště, otevřené systémové menu vlevo a tmavý skleněný dok dole.">
         </figure>
-        <p class="caption">Dnešní MintDE na MintOS 26. MintOS 27 zachovává tento desktop a spouští ho na Arch.</p>
+        <p class="caption">Cílový vzhled MintDE. Tak má desktop vypadat a k tomu se blížíme. Nejde o snímek běžícího systému.</p>
       </div>
     </section>
 
-    <!-- ============ MINTDE (PLOCHA) ============ -->
-    <section class="section section-dark desk" id="mintde" aria-labelledby="mintde-title">
+    <!-- ============ DESKTOP ============ -->
+    <section class="section section-dark" id="desktop" aria-labelledby="desktop-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Plocha</p>
-          <h2 class="h2" id="mintde-title">MintDE zůstává.</h2>
-          <p class="lede">MintDE je plocha MintOS. Vznikla pro MintOS 26 a MintOS 27 ji přenáší na jádro a userland Arch Linuxu. Tady je tak, jak běží na MintOS 26, pro srovnání.</p>
+          <p class="eyebrow">Desktop</p>
+          <h2 class="h2" id="desktop-title">MintDE, napsaný znovu pro Wayland.</h2>
+          <p class="lede">Port desktopu MintDE z MintOS 26 jsme zastavili. MintDE je nyní vlastní Wayland server se vzhledem z obrázku nahoře: plovoucí pilulky v horní liště, tmavé sklo a tapeta ve světlé i tmavé verzi. Obrázek je cíl. Deník postupu říká, co je ověřeno.</p>
         </header>
 
-        <figure class="screen desk-main reveal">
-          <img id="mintde-img" src="../../assets/mintde-desktop.jpg" width="1600" height="900" alt="MintDE v tmavém režimu s tapetou Aurora a otevřeným Nastavením na sbírce tapet.">
-        </figure>
-        <p class="caption" id="mintde-caption">MintDE v tmavém režimu, s tapetou Aurora a otevřeným Nastavením. Snímek z MintOS 26.</p>
-
-        <div class="desk-thumbs reveal" role="tablist" aria-label="Snímky MintDE" data-gallery data-target="mintde-img" data-caption-target="mintde-caption">
-          <button type="button" role="tab" aria-selected="true" tabindex="0" data-src="../../assets/mintde-desktop.jpg" data-alt="MintDE v tmavém režimu s tapetou Aurora a otevřeným Nastavením na sbírce tapet." data-caption="MintDE v tmavém režimu, s tapetou Aurora a otevřeným Nastavením. Snímek z MintOS 26.">
-            <img src="../../assets/mintde-desktop.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Plocha</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../../assets/mintde-notes.jpg" data-alt="Aplikace Poznámky s jednou poznámkou nazvanou Merged release check." data-caption="Poznámky, jednoduchý editor pro vaše poznámky. Snímek z MintOS 26.">
-            <img src="../../assets/mintde-notes.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Poznámky</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../../assets/mintde-web.jpg" data-alt="Aplikace Web se článkem z Wikipedie přes HTTPS, se stylovaným textem, odkazy a infoboxem s fotkou." data-caption="Aplikace Web, která vykresluje stránku přes HTTPS. Snímek z MintOS 26.">
-            <img src="../../assets/mintde-web.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Web</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../../assets/mintde-terminal.jpg" data-alt="Terminál MintDE spouští hello, sysinfo a skripty v Lua." data-caption="Terminál, který spouští malé programy a skripty. Snímek z MintOS 26.">
-            <img src="../../assets/mintde-terminal.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Terminál</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../../assets/mintde-setup.jpg" data-alt="Úvodní stránka Průvodce nastavením MintOS s velkým pozdravem a tlačítkem Začít." data-caption="Průvodce nastavením při prvním spuštění. Snímek z MintOS 26.">
-            <img src="../../assets/mintde-setup.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Nastavení</span>
-          </button>
+        <div class="cards reveal">
+          <article class="card">
+            <h3>Horní lišta</h3>
+            <p>Plovoucí tmavé pilulky napříč horním okrajem. Vlevo systémové menu a menu otevřené aplikace, vpravo stavová pilulka a hodiny.</p>
+          </article>
+          <article class="card">
+            <h3>Dok</h3>
+            <p>Tmavý skleněný pruh dole, s bílými ikonami aplikací a jemným stínem.</p>
+          </article>
+          <article class="card">
+            <h3>Systémové menu</h3>
+            <p>O MintOS, Nastavení systému, Vynutit ukončení, Uspat, Restartovat, Vypnout a Odhlásit uživatele.</p>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <div class="cards reveal" style="margin-top: 56px;">
-          <article class="card">
-            <h3>Přenesená</h3>
-            <p>MintDE 2.5 si zachovává desktop, widgety a aplikace.</p>
-          </article>
-          <article class="card">
-            <h3>Na jádře Arch</h3>
-            <p>Běží na jádře a userlandu Arch Linuxu. Obraz jde přes framebuffer Linuxu a už běží jako Wayland server oken.</p>
-          </article>
-          <article class="card">
-            <h3>Ještě se dokončuje</h3>
-            <p>Plocha se na obrazu spouští. Kliky, Soubory a většina aplikací se ještě testují.</p>
-          </article>
+    <!-- ============ TAPETA ============ -->
+    <section class="section" id="wallpaper" aria-labelledby="wallpaper-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Tapeta</p>
+          <h2 class="h2" id="wallpaper-title">Světlá a tmavá.</h2>
+          <p class="lede">Tapeta MintOS 27 má světlou verzi a tmavou verzi.</p>
+        </header>
+
+        <div class="shots reveal">
+          <figure class="shot">
+            <img src="../../assets/mintos27-wallpaper-light.webp" width="1920" height="1080" loading="lazy"
+                 alt="Tapeta MintOS 27 ve světlé verzi: pastelově zelené vlny a zářící 27 dole.">
+            <figcaption>Světlá</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../../assets/mintos27-wallpaper-dark.webp" width="1920" height="1080" loading="lazy"
+                 alt="Tapeta MintOS 27 v tmavé verzi: tyrkysové vlny a zářící 27 dole.">
+            <figcaption>Tmavá</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -170,52 +167,8 @@
       </div>
     </section>
 
-    <!-- ============ CO SE MĚNÍ ============ -->
-    <section class="section" id="carries-over" aria-labelledby="carries-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Co se mění</p>
-          <h2 class="h2" id="carries-title">Co zůstává.</h2>
-          <p class="lede">Zachováváme desktop a aplikace. Arch převezme operační vrstvu pod nimi.</p>
-        </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>Přeneseno z MintOS 26</h3>
-            <ul>
-              <li>MintDE 2.5: desktop, widgety a nastavení</li>
-              <li>Soubory, Poznámky, Terminál, Nastavení, Web, TextEdit, Náhled, Archiv, Kalkulačka, Monitor systému a Síť</li>
-              <li>Webový engine, bez JavaScriptu a videa na stránkách, jako ve verzi 26.6</li>
-              <li>Písmo Inter, ikony, tapety a zvuky</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Dodává Arch</h3>
-            <ul>
-              <li>Jádro Linuxu, jeho ovladače a podpora hardwaru</li>
-              <li>systemd-boot pro start v UEFI</li>
-              <li>NetworkManager, se systémovou knihovnou TLS pro aplikaci Web</li>
-              <li>Mesa, libdrm a libinput pro grafiku a vstup</li>
-              <li>PipeWire pro zvuk a ext4 na nainstalovaných systémech</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Nepřenáší se</h3>
-            <ul>
-              <li>Jádro MintOS 26 a jeho ovladače</li>
-              <li>MintFS a ovladač FAT16</li>
-              <li>Zavaděč MintOS</li>
-              <li>Diagnostické stránky hardwaru MintOS 26</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ POSTUP ============ -->
-    <section class="section section-alt" id="progress" aria-labelledby="progress-title">
+    <section class="section" id="progress" aria-labelledby="progress-title">
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">Postup</p>
@@ -231,6 +184,49 @@
           <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Firefox 162 je v obrazu. Druhý disk si po restartu udrží nainstalovaný software a domovskou složku. Nastavení vypisuje režimy obrazovky a přepnutí rozlišení funguje.</dd></div>
         </dl>
         <p class="caption reveal">Ještě neověřeno: kliknutí na Dock a Launchpad, výpis /home v Souborech a kliknutí na stránku ve Firefoxu.</p>
+      </div>
+    </section>
+
+    <!-- ============ CO SE MĚNÍ ============ -->
+    <section class="section section-alt" id="changes" aria-labelledby="changes-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Co se mění</p>
+          <h2 class="h2" id="changes-title">Co je nové a co ne.</h2>
+          <p class="lede">Desktop píšeme znovu. Arch převezme operační systém pod ním.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Přepsáno pro Wayland</h3>
+            <ul>
+              <li>MintDE je vlastní Wayland server postavený na libwayland-server</li>
+              <li>V jeho oknech běží foot a Firefox</li>
+              <li>Port MintDE 2.5 z MintOS 26 je zastavený</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Dodává Arch</h3>
+            <ul>
+              <li>Jádro Linux, jeho ovladače a podpora hardwaru</li>
+              <li>systemd-boot pro start v UEFI</li>
+              <li>NetworkManager pro síť</li>
+              <li>Mesa, libdrm a libinput pro grafiku a vstup</li>
+              <li>pacman pro balíčky a ext4 na nainstalovaných systémech</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Nepřenáší se</h3>
+            <ul>
+              <li>Jádro MintOS 26 a jeho ovladače</li>
+              <li>MintFS a ovladač FAT16</li>
+              <li>Bootloader MintOS</li>
+              <li>Diagnostické stránky hardwaru z MintOS 26</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -252,7 +248,8 @@
         <dl class="specs reveal">
           <div class="spec-row"><dt>Základ</dt><dd>Arch Linux se standardním jádrem linux</dd></div>
           <div class="spec-row"><dt>Zavádění</dt><dd>systemd-boot, pouze UEFI</dd></div>
-          <div class="spec-row"><dt>Desktop</dt><dd>MintDE 2.5 na framebufferu Linuxu, nyní jako Wayland server oken</dd></div>
+          <div class="spec-row"><dt>Desktop</dt><dd>MintDE, Wayland server napsaný pro MintOS 27</dd></div>
+          <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim, plovoucí pilulky v liště a tmavý skleněný dok, jak ukazuje cílový vzhled</dd></div>
           <div class="spec-row"><dt>Instalátor</dt><dd>archinstall s profilem MintOS</dd></div>
           <div class="spec-row"><dt>Souborový systém</dt><dd>ext4 na nainstalovaných systémech</dd></div>
           <div class="spec-row"><dt>Aktualizace</dt><dd>pacman, z balíčkového repozitáře MintOS</dd></div>
