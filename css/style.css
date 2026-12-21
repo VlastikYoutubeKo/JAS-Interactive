@@ -578,6 +578,13 @@ a:hover { text-decoration: underline; }
   margin-top: 24px;
 }
 
+.product-logo {
+  display: block;
+  width: 104px;
+  height: auto;
+  margin: 0 auto 22px;
+}
+
 .shots {
   display: grid;
   grid-template-columns: 1fr 1fr;
