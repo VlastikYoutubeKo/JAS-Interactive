@@ -22,7 +22,7 @@
     })();
   </script>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/style.css?v=5">
+  <link rel="stylesheet" href="../css/style.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -64,6 +64,60 @@
                alt="The MintDE desktop in Dark mode with the Aurora wallpaper, Settings open and the app dock along the bottom.">
         </figure>
         <p class="caption">Today&rsquo;s MintDE, running on MintOS 26. MintOS 27 keeps this desktop and runs it on Arch.</p>
+      </div>
+    </section>
+
+    <!-- ============ MINTDE (THE DESKTOP) ============ -->
+    <section class="section section-dark desk" id="mintde" aria-labelledby="mintde-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">The desktop</p>
+          <h2 class="h2" id="mintde-title">MintDE comes with it.</h2>
+          <p class="lede">MintDE is the desktop of MintOS. It was built for MintOS 26, and MintOS 27 carries it over to the Arch kernel and userland. Here it is as it runs on MintOS 26, for reference.</p>
+        </header>
+
+        <figure class="screen desk-main reveal">
+          <img id="mintde-img" src="../assets/mintde-desktop.jpg" width="1600" height="900" alt="MintDE in Dark mode with the Aurora wallpaper and Settings open on the wallpaper collection.">
+        </figure>
+        <p class="caption" id="mintde-caption">MintDE in Dark mode, with the Aurora wallpaper and Settings open. Captured on MintOS 26.</p>
+
+        <div class="desk-thumbs reveal" role="tablist" aria-label="MintDE screenshots" data-gallery data-target="mintde-img" data-caption-target="mintde-caption">
+          <button type="button" role="tab" aria-selected="true" tabindex="0" data-src="../assets/mintde-desktop.jpg" data-alt="MintDE in Dark mode with the Aurora wallpaper and Settings open on the wallpaper collection." data-caption="MintDE in Dark mode, with the Aurora wallpaper and Settings open. Captured on MintOS 26.">
+            <img src="../assets/mintde-desktop.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Desktop</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-notes.jpg" data-alt="The Notes app with one note titled Merged release check." data-caption="Notes, a simple editor for your notes. Captured on MintOS 26.">
+            <img src="../assets/mintde-notes.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Notes</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-web.jpg" data-alt="The MintOS Web app showing a Wikipedia article over HTTPS, with styled text, links and an infobox photo." data-caption="The Web app, rendering a page over HTTPS. Captured on MintOS 26.">
+            <img src="../assets/mintde-web.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Web</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-terminal.jpg" data-alt="The MintDE Terminal running hello, sysinfo and Lua scripts." data-caption="The Terminal, running small programs and scripts. Captured on MintOS 26.">
+            <img src="../assets/mintde-terminal.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Terminal</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-setup.jpg" data-alt="The MintOS Setup Assistant welcome page with a large greeting and a Get Started button." data-caption="The Setup Assistant, on first start. Captured on MintOS 26.">
+            <img src="../assets/mintde-setup.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Setup</span>
+          </button>
+        </div>
+
+        <div class="cards reveal" style="margin-top: 56px;">
+          <article class="card">
+            <h3>Carried over</h3>
+            <p>MintDE 2.5 keeps its desktop, widgets and apps.</p>
+          </article>
+          <article class="card">
+            <h3>On the Arch kernel</h3>
+            <p>It runs on the Arch kernel and userland. The display and input move to DRM and libinput, and a Wayland compositor is planned.</p>
+          </article>
+          <article class="card">
+            <h3>Still being finished</h3>
+            <p>The first image boots with it. Login, input, updates and most apps are still being tested.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -214,6 +268,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=5"></script>
+  <script src="../js/main.js?v=7"></script>
 </body>
 </html>

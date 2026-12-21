@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
 
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/style.css?v=5">
+  <link rel="stylesheet" href="../../css/style.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#main">Přeskočit na obsah</a>
@@ -54,6 +54,60 @@
                alt="Desktop MintDE v tmavém režimu s tapetou Aurora, s otevřeným Nastavením a docem dole.">
         </figure>
         <p class="caption">Dnešní MintDE na MintOS 26. MintOS 27 zachovává tento desktop a spouští ho na Arch.</p>
+      </div>
+    </section>
+
+    <!-- ============ MINTDE (PLOCHA) ============ -->
+    <section class="section section-dark desk" id="mintde" aria-labelledby="mintde-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Plocha</p>
+          <h2 class="h2" id="mintde-title">MintDE zůstává.</h2>
+          <p class="lede">MintDE je plocha MintOS. Vznikla pro MintOS 26 a MintOS 27 ji přenáší na jádro a userland Arch Linuxu. Tady je tak, jak běží na MintOS 26, pro srovnání.</p>
+        </header>
+
+        <figure class="screen desk-main reveal">
+          <img id="mintde-img" src="../../assets/mintde-desktop.jpg" width="1600" height="900" alt="MintDE v tmavém režimu s tapetou Aurora a otevřeným Nastavením na sbírce tapet.">
+        </figure>
+        <p class="caption" id="mintde-caption">MintDE v tmavém režimu, s tapetou Aurora a otevřeným Nastavením. Snímek z MintOS 26.</p>
+
+        <div class="desk-thumbs reveal" role="tablist" aria-label="Snímky MintDE" data-gallery data-target="mintde-img" data-caption-target="mintde-caption">
+          <button type="button" role="tab" aria-selected="true" tabindex="0" data-src="../../assets/mintde-desktop.jpg" data-alt="MintDE v tmavém režimu s tapetou Aurora a otevřeným Nastavením na sbírce tapet." data-caption="MintDE v tmavém režimu, s tapetou Aurora a otevřeným Nastavením. Snímek z MintOS 26.">
+            <img src="../../assets/mintde-desktop.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Plocha</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../../assets/mintde-notes.jpg" data-alt="Aplikace Poznámky s jednou poznámkou nazvanou Merged release check." data-caption="Poznámky, jednoduchý editor pro vaše poznámky. Snímek z MintOS 26.">
+            <img src="../../assets/mintde-notes.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Poznámky</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../../assets/mintde-web.jpg" data-alt="Aplikace Web se článkem z Wikipedie přes HTTPS, se stylovaným textem, odkazy a infoboxem s fotkou." data-caption="Aplikace Web, která vykresluje stránku přes HTTPS. Snímek z MintOS 26.">
+            <img src="../../assets/mintde-web.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Web</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../../assets/mintde-terminal.jpg" data-alt="Terminál MintDE spouští hello, sysinfo a skripty v Lua." data-caption="Terminál, který spouští malé programy a skripty. Snímek z MintOS 26.">
+            <img src="../../assets/mintde-terminal.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Terminál</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../../assets/mintde-setup.jpg" data-alt="Úvodní stránka Průvodce nastavením MintOS s velkým pozdravem a tlačítkem Začít." data-caption="Průvodce nastavením při prvním spuštění. Snímek z MintOS 26.">
+            <img src="../../assets/mintde-setup.jpg" width="1600" height="900" loading="lazy" alt="">
+            <span>Nastavení</span>
+          </button>
+        </div>
+
+        <div class="cards reveal" style="margin-top: 56px;">
+          <article class="card">
+            <h3>Přenesená</h3>
+            <p>MintDE 2.5 si zachovává desktop, widgety a aplikace.</p>
+          </article>
+          <article class="card">
+            <h3>Na jádře Arch</h3>
+            <p>Běží na jádře a userlandu Arch Linuxu. Zobrazení a vstup přecházejí na DRM a libinput, Wayland kompozitor je v plánu.</p>
+          </article>
+          <article class="card">
+            <h3>Ještě se dokončuje</h3>
+            <p>Prvním obrazem se spouští. Přihlášení, vstup, aktualizace a většina aplikací se ještě testuje.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -204,6 +258,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=5"></script>
+  <script src="../../js/main.js?v=7"></script>
 </body>
 </html>
