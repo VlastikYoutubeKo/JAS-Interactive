@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MintOS 27 preview — J.A.S. Interactive</title>
+  <meta name="description" content="The first MintOS 27 preview: a live image with MintDE 6.0 on Arch Linux, for testing. Alpha, not for daily use.">
+  <meta name="theme-color" content="#f5f5f7">
+
+  <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/download/">
+  <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/mintos27/download/">
+  <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/download/">
+  <script>
+    /* Language: a choice saved in the footer wins; otherwise the first browser language decides. */
+    (function () {
+      var cs = document.querySelector('link[rel="alternate"][hreflang="cs"]');
+      if (!cs || document.documentElement.lang !== 'en') return;
+      var saved = null;
+      try { saved = localStorage.getItem('jas-lang'); } catch (e) {}
+      var first = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+      if (saved ? saved === 'cs' : /^cs/i.test(first)) location.replace(cs.href);
+    })();
+  </script>
+  <link rel="icon" href="../../assets/jas-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/jas-icon.png">
+  <link rel="stylesheet" href="../../css/style.css?v=13">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../../index.html" aria-label="J.A.S. Interactive home"><img class="brand-logo" src="../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#download">Download</a>
+        <a href="#before">Before you start</a>
+        <a href="#how">How to try it</a>
+        <a href="#inside">What’s inside</a>
+        <a href="../">MintOS 27</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="product-logo reveal" src="../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="The MintOS 27 logo, a squircle with the number 27 over a teal wave.">
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Preview &middot; alpha</p>
+        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">Try MintOS 27.<br><span class="dim">The first preview.</span></h1>
+        <p class="tagline reveal"><span>Simple</span> <span class="tagline-light">Lightweight</span> <span class="tagline-bold">Modern</span></p>
+        <p class="lede reveal">A live image of MintOS 27: it boots from the ISO into MintDE 6.0 without installing anything. It is an alpha build for testing, not for daily use.</p>
+        <div class="cta reveal">
+          <span class="btn btn-primary is-disabled" aria-disabled="true">Download coming soon</span>
+          <a class="link-arrow" href="#before">Read this first</a>
+        </div>
+      </div>
+
+      <div class="hero-media reveal">
+        <figure class="screen">
+          <img src="../../assets/mintos27-desktop-target.webp?v=2" width="1920" height="1080"
+               alt="The MintDE design target: a dark wallpaper with a glowing 27, floating dark menu pills across the top with the weather and the clock, and a dark glass Dock with the Launchpad and the MintOS apps along the bottom.">
+        </figure>
+        <p class="caption">Design target. The preview is on its way to this look, and parts of it still differ.</p>
+      </div>
+    </section>
+
+    <!-- ============ DOWNLOAD ============ -->
+    <section class="section section-alt" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Download</p>
+          <h2 class="h2" id="download-title">The preview image.</h2>
+          <p class="lede">The image is being built and tested now. The download and its checksum appear here when it is published.</p>
+        </header>
+
+        <dl class="specs reveal">
+          <div class="spec-row"><dt>Release</dt><dd>MintOS 27 preview, alpha. Codename Vltava.</dd></div>
+          <div class="spec-row"><dt>File</dt><dd>An ISO image, about 1.9 GB</dd></div>
+          <div class="spec-row"><dt>Computer</dt><dd>A 64-bit PC (x86-64) or a virtual machine that starts with UEFI. BIOS-only computers are not supported.</dd></div>
+          <div class="spec-row"><dt>Checksum</dt><dd>A SHA-256 sum is published with the download</dd></div>
+          <div class="spec-row"><dt>Status</dt><dd>Not published yet</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ BEFORE YOU START ============ -->
+    <section class="section" id="before" aria-labelledby="before-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Before you start</p>
+          <h2 class="h2" id="before-title">It is an alpha.</h2>
+          <p class="lede">Expect things to break. Try it in a virtual machine first.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Live only</h3>
+            <p>There is no installer yet. MintOS 27 runs from the image, and what you change is gone after you shut down.</p>
+          </article>
+          <article class="card reveal">
+            <h3>No passwords</h3>
+            <p>The live user is mintos, with no password, and it can use sudo without one. Don’t sign in to your accounts or keep personal files on it.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Tested so far</h3>
+            <p>Checked in QEMU. VMware found the login problem that this build fixes, but the fix has not been tried in VMware yet. Real hardware has not been tested.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW TO TRY IT ============ -->
+    <section class="section section-alt" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">How to try it</p>
+          <h2 class="h2" id="how-title">In a virtual machine, or from a USB stick.</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Virtual machine</h3>
+            <ol class="steps">
+              <li>Create a new virtual machine for 64-bit Linux, for example “Arch Linux”</li>
+              <li>Turn on UEFI (EFI) firmware in its settings</li>
+              <li>Attach the ISO as its CD or DVD drive</li>
+              <li>Start it. At the login screen, press Enter</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <h3>USB stick</h3>
+            <ol class="steps">
+              <li>Write the ISO to a USB stick with a tool such as balenaEtcher. This erases the stick</li>
+              <li>Turn off Secure Boot in the computer’s firmware settings: the image is not signed</li>
+              <li>Start the computer from the stick, in UEFI mode</li>
+              <li>At the login screen, press Enter</li>
+            </ol>
+          </article>
+
+          <article class="card reveal">
+            <h3>Check the download</h3>
+            <p>Compare the file’s SHA-256 sum with the one on this page. On a Mac or Linux:</p>
+            <p><code class="inline">shasum -a 256 mintos-27-preview.iso</code></p>
+            <p>On Windows: <code class="inline">certutil -hashfile mintos-27-preview.iso SHA256</code></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT'S INSIDE ============ -->
+    <section class="section" id="inside" aria-labelledby="inside-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">What’s inside</p>
+          <h2 class="h2" id="inside-title">MintDE 6.0 on Arch Linux.</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>The desktop</h3>
+            <ul>
+              <li>A menu bar with the focused app’s menus</li>
+              <li>Spotlight (Meta+Space) and the Launchpad (Meta+A)</li>
+              <li>A Dock with dots, a right-click menu and reordering</li>
+              <li>A calendar with notifications, and a network menu</li>
+              <li>MintOS boot, login and lock screens</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Apps</h3>
+            <ul>
+              <li>Settings, organised like GNOME Settings</li>
+              <li>Files, Firefox and the Terminal</li>
+              <li>Text Editor, Photos, Documents, Archives, Screenshot and Calculator</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Known limits</h3>
+            <ul>
+              <li>MintOS screens are in English. A language change in Settings affects other apps only</li>
+              <li>The everyday apps have only a light MintOS skin</li>
+              <li>No blur behind the Dock yet</li>
+              <li>No installer, and no MintOS package repository yet</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cta reveal">
+          <a class="link-arrow" href="../#progress">See the progress log</a>
+          <a class="link-arrow" href="../../mintde/">About MintDE 6.0</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <img class="footer-logo" src="../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../../index.html">J.A.S. Interactive</a>
+        <a href="../">MintOS 27</a>
+        <a href="../../mintde/">MintDE</a>
+        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+      </nav>
+      <nav class="lang-switch" aria-label="Language">
+        <span>Language:</span>
+        <a href="index.html" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a>
+        <a href="../../cs/mintos27/download/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a>
+      </nav>
+      <p>Copyright &copy; 2026 J.A.S. Interactive. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js?v=11"></script>
+</body>
+</html>

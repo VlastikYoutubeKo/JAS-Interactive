@@ -23,7 +23,7 @@
   </script>
   <link rel="icon" href="../assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/jas-icon.png">
-  <link rel="stylesheet" href="../css/style.css?v=12">
+  <link rel="stylesheet" href="../css/style.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -83,7 +83,7 @@
           </article>
           <article class="card">
             <h3>The Dock</h3>
-            <p>A dark glass strip along the bottom, with white app icons and a soft shadow. It shows only apps that are installed, plus an Apps tile that opens the Launchpad.</p>
+            <p>A dark glass strip along the bottom, with white app icons and a soft shadow. It shows only apps that are installed, plus an Apps tile that opens the Launchpad. Open apps get a dot, a right-click menu offers Show, Hide, Quit and more, and pinned tiles can be dragged into a new order.</p>
           </article>
           <article class="card">
             <h3>The system menu</h3>
@@ -133,11 +133,11 @@
           </article>
           <article class="card reveal">
             <h3>The shell</h3>
-            <p>MintDE is written in Qt Quick and run by Quickshell. KWin only manages windows, and MintDE is designed not to look like KDE Plasma.</p>
+            <p>MintDE is written in Qt Quick and run by Quickshell. KWin only manages windows, and MintDE is designed not to look like KDE Plasma. Plasma’s desktop never runs; only the support for KWin’s screen locker is installed.</p>
           </article>
           <article class="card reveal">
             <h3>Login</h3>
-            <p>A MintOS boot screen, then a MintOS login screen on greetd. The live image logs in the user mintos automatically, and a log-out returns to the login screen.</p>
+            <p>A MintOS boot screen, then a MintOS login screen on SDDM, on KWin like the desktop. The lock screen has the same design. On the live image, Enter logs in the user mintos.</p>
           </article>
         </div>
       </div>
@@ -149,7 +149,7 @@
         <header class="section-head reveal">
           <p class="eyebrow">Apps</p>
           <h2 class="h2" id="apps-title">In the image, and planned.</h2>
-          <p class="lede">Four apps are in the image now. The other MintOS apps are planned and stay hidden until they exist. One switch changes all apps between light and dark.</p>
+          <p class="lede">Settings, Files, Firefox, the Terminal and six everyday KDE apps are in the image. The other MintOS apps are planned and stay hidden until they exist. One switch changes all apps between light and dark.</p>
         </header>
 
         <div class="cards">
@@ -160,6 +160,7 @@
               <li>Files, PCManFM-Qt in a MintOS skin</li>
               <li>Firefox, in the Dock’s browser tile</li>
               <li>Terminal, foot in MintOS colours</li>
+              <li>Text Editor, Photos, Documents, Archives, Screenshot and Calculator: KDE apps in the MintOS colours</li>
             </ul>
           </article>
 
@@ -214,17 +215,20 @@
               <li>The power question appears, and Esc cancels it</li>
               <li>Every Settings page opens, and the clock options change the top bar</li>
               <li>The boot and login screens draw, and a test account logs in</li>
+              <li>The first ISO built on the Mac boots to the boot screen, then the desktop</li>
+              <li>The Dock’s dots, right-click menu and reordering, Force Quit and full screen</li>
+              <li>The calendar with notifications, the network menu, and resolution, layout and language in Settings</li>
             </ul>
           </article>
 
           <article class="card reveal">
             <h3>Not checked yet</h3>
             <ul>
-              <li>An image built with all of this, booted from the start</li>
-              <li>The boot screen during a real boot</li>
+              <li>An image built with the newest fixes, and those fixes in VMware</li>
+              <li>Real hardware</li>
               <li>The desktop against the design target</li>
-              <li>A keyboard layout change without logging in again</li>
-              <li>Blur, running-app dots, and Settings for appearance and displays (phase 4)</li>
+              <li>MintOS screens in other languages: they are in English for now</li>
+              <li>Blur behind the Dock (phase 4)</li>
             </ul>
           </article>
         </div>
@@ -283,8 +287,8 @@
           <div class="spec-row"><dt>Shell</dt><dd>Qt Quick, run by Quickshell</dd></div>
           <div class="spec-row"><dt>Windows</dt><dd>KWin, with MintOS title bars</dd></div>
           <div class="spec-row"><dt>Look</dt><dd>Light and dark, following the design target</dd></div>
-          <div class="spec-row"><dt>Login</dt><dd>A MintOS login screen on greetd, with the live user logged in automatically</dd></div>
-          <div class="spec-row"><dt>Apps</dt><dd>Settings, Files, Firefox and the Terminal in the image. More are planned.</dd></div>
+          <div class="spec-row"><dt>Login</dt><dd>MintOS login and lock screens on SDDM</dd></div>
+          <div class="spec-row"><dt>Apps</dt><dd>Settings, Files, Firefox, the Terminal and six KDE apps in the image. More MintOS apps are planned.</dd></div>
           <div class="spec-row"><dt>Before</dt><dd>MintDE 2.5 on MintOS 26. The port is retired.</dd></div>
           <div class="spec-row"><dt>Status</dt><dd>In development (alpha). See Status above.</dd></div>
         </dl>
@@ -310,6 +314,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=10"></script>
+  <script src="../js/main.js?v=11"></script>
 </body>
 </html>

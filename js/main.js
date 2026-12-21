@@ -82,7 +82,7 @@
       state: 'In progress',
       goal: 'Boot the image into the MintDE 6.0 session, a Qt Quick shell on KWin.',
       check: 'The image boots into the MintDE session. The desktop matches the design target. The MintOS menu’s Restart and Shut Down work. A Wayland app, such as foot, opens in a KWin window.',
-      note: 'Checked in a virtual machine, with the new files copied into a running image: the menu bar, Spotlight, the Launchpad, clicks on the Dock, Settings, and the boot and login screens. An image built with all of it has not been booted from the start yet.'
+      note: 'The first ISO built on the Mac boots in a virtual machine to the boot screen, then the desktop. The menu bar, Spotlight, the Launchpad, the Dock, Settings and the login and lock screens are checked in a virtual machine. The newest fixes are not yet in a booted image.'
     },
     {
       name: 'MintOS apps',
@@ -95,10 +95,10 @@
     {
       name: 'Polish',
       current: false,
-      state: 'Planned',
+      state: 'In progress',
       goal: 'Blur, running-app dots, and Settings for appearance and displays.',
       check: 'The Dock blurs the windows behind it. Light and dark switch from Settings.',
-      note: ''
+      note: 'Running-app dots and the display settings are in. The blur is not done yet.'
     },
     {
       name: 'Install and packages',
@@ -141,7 +141,7 @@
       state: 'Probíhá',
       goal: 'Spustit relaci MintDE 6.0, shell v Qt Quick na KWin.',
       check: 'Obraz se spustí do relace MintDE. Desktop odpovídá cílovému obrazu. Restartovat a Vypnout v systémovém menu fungují. Aplikace pro Wayland, například foot, se otevře v okně KWin.',
-      note: 'Ověřeno ve virtuálním stroji, s novými soubory nakopírovanými do běžícího obrazu: lišta menu, Spotlight, Launchpad, kliky na Dok, Nastavení a spouštěcí a přihlašovací obrazovka. Obraz sestavený se vším tímto zatím nebyl spuštěn od začátku.'
+      note: 'První ISO sestavené na Macu se ve virtuálním stroji spustí do spouštěcí obrazovky a pak do desktopu. Lišta menu, Spotlight, Launchpad, Dok, Nastavení a přihlašovací a zamykací obrazovka jsou ověřené ve virtuálním stroji. Nejnovější opravy zatím nejsou ve spuštěném obrazu.'
     },
     {
       name: 'Aplikace MintOS',
@@ -154,10 +154,10 @@
     {
       name: 'Vyladění',
       current: false,
-      state: 'Plánováno',
+      state: 'Probíhá',
       goal: 'Rozostření, tečky běžících aplikací a nastavení vzhledu a displejů.',
       check: 'Dok rozostřuje okna za sebou. Světlý a tmavý režim se přepínají v Nastavení.',
-      note: ''
+      note: 'Tečky běžících aplikací a nastavení displejů už jsou hotové. Rozostření zatím ne.'
     },
     {
       name: 'Instalace a balíčky',

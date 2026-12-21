@@ -13,7 +13,7 @@
 
   <link rel="icon" href="../../assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="../../assets/jas-icon.png">
-  <link rel="stylesheet" href="../../css/style.css?v=12">
+  <link rel="stylesheet" href="../../css/style.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#main">Přeskočit na obsah</a>
@@ -73,7 +73,7 @@
           </article>
           <article class="card">
             <h3>Dok</h3>
-            <p>Tmavý skleněný pruh dole, s bílými ikonami a jemným stínem. Ukazuje jen nainstalované aplikace a dlaždici Aplikace, která otevře Launchpad.</p>
+            <p>Tmavý skleněný pruh dole, s bílými ikonami a jemným stínem. Ukazuje jen nainstalované aplikace a dlaždici Aplikace, která otevře Launchpad. Otevřené aplikace mají tečku, pravé tlačítko nabídne Zobrazit, Skrýt, Ukončit a další a připnuté dlaždice jde přetáhnout do nového pořadí.</p>
           </article>
           <article class="card">
             <h3>Systémové menu</h3>
@@ -123,11 +123,11 @@
           </article>
           <article class="card reveal">
             <h3>Shell</h3>
-            <p>MintDE je napsaný v Qt Quick a spouštěný přes Quickshell. KWin pouze spravuje okna a MintDE je navržen tak, aby nevypadal jako KDE Plasma.</p>
+            <p>MintDE je napsaný v Qt Quick a spouštěný přes Quickshell. KWin pouze spravuje okna a MintDE je navržen tak, aby nevypadal jako KDE Plasma. Desktop Plasmy nikdy neběží; nainstalovaná je jen podpora pro zamykací obrazovku KWin.</p>
           </article>
           <article class="card reveal">
             <h3>Přihlášení</h3>
-            <p>Spouštěcí obrazovka MintOS, pak přihlašovací obrazovka MintOS na greetd. Živý obraz automaticky přihlásí uživatele mintos a odhlášení vrátí na přihlašovací obrazovku.</p>
+            <p>Spouštěcí obrazovka MintOS, pak přihlašovací obrazovka MintOS na SDDM, na KWin stejně jako desktop. Zamykací obrazovka má stejný vzhled. Na živém obrazu přihlásí uživatele mintos klávesa Enter.</p>
           </article>
         </div>
       </div>
@@ -139,7 +139,7 @@
         <header class="section-head reveal">
           <p class="eyebrow">Aplikace</p>
           <h2 class="h2" id="apps-title">V obrazu a naplánované.</h2>
-          <p class="lede">Čtyři aplikace jsou v obrazu. Ostatní aplikace MintOS jsou naplánované a zůstávají skryté, dokud neexistují. Jeden přepínač mění všechny aplikace mezi světlým a tmavým režimem.</p>
+          <p class="lede">V obrazu jsou Nastavení, Soubory, Firefox, Terminál a šest běžných aplikací KDE. Ostatní aplikace MintOS jsou naplánované a zůstávají skryté, dokud neexistují. Jeden přepínač mění všechny aplikace mezi světlým a tmavým režimem.</p>
         </header>
 
         <div class="cards">
@@ -150,6 +150,7 @@
               <li>Soubory, PCManFM-Qt v kůži MintOS</li>
               <li>Firefox, v dlaždici prohlížeče v Docku</li>
               <li>Terminál, foot v barvách MintOS</li>
+              <li>Textový editor, Fotky, Dokumenty, Archivy, Snímek obrazovky a Kalkulačka: aplikace KDE v barvách MintOS</li>
             </ul>
           </article>
 
@@ -204,17 +205,20 @@
               <li>Otázka před vypnutím se objeví a Esc ji zruší</li>
               <li>Každá stránka Nastavení se otevře a volby hodin mění horní lištu</li>
               <li>Spouštěcí a přihlašovací obrazovka se vykreslí a testovací účet se přihlásí</li>
+              <li>První ISO sestavené na Macu se spustí do spouštěcí obrazovky a pak do desktopu</li>
+              <li>Tečky v Docku, menu na pravé tlačítko a přeřazování, Vynutit ukončení a celá obrazovka</li>
+              <li>Kalendář s oznámeními, menu sítě a v Nastavení rozlišení, rozložení a jazyk</li>
             </ul>
           </article>
 
           <article class="card reveal">
             <h3>Zatím neověřeno</h3>
             <ul>
-              <li>Obraz sestavený se vším tímto, spuštěný od začátku</li>
-              <li>Spouštěcí obrazovka při skutečném startu</li>
+              <li>Obraz s nejnovějšími opravami a tyto opravy ve VMware</li>
+              <li>Skutečný hardware</li>
               <li>Desktop oproti cílovému obrazu</li>
-              <li>Změna rozložení klávesnice bez nového přihlášení</li>
-              <li>Rozostření, tečky běžících aplikací a nastavení vzhledu a displejů (fáze 4)</li>
+              <li>Obrazovky MintOS v dalších jazycích: zatím jsou anglicky</li>
+              <li>Rozostření za Dockem (fáze 4)</li>
             </ul>
           </article>
         </div>
@@ -273,8 +277,8 @@
           <div class="spec-row"><dt>Shell</dt><dd>Qt Quick, spouštěný přes Quickshell</dd></div>
           <div class="spec-row"><dt>Okna</dt><dd>KWin, s titulkovými lištami MintOS</dd></div>
           <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim podle cílového obrazu</dd></div>
-          <div class="spec-row"><dt>Přihlášení</dt><dd>Přihlašovací obrazovka MintOS na greetd, živý uživatel se přihlásí automaticky</dd></div>
-          <div class="spec-row"><dt>Aplikace</dt><dd>Nastavení, Soubory, Firefox a Terminál v obrazu. Další jsou naplánované.</dd></div>
+          <div class="spec-row"><dt>Přihlášení</dt><dd>Přihlašovací a zamykací obrazovka MintOS na SDDM</dd></div>
+          <div class="spec-row"><dt>Aplikace</dt><dd>Nastavení, Soubory, Firefox, Terminál a šest aplikací KDE v obrazu. Další aplikace MintOS jsou naplánované.</dd></div>
           <div class="spec-row"><dt>Předchůdce</dt><dd>MintDE 2.5 na MintOS 26. Port je zrušen.</dd></div>
           <div class="spec-row"><dt>Stav</dt><dd>Ve vývoji (alfa). Viz sekci Stav.</dd></div>
         </dl>
@@ -300,6 +304,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=10"></script>
+  <script src="../../js/main.js?v=11"></script>
 </body>
 </html>

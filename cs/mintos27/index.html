@@ -13,7 +13,7 @@
 
   <link rel="icon" href="../../assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="../../assets/jas-icon.png">
-  <link rel="stylesheet" href="../../css/style.css?v=12">
+  <link rel="stylesheet" href="../../css/style.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#main">Přeskočit na obsah</a>
@@ -23,6 +23,7 @@
       <a class="brand" href="../index.html" aria-label="Domů: J.A.S. Interactive"><img class="brand-logo" src="../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
       <nav class="nav-links" id="nav-links" aria-label="Hlavní">
         <a href="../mintde/">MintDE</a>
+        <a href="download/">Náhled</a>
         <a href="#phases">Plán</a>
         <a href="#progress">Postup</a>
         <a href="#changes">Co se mění</a>
@@ -48,7 +49,8 @@
         <p class="tagline reveal"><span>Jednoduchý</span> <span class="tagline-light">Lehký</span> <span class="tagline-bold">Moderní</span></p>
         <p class="lede reveal">Operační systém na jádře a userlandu Arch Linuxu s desktopem MintDE 6.0, novým shellem na KWin. Obraz se spouští do přihlášení a nový desktop se na něm staví. Velká část systému je ještě nedokončená.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="../mintde/">O MintDE 6.0</a>
+          <a class="btn btn-primary" href="download/">Získat náhled</a>
+          <a class="link-arrow" href="../mintde/">O MintDE 6.0</a>
         </div>
       </div>
 
@@ -81,7 +83,7 @@
           </article>
           <article class="card">
             <h3>Dok</h3>
-            <p>Tmavý skleněný pruh dole. Ukazuje jen nainstalované aplikace a dlaždici Aplikace pro Launchpad.</p>
+            <p>Tmavý skleněný pruh dole, s tečkou pod otevřenými aplikacemi a menu na pravé tlačítko. Ukazuje jen nainstalované aplikace a dlaždici Aplikace pro Launchpad.</p>
           </article>
           <article class="card">
             <h3>Okna</h3>
@@ -193,8 +195,10 @@
           <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Lišta menu s názvem a nabídkami aktivní aplikace, Spotlight (Meta+Mezerník) a Launchpad (Meta+A). Dok ukazuje jen nainstalované aplikace. Restartovat, Vypnout a Odhlásit se nejdřív zeptají. Ověřeno ve virtuálním stroji, se soubory nakopírovanými do běžícího obrazu.</dd></div>
           <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Nastavení je uspořádané jako Nastavení GNOME, s volbami hodin v horní liště, automatickým časem a stránkou Klávesnice. Ověřeno ve virtuálním stroji: každá stránka se otevře a volby hodin hned změní horní lištu.</dd></div>
           <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Spouštěcí a přihlašovací obrazovka MintOS. Ověřeno ve virtuálním stroji: obě vypadají jako návrh, špatné heslo se ohlásí a testovací účet se přihlásí do vlastního desktopu.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>První ISO sestavené na Macu se ve virtuálním stroji spustí do spouštěcí obrazovky MintOS a pak do desktopu.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Opravy z prvního vnějšího testu: tečky v Docku, menu na pravé tlačítko a přeřazování, Vynutit ukončení pro otevřené aplikace, celá obrazovka, kalendář s oznámeními, menu sítě a v Nastavení rozlišení, rozložení klávesnice a jazyk. Textový editor, Fotky, Dokumenty a další aplikace KDE v barvách MintOS. Přihlašovací a zamykací obrazovka na SDDM. Ověřeno ve virtuálním stroji.</dd></div>
         </dl>
-        <p class="caption reveal">Ještě neověřeno: obraz sestavený se vším tímto a spuštěný od začátku, spouštěcí obrazovka při skutečném startu a desktop oproti cílovému obrazu.</p>
+        <p class="caption reveal">Ještě neověřeno: obraz s nejnovějšími opravami, VMware s těmito opravami, skutečný hardware a desktop oproti novému návrhu.</p>
       </div>
     </section>
 
@@ -214,7 +218,7 @@
               <li>MintDE 6.0, shell v Qt Quick, spouštěný přes Quickshell</li>
               <li>KWin spravuje okna s titulkovými lištami MintOS</li>
               <li>Lišta menu, Spotlight a Launchpad</li>
-              <li>Nastavení, Soubory, Firefox a Terminál jsou v obrazu, v podobě MintOS</li>
+              <li>Nastavení, Soubory, Firefox, Terminál a běžné aplikace KDE, v podobě MintOS</li>
               <li>Další aplikace MintOS v Qt Quick jsou naplánované</li>
             </ul>
           </article>
@@ -226,7 +230,7 @@
               <li>systemd-boot pro start v UEFI</li>
               <li>NetworkManager pro síť</li>
               <li>Mesa, libdrm a libinput pro grafiku a vstup</li>
-              <li>greetd, který spouští přihlašovací obrazovku MintOS</li>
+              <li>SDDM, který ukazuje přihlašovací a zamykací obrazovku MintOS</li>
               <li>pacman pro balíčky a ext4 na nainstalovaných systémech</li>
             </ul>
           </article>
@@ -266,8 +270,8 @@
           <div class="spec-row"><dt>Zavádění</dt><dd>systemd-boot, pouze UEFI</dd></div>
           <div class="spec-row"><dt>Desktop</dt><dd>MintDE 6.0, shell v Qt Quick na KWin</dd></div>
           <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim podle cílového obrazu. Aplikace se přepínají s ním.</dd></div>
-          <div class="spec-row"><dt>Aplikace</dt><dd>Nastavení, Soubory, Firefox a Terminál jsou v obrazu. Další jsou naplánované.</dd></div>
-          <div class="spec-row"><dt>Přihlášení</dt><dd>Přihlašovací obrazovka MintOS na greetd. Živý obraz přihlásí uživatele mintos automaticky.</dd></div>
+          <div class="spec-row"><dt>Aplikace</dt><dd>Nastavení, Soubory, Firefox, Terminál, Textový editor, Fotky, Dokumenty, Archivy, Snímek obrazovky a Kalkulačka. Další aplikace MintOS jsou naplánované.</dd></div>
+          <div class="spec-row"><dt>Přihlášení</dt><dd>Přihlašovací a zamykací obrazovka MintOS na SDDM. Na živém obrazu přihlásí uživatele mintos klávesa Enter.</dd></div>
           <div class="spec-row"><dt>Instalátor</dt><dd>archinstall s profilem MintOS</dd></div>
           <div class="spec-row"><dt>Souborový systém</dt><dd>ext4 na nainstalovaných systémech</dd></div>
           <div class="spec-row"><dt>Aktualizace</dt><dd>pacman, z balíčkového repozitáře MintOS</dd></div>
@@ -284,6 +288,7 @@
         <a href="../index.html">J.A.S. Interactive</a>
         <a href="../mintde/">MintDE</a>
         <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+        <a href="download/">Náhled MintOS 27</a>
         <a href="#phases">Plán MintOS 27</a>
         <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
       </nav>
@@ -296,6 +301,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=10"></script>
+  <script src="../../js/main.js?v=11"></script>
 </body>
 </html>
