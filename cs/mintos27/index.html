@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MintOS 27, založený na Arch — J.A.S. Interactive</title>
-  <meta name="description" content="MintOS 27 je desktopová distribuce postavená na Arch Linuxu. Desktop MintDE je napsaný znovu pro Wayland. Ve vývoji.">
+  <meta name="description" content="MintOS 27 je desktopová distribuce postavená na Arch Linuxu. Jeho desktop, MintDE 6.0, je nový shell na KWin. Ve vývoji.">
   <meta name="theme-color" content="#f5f5f7">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
@@ -44,9 +44,9 @@
         <img class="wordmark reveal" src="../../assets/wordmark-mintos-black.png?v=3" width="220" height="50" alt="MintOS">
         <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Ve vývoji</p>
         <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintOS 27.<br><span class="dim">Postaveno na Arch.</span></h1>
-        <p class="lede reveal">Operační systém na jádře a userlandu Arch Linuxu s desktopem MintDE, který jsme napsali znovu pro Wayland. Obraz se spouští do přihlášení a desktop na něm běží. Velká část systému je ještě nedokončená.</p>
+        <p class="lede reveal">Operační systém na jádře a userlandu Arch Linuxu s desktopem MintDE 6.0, novým shellem na KWin. Obraz se spouští do přihlášení a nový desktop se na něm staví. Velká část systému je ještě nedokončená.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="#desktop">Zobrazit desktop</a>
+          <a class="btn btn-primary" href="../mintde/">O MintDE 6.0</a>
         </div>
       </div>
 
@@ -64,26 +64,26 @@
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">Desktop</p>
-          <h2 class="h2" id="desktop-title">MintDE, napsaný znovu pro Wayland.</h2>
-          <p class="lede">Port desktopu MintDE z MintOS 26 jsme zastavili. MintDE je nyní vlastní Wayland server se vzhledem z obrázku nahoře: plovoucí pilulky v horní liště, tmavé sklo a tapeta ve světlé i tmavé verzi. Obrázek je cíl. Deník postupu říká, co je ověřeno.</p>
+          <h2 class="h2" id="desktop-title">MintDE 6.0, nový shell na KWin.</h2>
+          <p class="lede">MintDE 6.0 je shell napsaný v Qt Quick. KWin spravuje okna a MintDE nevypadá jako KDE Plasma. Vzhled vychází z cílového obrazu výše. Deník postupu říká, co je ověřeno.</p>
         </header>
 
         <div class="cta reveal">
-          <a class="btn btn-primary" href="../mintde/">Zobrazit MintDE</a>
+          <a class="btn btn-primary" href="../mintde/">O MintDE 6.0</a>
         </div>
 
         <div class="cards reveal">
           <article class="card">
             <h3>Horní lišta</h3>
-            <p>Plovoucí tmavé pilulky napříč horním okrajem. Vlevo systémové menu a menu otevřené aplikace, vpravo stavová pilulka a hodiny.</p>
+            <p>Menu aktivní aplikace, nebo její název a menu Okno. Vpravo stavová pilulka a hodiny.</p>
           </article>
           <article class="card">
             <h3>Dok</h3>
-            <p>Tmavý skleněný pruh dole, s bílými ikonami aplikací a jemným stínem.</p>
+            <p>Tmavý skleněný pruh dole, s bílými ikonami aplikací. Firefox vyplňuje dlaždici prohlížeče, dokud se nenainstaluje Chrome nebo Chromium.</p>
           </article>
           <article class="card">
-            <h3>Systémové menu</h3>
-            <p>O MintOS, Nastavení systému, Vynutit ukončení, Uspat, Restartovat, Vypnout a Odhlásit uživatele.</p>
+            <h3>Okna</h3>
+            <p>KWin kreslí titulkovou lištu každého okna podle motivu MintOS: semafor vlevo, vycentrovaný název a jemný stín, ve světlé i tmavé verzi.</p>
           </article>
         </div>
       </div>
@@ -132,13 +132,13 @@
                 <span class="stop-dot">1</span><span class="stop-label">Základ Arch</span>
               </button>
               <button class="stop is-current" type="button" role="tab" id="stop-2" aria-controls="phase-panel" aria-selected="true" tabindex="0">
-                <span class="stop-dot">2</span><span class="stop-label">MintDE na Linuxu</span>
+                <span class="stop-dot">2</span><span class="stop-label">Shell MintDE 6.0</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-3" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
-                <span class="stop-dot">3</span><span class="stop-label">Aplikace na Arch</span>
+                <span class="stop-dot">3</span><span class="stop-label">Aplikace MintOS</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-4" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
-                <span class="stop-dot">4</span><span class="stop-label">Wayland</span>
+                <span class="stop-dot">4</span><span class="stop-label">Vyladění</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-5" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
                 <span class="stop-dot">5</span><span class="stop-label">Instalace a balíčky</span>
@@ -154,7 +154,7 @@
               <p class="kicker" id="phase-kicker">Fáze 2</p>
               <span class="status pill is-current" id="phase-state">Probíhá</span>
             </div>
-            <h3 class="phase-name" id="phase-name">MintDE na Linuxu</h3>
+            <h3 class="phase-name" id="phase-name">Shell MintDE 6.0</h3>
             <div class="phase-grid">
               <div>
                 <h4>Cíl</h4>
@@ -182,12 +182,14 @@
 
         <dl class="specs reveal">
           <div class="spec-row"><dt><time datetime="2026-12-20">20. prosince 2026</time></dt><dd>Napsán plán, inventář a kostra obrazu. Živé ISO Arch Linux 2026.12.01 je staženo a jeho součet SHA-256 se shoduje s oficiálním.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-20">20. prosince 2026</time></dt><dd>Obraz se sestavuje na Arch Linuxu přes GitHub Actions. Sestavené ISO se přes UEFI spustí do přihlášení MintOS a systém se hlásí jako MintOS 27.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-20">20. prosince 2026</time></dt><dd>Obraz se sestavuje na GitHub Actions, na nativním Arch. Sestavené ISO se přes UEFI spustí do přihlášení MintOS a systém se hlásí jako MintOS 27.</dd></div>
           <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Přidána klíčenka pro pacman. Balíčky se instalují s ověřenými podpisy a nano se nainstaluje.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>MintDE běží na obrazu ve virtuálním stroji, s Dockem a asistentem nastavení. Vstup z klávesnice funguje a terminál foot běží v okně MintDE.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Firefox 162 je v obrazu. Druhý disk si po restartu udrží nainstalovaný software a domovskou složku. Nastavení vypisuje režimy obrazovky.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Na prvním portu desktopu, který byl ještě tentýž den zrušen: desktop se na obrazu spustí ve virtuálním stroji, foot a Firefox 162 běží v oknech a druhý disk si po restartu udrží nainstalovaný software a domovskou složku.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Panel Displeje je opraven: ukazuje jen aktivní režim. Přepnutí rozlišení nikdy nefungovalo, takže dřívější výsledek byl chybný.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>MintDE 6.0 nahrazuje port: shell v Qt Quick na KWin, podle cílového obrazu. Náhled v CI vykresluje desktop pro srovnání s cílem.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Soubory, Nastavení a Firefox jsou v Docku, Terminál používá barvy MintOS a každé okno má titulkovou lištu MintOS. Ověřeno v CI na virtuálním displeji, jako běžný uživatel.</dd></div>
         </dl>
-        <p class="caption reveal">Ještě neověřeno: kliknutí na Dock a Launchpad, výpis /home v Souborech a kliknutí na stránku ve Firefoxu.</p>
+        <p class="caption reveal">Ještě neověřeno: MintDE 6.0 ve virtuálním stroji, desktop oproti cílovému obrazu, Restartovat a Vypnout v menu MintOS, kliky na Dock a výpis /home v Souborech.</p>
       </div>
     </section>
 
@@ -197,16 +199,17 @@
         <header class="section-head reveal">
           <p class="eyebrow">Co se mění</p>
           <h2 class="h2" id="changes-title">Co je nové a co ne.</h2>
-          <p class="lede">Desktop píšeme znovu. Arch převezme operační systém pod ním.</p>
+          <p class="lede">Desktop je nový. Arch převezme operační systém pod ním.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
-            <h3>Přepsáno pro Wayland</h3>
+            <h3>Nový desktop</h3>
             <ul>
-              <li>MintDE je vlastní Wayland server postavený na libwayland-server</li>
-              <li>V jeho oknech běží foot a Firefox</li>
-              <li>Port MintDE 2.5 z MintOS 26 je zastavený</li>
+              <li>MintDE 6.0, shell v Qt Quick, spouštěný přes Quickshell</li>
+              <li>KWin spravuje okna s titulkovými lištami MintOS</li>
+              <li>Nastavení, Soubory, Firefox a Terminál jsou v obrazu, v podobě MintOS</li>
+              <li>Další aplikace MintOS v Qt Quick jsou naplánované</li>
             </ul>
           </article>
 
@@ -217,6 +220,7 @@
               <li>systemd-boot pro start v UEFI</li>
               <li>NetworkManager pro síť</li>
               <li>Mesa, libdrm a libinput pro grafiku a vstup</li>
+              <li>greetd, který spouští relaci</li>
               <li>pacman pro balíčky a ext4 na nainstalovaných systémech</li>
             </ul>
           </article>
@@ -228,6 +232,7 @@
               <li>MintFS a ovladač FAT16</li>
               <li>Bootloader MintOS</li>
               <li>Diagnostické stránky hardwaru z MintOS 26</li>
+              <li>Desktop MintDE 2.5 a jeho aplikace, které byly zrušeny</li>
             </ul>
           </article>
         </div>
@@ -252,8 +257,10 @@
         <dl class="specs reveal">
           <div class="spec-row"><dt>Základ</dt><dd>Arch Linux se standardním jádrem linux</dd></div>
           <div class="spec-row"><dt>Zavádění</dt><dd>systemd-boot, pouze UEFI</dd></div>
-          <div class="spec-row"><dt>Desktop</dt><dd>MintDE, Wayland server napsaný pro MintOS 27</dd></div>
-          <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim, plovoucí pilulky v liště a tmavý skleněný dok, jak ukazuje cílový vzhled</dd></div>
+          <div class="spec-row"><dt>Desktop</dt><dd>MintDE 6.0, shell v Qt Quick na KWin</dd></div>
+          <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim podle cílového obrazu. Aplikace se přepínají s ním.</dd></div>
+          <div class="spec-row"><dt>Aplikace</dt><dd>Nastavení, Soubory, Firefox a Terminál jsou v obrazu. Další jsou naplánované.</dd></div>
+          <div class="spec-row"><dt>Přihlášení</dt><dd>greetd. Živý obraz přihlásí uživatele mintos automaticky.</dd></div>
           <div class="spec-row"><dt>Instalátor</dt><dd>archinstall s profilem MintOS</dd></div>
           <div class="spec-row"><dt>Souborový systém</dt><dd>ext4 na nainstalovaných systémech</dd></div>
           <div class="spec-row"><dt>Aktualizace</dt><dd>pacman, z balíčkového repozitáře MintOS</dd></div>
@@ -267,8 +274,8 @@
     <div class="wrap">
       <nav class="footer-links" aria-label="Zápatí">
         <a href="../index.html">J.A.S. Interactive</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
         <a href="../mintde/">MintDE</a>
+        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
         <a href="#phases">Plán MintOS 27</a>
         <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
       </nav>
@@ -281,6 +288,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=8"></script>
+  <script src="../../js/main.js?v=9"></script>
 </body>
 </html>

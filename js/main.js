@@ -77,28 +77,28 @@
       note: 'Done. The image builds on Arch Linux on GitHub Actions and boots to a login in a virtual machine. Installing software works, with signatures checked.'
     },
     {
-      name: 'MintDE on Linux',
+      name: 'MintDE 6.0 shell',
       current: true,
       state: 'In progress',
-      goal: 'Run the MintDE desktop as a DRM session, with no X server.',
-      check: 'The desktop appears in a virtual machine. Pointer and keyboard work through libinput. Files lists /home and Terminal runs a shell.',
-      note: 'The MintDE desktop starts on the image, with the Dock and the Setup Assistant. Keyboard input works. Clicks on the Dock and Launchpad, and Files listing /home, are not tested yet.'
+      goal: 'Boot the image into the MintDE 6.0 session, a Qt Quick shell on KWin.',
+      check: 'The image boots into the MintDE session. The desktop matches the design target. The MintOS menu’s Restart and Shut Down work. A Wayland app, such as foot, opens in a KWin window.',
+      note: 'The shell’s apps are checked in CI on a virtual display. The desktop itself has not been checked in a virtual machine yet.'
     },
     {
-      name: 'Apps on Arch',
+      name: 'MintOS apps',
       current: false,
       state: 'In progress',
-      goal: 'Make every MintOS app work on Linux.',
-      check: 'Each app launches and does its main task. The Web app loads pages over system TLS, and sysinfo reads /proc.',
-      note: 'The foot terminal and Firefox 162 are in the image. Installed software and the home folder survive a reboot on a data disk. Pages in Firefox are not clicked through yet.'
+      goal: 'Build the MintOS apps in Qt Quick, and the menu bar, on the new shell.',
+      check: 'Each Dock app launches and does its main task. The top bar shows the focused app’s menus. Windows have MintOS title bars.',
+      note: 'Settings, Files, Firefox and the Terminal are in the image, and every window has a MintOS title bar. The other MintOS apps are planned.'
     },
     {
-      name: 'Wayland',
+      name: 'Polish',
       current: false,
-      state: 'In progress',
-      goal: 'Turn MintDE into a Wayland compositor, built on wlroots.',
-      check: 'A stock Wayland client, such as foot, runs inside a MintDE window.',
-      note: 'MintDE runs as a Wayland window server. foot runs in a MintDE window, and Firefox draws its page through a subsurface.'
+      state: 'Planned',
+      goal: 'Blur, running-app dots, and Settings for appearance and displays.',
+      check: 'The Dock blurs the windows behind it. Light and dark switch from Settings.',
+      note: ''
     },
     {
       name: 'Install and packages',
@@ -136,28 +136,28 @@
       note: 'Hotovo. Obraz se sestavuje na Arch Linuxu přes GitHub Actions a spouští se do přihlášení ve virtuálním stroji. Instalace softwaru funguje, s ověřenými podpisy.'
     },
     {
-      name: 'MintDE na Linuxu',
+      name: 'Shell MintDE 6.0',
       current: true,
       state: 'Probíhá',
-      goal: 'Spustit desktop MintDE jako relaci DRM, bez X serveru.',
-      check: 'Desktop se objeví ve virtuálním stroji. Ukazatel a klávesnice fungují přes libinput. Soubory ukazují /home a Terminál spouští shell.',
-      note: 'Plocha MintDE se na obrazu spouští, s Docem a Průvodcem nastavením. Vstup z klávesnice funguje. Kliky na Dock a Launchpad a výpis /home ve Souborech ještě nejsou otestovány.'
+      goal: 'Spustit relaci MintDE 6.0, shell v Qt Quick na KWin.',
+      check: 'Obraz se spustí do relace MintDE. Desktop odpovídá cílovému obrazu. Restartovat a Vypnout v systémovém menu fungují. Aplikace pro Wayland, například foot, se otevře v okně KWin.',
+      note: 'Aplikace shellu jsou ověřeny v CI na virtuálním displeji, jako běžný uživatel. Samotný desktop zatím nebyl ověřen ve virtuálním stroji.'
     },
     {
-      name: 'Aplikace na Arch',
+      name: 'Aplikace MintOS',
       current: false,
       state: 'Probíhá',
-      goal: 'Zprovoznit každou aplikaci MintOS na Linuxu.',
-      check: 'Každá aplikace se spustí a dělá svou hlavní věc. Aplikace Web načítá stránky přes systémové TLS a sysinfo čte /proc.',
-      note: 'Terminál foot a Firefox 162 jsou v obrazu. Nainstalovaný software a domovská složka přežijí restart na datovém disku. Stránky ve Firefoxu zatím neprocházíme kliky.'
+      goal: 'Postavit aplikace MintOS v Qt Quick a lištu menu na novém shellu.',
+      check: 'Každá aplikace z doku se spustí a splní svůj hlavní úkol. Horní lišta ukazuje menu aktivní aplikace. Okna mají titulkové lišty MintOS.',
+      note: 'V obrazu jsou Nastavení, Soubory, Firefox a Terminál a každé okno má titulkovou lištu MintOS. Ostatní aplikace MintOS jsou naplánované.'
     },
     {
-      name: 'Wayland',
+      name: 'Vyladění',
       current: false,
-      state: 'Probíhá',
-      goal: 'Proměnit MintDE na Wayland kompozitor postavený na wlroots.',
-      check: 'Běžný klient Waylandu, například foot, běží uvnitř okna MintDE.',
-      note: 'MintDE běží jako Wayland server oken. Foot běží v okně MintDE a Firefox kreslí stránku přes podpovrch.'
+      state: 'Plánováno',
+      goal: 'Rozostření, tečky běžících aplikací a nastavení vzhledu a displejů.',
+      check: 'Dok rozostřuje okna za sebou. Světlý a tmavý režim se přepínají v Nastavení.',
+      note: ''
     },
     {
       name: 'Instalace a balíčky',

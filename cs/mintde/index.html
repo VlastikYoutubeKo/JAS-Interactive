@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MintDE, desktop MintOS 27 — J.A.S. Interactive</title>
-  <meta name="description" content="MintDE je desktop MintOS 27. Píšeme ho znovu pro Wayland jako vlastní Wayland server, se světlým a tmavým vzhledem. Ve vývoji.">
+  <title>MintDE 6.0, desktop MintOS 27 — J.A.S. Interactive</title>
+  <meta name="description" content="MintDE 6.0 je desktop MintOS 27: shell napsaný v Qt Quick, spouštěný přes Quickshell, na KWin. Ve vývoji.">
   <meta name="theme-color" content="#f5f5f7">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintde/">
@@ -23,8 +23,8 @@
       <nav class="nav-links" id="nav-links" aria-label="Hlavní">
         <a href="#look">Vzhled</a>
         <a href="#how">Jak to funguje</a>
+        <a href="#apps">Aplikace</a>
         <a href="#status">Stav</a>
-        <a href="#reference">MintDE 2.5</a>
         <a href="../mintos27/">MintOS 27</a>
       </nav>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu">
@@ -40,8 +40,8 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Ve vývoji</p>
-        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintDE.<br><span class="dim">Desktop MintOS 27.</span></h1>
-        <p class="lede reveal">MintDE je desktop MintOS. Píšeme ho znovu pro Wayland jako vlastní Wayland server, s plovoucími pilulkami v horní liště, tmavým sklem a tapetou ve světlé i tmavé verzi. Nejde o port z MintOS 26.</p>
+        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintDE 6.0.<br><span class="dim">Desktop MintOS 27.</span></h1>
+        <p class="lede reveal">MintDE je desktopový shell MintOS 27. Je napsaný v Qt Quick a spouštěný přes Quickshell, okna spravuje KWin. Jde o nový desktop, ne o port MintDE 2.5.</p>
         <div class="cta reveal">
           <a class="btn btn-primary" href="#look">Zobrazit vzhled</a>
         </div>
@@ -52,7 +52,7 @@
           <img src="../../assets/mintos27-desktop-target.webp" width="1920" height="1080"
                alt="Cílový vzhled MintDE: tmavá tapeta se zářícím 27, plovoucí tmavé pilulky v horní liště, otevřené systémové menu vlevo a tmavý skleněný dok dole.">
         </figure>
-        <p class="caption">Cílový vzhled. Takhle má MintDE vypadat a k tomu se blížíme. Nejde o snímek běžícího systému.</p>
+        <p class="caption">Cílový vzhled. Takhle má MintDE 6.0 vypadat a k tomu se blížíme. Nejde o snímek běžícího systému.</p>
       </div>
     </section>
 
@@ -62,17 +62,17 @@
         <header class="section-head reveal">
           <p class="eyebrow">Vzhled</p>
           <h2 class="h2" id="look-title">Pilulky, sklo a dvě tapety.</h2>
-          <p class="lede">Horní lišta je plovoucí a tmavá, dok je tmavé sklo s bílými ikonami. Tapeta je ve světlé verzi a v tmavé verzi.</p>
+          <p class="lede">Horní lišta je plovoucí a tmavá, dok je tmavé sklo s bílými ikonami. Vzhled vychází z cílového obrazu a aplikace se přepínají s ním.</p>
         </header>
 
         <div class="cards reveal">
           <article class="card">
             <h3>Horní lišta</h3>
-            <p>Plovoucí tmavé pilulky. Vlevo systémové menu a menu otevřené aplikace, vpravo stavová pilulka a hodiny.</p>
+            <p>Plovoucí tmavé pilulky. Vlevo menu aktivní aplikace, nebo její název a menu Okno. Vpravo stavová pilulka a hodiny.</p>
           </article>
           <article class="card">
             <h3>Dok</h3>
-            <p>Tmavý skleněný pruh dole, s bílými ikonami aplikací a jemným stínem.</p>
+            <p>Tmavý skleněný pruh dole, s bílými ikonami a jemným stínem. Firefox vyplňuje dlaždici prohlížeče, dokud se nenainstaluje Chrome nebo Chromium. Aplikace třetích stran se objeví po instalaci.</p>
           </article>
           <article class="card">
             <h3>Systémové menu</h3>
@@ -111,58 +111,109 @@
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">Jak to funguje</p>
-          <h2 class="h2" id="how-title">Vlastní Wayland server.</h2>
-          <p class="lede">MintDE je Wayland kompozitor. Aplikace se k němu připojují jako Wayland klienti a on kolem jejich oken kreslí rámy a plochu.</p>
+          <h2 class="h2" id="how-title">Shell na KWin.</h2>
+          <p class="lede">KWin je správce oken. MintDE je shell nad ním: horní lišta, dok, menu a vzhled.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
-            <h3>Jeden server</h3>
-            <p>MintDE běží jako vlastní Wayland server postavený na libwayland-server. Nepoužívá wlroots, protože MintDE už má vlastní model oken.</p>
+            <h3>KWin spravuje okna</h3>
+            <p>KWin umisťuje a skládá okna a titulkové lišty kreslí podle motivů MintOS: semafor vlevo, vycentrovaný název a jemný stín, ve světlé i tmavé verzi.</p>
           </article>
           <article class="card reveal">
-            <h3>Okna</h3>
-            <p>Klienti posílají své buffery a MintDE kreslí rám kolem každého okna. Firefox kreslí stránku přes subsurface, kterou server vykresluje a jíž směruje události myši.</p>
+            <h3>Shell</h3>
+            <p>MintDE je napsaný v Qt Quick a spouštěný přes Quickshell. KWin pouze spravuje okna a MintDE je navržen tak, aby nevypadal jako KDE Plasma.</p>
           </article>
           <article class="card reveal">
-            <h3>Start a vstup</h3>
-            <p>Desktop se spouští na framebufferu Linuxu. Vstup z klávesnice ve virtuálním stroji funguje. Kliknutí myší se teprve ověřuje.</p>
+            <h3>Přihlášení</h3>
+            <p>Relaci spouští greetd. Živý obraz automaticky přihlásí uživatele mintos a odhlášení vrátí k textovému přihlášení.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APLIKACE ============ -->
+    <section class="section" id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Aplikace</p>
+          <h2 class="h2" id="apps-title">V obrazu a naplánované.</h2>
+          <p class="lede">Čtyři aplikace jsou v obrazu. Aplikace MintOS v Qt Quick jsou naplánované a jeden přepínač mění všechny aplikace mezi světlým a tmavým režimem.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>V obrazu</h3>
+            <ul>
+              <li>Nastavení, aplikace MintOS v Qt Quick</li>
+              <li>Soubory, PCManFM-Qt v kůži MintOS</li>
+              <li>Firefox, v dlaždici prohlížeče v Docku</li>
+              <li>Terminál, foot v barvách MintOS</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Naplánované aplikace MintOS</h3>
+            <ul>
+              <li>Pošta</li>
+              <li>Kalkulačka</li>
+              <li>Malování</li>
+              <li>Poznámky</li>
+              <li>Fotoaparát</li>
+              <li>Počasí</li>
+              <li>Hudba</li>
+              <li>Zprávy</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Jeden vzhled</h3>
+            <p>Přepínač dává aplikacím Qt paletu a styl MintOS a aplikacím GTK Adwaitu, tmavou nebo světlou. Ikony jsou Papirus s tyrkysovými složkami a Inter je písmo rozhraní.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ============ STAV ============ -->
-    <section class="section" id="status" aria-labelledby="status-title">
+    <section class="section section-alt" id="status" aria-labelledby="status-title">
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">Stav</p>
           <h2 class="h2" id="status-title">Co je ověřeno.</h2>
-          <p class="lede">Výsledky z deníku postupu MintOS 27. Každý byl ověřen v QEMU, virtuálním stroji.</p>
+          <p class="lede">Výsledky z deníku postupu MintOS 27. Kontroly v CI běží na virtuálním displeji, jako běžný uživatel.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
-            <h3>Ověřeno</h3>
+            <h3>MintDE 6.0, ověřeno v CI</h3>
             <ul>
-              <li>Desktop se spustí z obrazu, s Dockem a asistentem nastavení</li>
-              <li>Vstup z klávesnice funguje a Spotlight (Command+Space) ho přijímá</li>
-              <li>Terminál foot běží v okně MintDE se svým titulkem</li>
-              <li>Ikona Terminálu v Docku a položka Terminál ve Spotlightu otevřou foot</li>
-              <li>Launchpad vypisuje položky plochy bez pomocných položek footu</li>
+              <li>Soubory se otevřou v kůži MintOS a jejich kontextové menu je stylované</li>
+              <li>Soubory se po přepnutí na světlý režim přepnou</li>
+              <li>Nastavení se spustí bez chyb QML</li>
+              <li>Nastavení mění stránku, ukazuje obrázky tapet a po přepnutí na světlý režim se přepne</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Předchozí port, ověřeno v QEMU</h3>
+            <ul>
+              <li>Plocha, Průvodce nastavením a dok se spustí z obrazu</li>
+              <li>Vstup z klávesnice funguje a Spotlight ho přijímá</li>
+              <li>foot běží v okně se svým titulkem</li>
               <li>Firefox 162 běží v okně, s panelem karet, lištou a stránkou</li>
-              <li>Nastavení vypisuje režimy obrazovky</li>
             </ul>
           </article>
 
           <article class="card reveal">
             <h3>Zatím neověřeno</h3>
             <ul>
-              <li>Kliknutí na Dock a Launchpad</li>
+              <li>MintDE 6.0 ve virtuálním stroji</li>
+              <li>Desktop oproti cílovému obrazu</li>
+              <li>Restartovat a Vypnout v menu MintOS</li>
+              <li>Aplikace pro Wayland, například foot, v okně KWin</li>
+              <li>Kliky na Dok a spouštění aplikací</li>
               <li>Výpis /home v Souborech</li>
-              <li>Kliknutí na stránku ve Firefoxu</li>
-              <li>Změna rozlišení. Zatím nefunguje, proto panel Displeje ukazuje jen aktivní režim.</li>
-              <li>Vzhled, který odpovídá cílovému obrazu. Ten se ještě dokončuje.</li>
+              <li>Rozostření, tečky běžících aplikací a nastavení vzhledu a displejů (fáze 4)</li>
             </ul>
           </article>
         </div>
@@ -174,8 +225,8 @@
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">MintDE 2.5</p>
-          <h2 class="h2" id="reference-title">Desktop, odkud přecházíme.</h2>
-          <p class="lede">MintDE 2.5 je desktop MintOS 26. Port na Arch jsme zastavili a MintDE píšeme znovu. Snímky jsou z MintOS 26, pro srovnání.</p>
+          <h2 class="h2" id="reference-title">Port, který jsme zrušili.</h2>
+          <p class="lede">MintDE 2.5 byl desktop MintOS 26. Port na Arch jsme 21. prosince zrušili a MintDE 6.0 ho nahrazuje. Snímky jsou z MintOS 26, pro srovnání.</p>
         </header>
 
         <figure class="screen desk-main reveal">
@@ -209,7 +260,7 @@
     </section>
 
     <!-- ============ PŘEHLED ============ -->
-    <section class="section section-alt" id="specs" aria-labelledby="specs-title">
+    <section class="section" id="specs" aria-labelledby="specs-title">
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">Přehled</p>
@@ -217,13 +268,14 @@
         </header>
 
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Co je</dt><dd>Desktop systému MintOS 27</dd></div>
-          <div class="spec-row"><dt>Server</dt><dd>Vlastní Wayland server postavený na libwayland-server</dd></div>
-          <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim, plovoucí pilulky a tmavý skleněný dok</dd></div>
-          <div class="spec-row"><dt>Při startu</dt><dd>Framebuffer Linuxu</dd></div>
-          <div class="spec-row"><dt>Běží na</dt><dd>Arch Linux se standardním jádrem linux</dd></div>
-          <div class="spec-row"><dt>Předchůdce</dt><dd>MintDE 2.5 na MintOS 26. Port je zastavený.</dd></div>
-          <div class="spec-row"><dt>Stav</dt><dd>Ve vývoji. Viz sekci Stav.</dd></div>
+          <div class="spec-row"><dt>Co je</dt><dd>Desktop MintOS 27, verze 6.0</dd></div>
+          <div class="spec-row"><dt>Shell</dt><dd>Qt Quick, spouštěný přes Quickshell</dd></div>
+          <div class="spec-row"><dt>Okna</dt><dd>KWin, s titulkovými lištami MintOS</dd></div>
+          <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim podle cílového obrazu</dd></div>
+          <div class="spec-row"><dt>Přihlášení</dt><dd>greetd, živý uživatel se přihlásí automaticky</dd></div>
+          <div class="spec-row"><dt>Aplikace</dt><dd>Nastavení, Soubory, Firefox a Terminál v obrazu. Další jsou naplánované.</dd></div>
+          <div class="spec-row"><dt>Předchůdce</dt><dd>MintDE 2.5 na MintOS 26. Port je zrušen.</dd></div>
+          <div class="spec-row"><dt>Stav</dt><dd>Ve vývoji (alfa). Viz sekci Stav.</dd></div>
         </dl>
       </div>
     </section>
@@ -246,6 +298,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=8"></script>
+  <script src="../../js/main.js?v=9"></script>
 </body>
 </html>

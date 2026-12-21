@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MintDE, the desktop of MintOS 27 — J.A.S. Interactive</title>
-  <meta name="description" content="MintDE is the desktop of MintOS 27. It is written again for Wayland as its own Wayland server, with a light and dark look. In development.">
+  <title>MintDE 6.0, the desktop of MintOS 27 — J.A.S. Interactive</title>
+  <meta name="description" content="MintDE 6.0 is the desktop of MintOS 27: a shell written in Qt Quick, run by Quickshell, on KWin. In development.">
   <meta name="theme-color" content="#f5f5f7">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintde/">
@@ -33,8 +33,8 @@
       <nav class="nav-links" id="nav-links" aria-label="Primary">
         <a href="#look">The look</a>
         <a href="#how">How it works</a>
+        <a href="#apps">Apps</a>
         <a href="#status">Status</a>
-        <a href="#reference">MintDE 2.5</a>
         <a href="../mintos27/">MintOS 27</a>
       </nav>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
@@ -50,8 +50,8 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>In development</p>
-        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintDE.<br><span class="dim">The desktop of MintOS 27.</span></h1>
-        <p class="lede reveal">MintDE is the desktop of MintOS. It is written again for Wayland, as its own Wayland server, with floating menu pills, dark glass and a wallpaper in light and dark. It is not ported from MintOS 26.</p>
+        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintDE 6.0.<br><span class="dim">The desktop of MintOS 27.</span></h1>
+        <p class="lede reveal">MintDE is the desktop shell of MintOS 27. It is written in Qt Quick and run by Quickshell, and KWin manages the windows. It is a new desktop, not a port of MintDE 2.5.</p>
         <div class="cta reveal">
           <a class="btn btn-primary" href="#look">See how it looks</a>
         </div>
@@ -62,7 +62,7 @@
           <img src="../assets/mintos27-desktop-target.webp" width="1920" height="1080"
                alt="The MintDE design target: a dark wallpaper with a glowing 27, floating dark menu pills across the top, the System menu open on the left and a dark glass dock along the bottom.">
         </figure>
-        <p class="caption">Design target. This is the look MintDE is being built towards. It is not a capture of the running system.</p>
+        <p class="caption">Design target. This is the look MintDE 6.0 is being built towards. It is not a capture of the running system.</p>
       </div>
     </section>
 
@@ -72,17 +72,17 @@
         <header class="section-head reveal">
           <p class="eyebrow">The look</p>
           <h2 class="h2" id="look-title">Pills, glass and two wallpapers.</h2>
-          <p class="lede">The top bar floats as dark pills, and the dock is dark glass with white icons. The wallpaper comes in a light version and a dark version.</p>
+          <p class="lede">The top bar floats as dark pills, and the Dock is dark glass with white icons. The look follows the design target, and the apps switch with it.</p>
         </header>
 
         <div class="cards reveal">
           <article class="card">
             <h3>The top bar</h3>
-            <p>Floating dark pills. The system menu and the menus of the open app sit on the left. The status pill and the clock sit on the right.</p>
+            <p>Floating dark pills. The focused app’s own menus, or its name and a Window menu, sit on the left. The status pill and the clock sit on the right.</p>
           </article>
           <article class="card">
-            <h3>The dock</h3>
-            <p>A dark glass strip along the bottom, with white app icons and a soft shadow.</p>
+            <h3>The Dock</h3>
+            <p>A dark glass strip along the bottom, with white app icons and a soft shadow. Firefox fills the browser tile until Chrome or Chromium is installed. Third-party apps appear once they are installed.</p>
           </article>
           <article class="card">
             <h3>The system menu</h3>
@@ -121,58 +121,109 @@
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">How it works</p>
-          <h2 class="h2" id="how-title">Its own Wayland server.</h2>
-          <p class="lede">MintDE is a Wayland compositor. Apps connect to it as Wayland clients, and it draws the window frames and the desktop around them.</p>
+          <h2 class="h2" id="how-title">A shell on KWin.</h2>
+          <p class="lede">KWin is the window manager. MintDE is the shell on top of it: the top bar, the Dock, the menus and the look.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
-            <h3>One server</h3>
-            <p>MintDE runs as its own Wayland server, built on libwayland-server. It does not use wlroots, because MintDE already has its own window model.</p>
+            <h3>KWin manages windows</h3>
+            <p>KWin places and stacks the windows, and it draws their title bars from MintOS themes: traffic lights on the left, a centred title and a soft shadow, in dark and light.</p>
           </article>
           <article class="card reveal">
-            <h3>Windows</h3>
-            <p>Clients send their buffers, and MintDE draws the frame around each window. Firefox draws its page through a subsurface, which the server draws and routes pointer events to.</p>
+            <h3>The shell</h3>
+            <p>MintDE is written in Qt Quick and run by Quickshell. KWin only manages windows, and MintDE is designed not to look like KDE Plasma.</p>
           </article>
           <article class="card reveal">
-            <h3>Start and input</h3>
-            <p>The desktop starts on the Linux framebuffer. Keyboard input works in the virtual machine. Pointer clicks are still being tested.</p>
+            <h3>Login</h3>
+            <p>greetd starts the session. The live image logs in the user mintos automatically, and a log-out returns to a text login.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APPS ============ -->
+    <section class="section" id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Apps</p>
+          <h2 class="h2" id="apps-title">In the image, and planned.</h2>
+          <p class="lede">Four apps are in the image now. The MintOS apps in Qt Quick are planned, and one switch changes all apps between light and dark.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>In the image</h3>
+            <ul>
+              <li>Settings, a MintOS app in Qt Quick</li>
+              <li>Files, PCManFM-Qt in a MintOS skin</li>
+              <li>Firefox, in the Dock’s browser tile</li>
+              <li>Terminal, foot in MintOS colours</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Planned MintOS apps</h3>
+            <ul>
+              <li>Mail</li>
+              <li>Calculator</li>
+              <li>Paint</li>
+              <li>Notes</li>
+              <li>Camera</li>
+              <li>Weather</li>
+              <li>Music</li>
+              <li>Messages</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>One look</h3>
+            <p>The switch gives Qt apps a MintOS palette and style sheet, and GTK apps Adwaita, dark or light. Icons are Papirus with cyan folders, and Inter is the interface font.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ============ STATUS ============ -->
-    <section class="section" id="status" aria-labelledby="status-title">
+    <section class="section section-alt" id="status" aria-labelledby="status-title">
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">Status</p>
           <h2 class="h2" id="status-title">What has been checked.</h2>
-          <p class="lede">These results come from the MintOS 27 progress log. Each one was checked in QEMU, a virtual machine.</p>
+          <p class="lede">These results come from the MintOS 27 progress log. The CI checks run on a virtual display, as a normal user.</p>
         </header>
 
         <div class="cards">
           <article class="card reveal">
-            <h3>Checked</h3>
+            <h3>MintDE 6.0, checked in CI</h3>
             <ul>
-              <li>The desktop starts on the image, with the Dock and the Setup Assistant</li>
-              <li>Keyboard input works, and Spotlight (Command+Space) takes it</li>
-              <li>foot runs in a MintDE window, with its title</li>
-              <li>The Dock's Terminal icon and Spotlight's Terminal open foot</li>
-              <li>The Launchpad lists the desktop entries, without foot's helpers</li>
+              <li>Files opens in its MintOS skin, and its context menu is styled</li>
+              <li>Files follows a live switch to light</li>
+              <li>Settings starts with no QML errors</li>
+              <li>Settings changes page, shows the wallpaper pictures and follows the switch to light</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>The earlier port, checked in QEMU</h3>
+            <ul>
+              <li>The desktop, the Setup Assistant and the Dock start on the image</li>
+              <li>Keyboard input works, and Spotlight takes it</li>
+              <li>foot runs in a window, with its title</li>
               <li>Firefox 162 runs in a window, with its tabs, toolbar and page showing</li>
-              <li>Settings lists the screen modes</li>
             </ul>
           </article>
 
           <article class="card reveal">
             <h3>Not checked yet</h3>
             <ul>
-              <li>Clicks on the Dock and the Launchpad</li>
+              <li>MintDE 6.0 in a virtual machine</li>
+              <li>The desktop against the design target</li>
+              <li>The MintOS menu’s Restart and Shut Down</li>
+              <li>A Wayland app, such as foot, in a KWin window</li>
+              <li>Dock clicks and app launches</li>
               <li>Files listing /home</li>
-              <li>Clicks inside a Firefox page</li>
-              <li>Changing the screen resolution. It does not work yet, so Displays shows only the mode in use.</li>
-              <li>The look matching the design target, which is still being built</li>
+              <li>Blur, running-app dots, and Settings for appearance and displays (phase 4)</li>
             </ul>
           </article>
         </div>
@@ -184,8 +235,8 @@
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">MintDE 2.5</p>
-          <h2 class="h2" id="reference-title">The desktop we are moving from.</h2>
-          <p class="lede">MintDE 2.5 is the desktop of MintOS 26. The port to Arch is stopped, and the new MintDE is written again. These screenshots are from MintOS 26, for reference.</p>
+          <h2 class="h2" id="reference-title">The port we retired.</h2>
+          <p class="lede">MintDE 2.5 was the desktop of MintOS 26. The port to Arch was retired on 21 December, and MintDE 6.0 replaces it. The screenshots are from MintOS 26, for reference.</p>
         </header>
 
         <figure class="screen desk-main reveal">
@@ -219,7 +270,7 @@
     </section>
 
     <!-- ============ SPECS ============ -->
-    <section class="section section-alt" id="specs" aria-labelledby="specs-title">
+    <section class="section" id="specs" aria-labelledby="specs-title">
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">At a glance</p>
@@ -227,13 +278,14 @@
         </header>
 
         <dl class="specs reveal">
-          <div class="spec-row"><dt>What it is</dt><dd>The desktop of MintOS 27</dd></div>
-          <div class="spec-row"><dt>Server</dt><dd>Its own Wayland server, built on libwayland-server</dd></div>
-          <div class="spec-row"><dt>Look</dt><dd>Light and dark, with floating menu pills and a dark glass dock</dd></div>
-          <div class="spec-row"><dt>At start</dt><dd>The Linux framebuffer</dd></div>
-          <div class="spec-row"><dt>Runs on</dt><dd>Arch Linux, with the stock linux kernel</dd></div>
-          <div class="spec-row"><dt>Before</dt><dd>MintDE 2.5 on MintOS 26. The port is stopped.</dd></div>
-          <div class="spec-row"><dt>Status</dt><dd>In development. See Status above.</dd></div>
+          <div class="spec-row"><dt>What it is</dt><dd>The desktop of MintOS 27, version 6.0</dd></div>
+          <div class="spec-row"><dt>Shell</dt><dd>Qt Quick, run by Quickshell</dd></div>
+          <div class="spec-row"><dt>Windows</dt><dd>KWin, with MintOS title bars</dd></div>
+          <div class="spec-row"><dt>Look</dt><dd>Light and dark, following the design target</dd></div>
+          <div class="spec-row"><dt>Login</dt><dd>greetd, with the live user logged in automatically</dd></div>
+          <div class="spec-row"><dt>Apps</dt><dd>Settings, Files, Firefox and the Terminal in the image. More are planned.</dd></div>
+          <div class="spec-row"><dt>Before</dt><dd>MintDE 2.5 on MintOS 26. The port is retired.</dd></div>
+          <div class="spec-row"><dt>Status</dt><dd>In development (alpha). See Status above.</dd></div>
         </dl>
       </div>
     </section>
@@ -256,6 +308,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=8"></script>
+  <script src="../js/main.js?v=9"></script>
 </body>
 </html>
