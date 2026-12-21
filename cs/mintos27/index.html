@@ -23,6 +23,7 @@
       <nav class="nav-links" id="nav-links" aria-label="Hlavní">
         <a href="#phases">Plán</a>
         <a href="#carries-over">Co se mění</a>
+        <a href="#progress">Postup</a>
         <a href="#specs">Přehled</a>
         <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
       </nav>
@@ -210,6 +211,26 @@
             </ul>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ POSTUP ============ -->
+    <section class="section section-alt" id="progress" aria-labelledby="progress-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Postup</p>
+          <h2 class="h2" id="progress-title">Deník po dnech.</h2>
+          <p class="lede">Datované výsledky z deníku postupu MintOS 27.</p>
+        </header>
+
+        <dl class="specs reveal">
+          <div class="spec-row"><dt><time datetime="2026-12-20">20. prosince 2026</time></dt><dd>Napsán plán, inventář a kostra obrazu. Živé ISO Arch Linux 2026.12.01 je staženo a jeho součet SHA-256 se shoduje s oficiálním.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-20">20. prosince 2026</time></dt><dd>Obraz se sestavuje na Arch Linuxu přes GitHub Actions. Sestavené ISO se přes UEFI spustí do přihlášení MintOS a systém se hlásí jako MintOS 27.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Přidána klíčenka pro pacman. Balíčky se instalují s ověřenými podpisy a nano se nainstaluje.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>MintDE běží na obrazu ve virtuálním stroji, s Dockem a asistentem nastavení. Vstup z klávesnice funguje a terminál foot běží v okně MintDE.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Firefox 162 je v obrazu. Druhý disk si po restartu udrží nainstalovaný software a domovskou složku. Nastavení vypisuje režimy obrazovky a přepnutí rozlišení funguje.</dd></div>
+        </dl>
+        <p class="caption reveal">Ještě neověřeno: kliknutí na Dock a Launchpad, výpis /home v Souborech a kliknutí na stránku ve Firefoxu.</p>
       </div>
     </section>
 

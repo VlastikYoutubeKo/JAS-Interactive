@@ -33,6 +33,7 @@
       <nav class="nav-links" id="nav-links" aria-label="Primary">
         <a href="#phases">Roadmap</a>
         <a href="#carries-over">What changes</a>
+        <a href="#progress">Progress</a>
         <a href="#specs">At a glance</a>
         <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
       </nav>
@@ -220,6 +221,26 @@
             </ul>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRESS ============ -->
+    <section class="section section-alt" id="progress" aria-labelledby="progress-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Progress</p>
+          <h2 class="h2" id="progress-title">The log, day by day.</h2>
+          <p class="lede">The dated results so far, from the MintOS 27 progress log.</p>
+        </header>
+
+        <dl class="specs reveal">
+          <div class="spec-row"><dt><time datetime="2026-12-20">20 Dec 2026</time></dt><dd>The plan, the inventory and the image skeleton are written. The Arch Linux 2026.12.01 ISO is downloaded, and its SHA-256 sum matches the official one.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-20">20 Dec 2026</time></dt><dd>The image builds on Arch Linux, on GitHub Actions. The built ISO boots through UEFI to a MintOS login, and the system reports itself as MintOS 27.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>A pacman keyring is added. Packages install with their signatures checked, and nano installs.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>MintDE starts on the image in a virtual machine, with the Dock and the Setup Assistant. Keyboard input works, and the foot terminal runs in a MintDE window.</dd></div>
+          <div class="spec-row"><dt><time datetime="2026-12-21">21 Dec 2026</time></dt><dd>Firefox 162 is in the image. A second disk keeps installed software and the home folder through a reboot. Settings lists the screen modes, and switching resolution works.</dd></div>
+        </dl>
+        <p class="caption reveal">Not checked yet: clicks on the Dock and Launchpad, Files listing /home, and clicks inside a Firefox page.</p>
       </div>
     </section>
 
