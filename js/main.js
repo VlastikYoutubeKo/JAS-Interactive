@@ -70,35 +70,35 @@
     },
     {
       name: 'Arch base',
-      current: true,
-      state: 'In progress',
+      current: false,
+      state: 'Done',
       goal: 'Build the Arch live image with archiso and boot it.',
       check: 'The ISO boots to a MintOS login console. The system reports itself as MintOS 27, and pacman -Syu works on the live system.',
-      note: 'The image builds on Arch Linux, on GitHub Actions, and the first image boots. The original MintDE desktop from MintOS 26 starts on it. Login, package updates and the other exit checks are still being tested.'
+      note: 'Done. The image builds on Arch Linux on GitHub Actions and boots to a login in a virtual machine. Installing software works, with signatures checked.'
     },
     {
       name: 'MintDE on Linux',
-      current: false,
-      state: 'Planned',
+      current: true,
+      state: 'In progress',
       goal: 'Run the MintDE desktop as a DRM session, with no X server.',
       check: 'The desktop appears in a virtual machine. Pointer and keyboard work through libinput. Files lists /home and Terminal runs a shell.',
-      note: ''
+      note: 'The MintDE desktop starts on the image, with the Dock and the Setup Assistant. Keyboard input works. Clicks on the Dock and Launchpad, and Files listing /home, are not tested yet.'
     },
     {
       name: 'Apps on Arch',
       current: false,
-      state: 'Planned',
+      state: 'In progress',
       goal: 'Make every MintOS app work on Linux.',
       check: 'Each app launches and does its main task. The Web app loads pages over system TLS, and sysinfo reads /proc.',
-      note: ''
+      note: 'The foot terminal and Firefox 162 are in the image. Installed software and the home folder survive a reboot on a data disk. Pages in Firefox are not clicked through yet.'
     },
     {
       name: 'Wayland',
       current: false,
-      state: 'Planned',
+      state: 'In progress',
       goal: 'Turn MintDE into a Wayland compositor, built on wlroots.',
       check: 'A stock Wayland client, such as foot, runs inside a MintDE window.',
-      note: ''
+      note: 'MintDE runs as a Wayland window server. foot runs in a MintDE window, and Firefox draws its page through a subsurface.'
     },
     {
       name: 'Install and packages',
@@ -129,35 +129,35 @@
     },
     {
       name: 'Základ Arch',
-      current: true,
-      state: 'Probíhá',
+      current: false,
+      state: 'Hotovo',
       goal: 'Sestavit živý obraz Arch pomocí archiso a spustit ho.',
       check: 'ISO se spustí do přihlašovací konzole MintOS. Systém se hlásí jako MintOS 27 a pacman -Syu funguje na živém systému.',
-      note: 'Obraz se sestavuje na Arch Linuxu přes GitHub Actions a první obraz se spustí. Původní desktop MintDE z MintOS 26 se na něm spouští. Přihlášení, aktualizace balíčků a další kontroly ukončení se ještě testují.'
+      note: 'Hotovo. Obraz se sestavuje na Arch Linuxu přes GitHub Actions a spouští se do přihlášení ve virtuálním stroji. Instalace softwaru funguje, s ověřenými podpisy.'
     },
     {
       name: 'MintDE na Linuxu',
-      current: false,
-      state: 'Plánováno',
+      current: true,
+      state: 'Probíhá',
       goal: 'Spustit desktop MintDE jako relaci DRM, bez X serveru.',
       check: 'Desktop se objeví ve virtuálním stroji. Ukazatel a klávesnice fungují přes libinput. Soubory ukazují /home a Terminál spouští shell.',
-      note: ''
+      note: 'Plocha MintDE se na obrazu spouští, s Docem a Průvodcem nastavením. Vstup z klávesnice funguje. Kliky na Dock a Launchpad a výpis /home ve Souborech ještě nejsou otestovány.'
     },
     {
       name: 'Aplikace na Arch',
       current: false,
-      state: 'Plánováno',
+      state: 'Probíhá',
       goal: 'Zprovoznit každou aplikaci MintOS na Linuxu.',
       check: 'Každá aplikace se spustí a dělá svou hlavní věc. Aplikace Web načítá stránky přes systémové TLS a sysinfo čte /proc.',
-      note: ''
+      note: 'Terminál foot a Firefox 162 jsou v obrazu. Nainstalovaný software a domovská složka přežijí restart na datovém disku. Stránky ve Firefoxu zatím neprocházíme kliky.'
     },
     {
       name: 'Wayland',
       current: false,
-      state: 'Plánováno',
+      state: 'Probíhá',
       goal: 'Proměnit MintDE na Wayland kompozitor postavený na wlroots.',
       check: 'Běžný klient Waylandu, například foot, běží uvnitř okna MintDE.',
-      note: ''
+      note: 'MintDE běží jako Wayland server oken. Foot běží v okně MintDE a Firefox kreslí stránku přes podpovrch.'
     },
     {
       name: 'Instalace a balíčky',

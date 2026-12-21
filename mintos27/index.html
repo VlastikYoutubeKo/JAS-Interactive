@@ -52,7 +52,7 @@
         <img class="wordmark reveal" src="../assets/wordmark-mintos-black.png?v=3" width="220" height="50" alt="MintOS">
         <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>In progress</p>
         <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintOS 27.<br><span class="dim">Powered by Arch.</span></h1>
-        <p class="lede reveal">The MintDE desktop and the MintOS apps, running on the Arch Linux kernel and userland. The first image boots, with the original MintDE desktop, but much of the system is still unfinished. This page shows the plan and the progress so far.</p>
+        <p class="lede reveal">The MintDE desktop and the MintOS apps, running on the Arch Linux kernel and userland. The image boots to a login, and the MintDE desktop runs on it. Much of the system is still unfinished. This page shows the plan and the progress so far.</p>
         <div class="cta reveal">
           <a class="btn btn-primary" href="#phases">Follow the roadmap</a>
         </div>
@@ -111,11 +111,11 @@
           </article>
           <article class="card">
             <h3>On the Arch kernel</h3>
-            <p>It runs on the Arch kernel and userland. The display and input move to DRM and libinput, and a Wayland compositor is planned.</p>
+            <p>It runs on the Arch kernel and userland. Its display comes from the Linux framebuffer, and it already runs as a Wayland window server.</p>
           </article>
           <article class="card">
             <h3>Still being finished</h3>
-            <p>The first image boots with it. Login, input, updates and most apps are still being tested.</p>
+            <p>The desktop starts on the image. Clicks, Files and most apps are still being tested.</p>
           </article>
         </div>
       </div>
@@ -136,10 +136,10 @@
               <button class="stop" type="button" role="tab" id="stop-0" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
                 <span class="stop-dot">0</span><span class="stop-label">Preparation</span>
               </button>
-              <button class="stop is-current" type="button" role="tab" id="stop-1" aria-controls="phase-panel" aria-selected="true" tabindex="0">
+              <button class="stop" type="button" role="tab" id="stop-1" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
                 <span class="stop-dot">1</span><span class="stop-label">Arch base</span>
               </button>
-              <button class="stop" type="button" role="tab" id="stop-2" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
+              <button class="stop is-current" type="button" role="tab" id="stop-2" aria-controls="phase-panel" aria-selected="true" tabindex="0">
                 <span class="stop-dot">2</span><span class="stop-label">MintDE on Linux</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-3" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
@@ -157,12 +157,12 @@
             </div>
           </div>
 
-          <article class="phase-card" id="phase-panel" role="tabpanel" aria-labelledby="stop-0" tabindex="0">
+          <article class="phase-card" id="phase-panel" role="tabpanel" aria-labelledby="stop-2" tabindex="0">
             <div class="phase-head">
-              <p class="kicker" id="phase-kicker">Phase 1</p>
+              <p class="kicker" id="phase-kicker">Phase 2</p>
               <span class="status pill is-current" id="phase-state">In progress</span>
             </div>
-            <h3 class="phase-name" id="phase-name">Arch base</h3>
+            <h3 class="phase-name" id="phase-name">MintDE on Linux</h3>
             <div class="phase-grid">
               <div>
                 <h4>Goal</h4>
@@ -241,11 +241,11 @@
         <dl class="specs reveal">
           <div class="spec-row"><dt>Base</dt><dd>Arch Linux, with the stock linux kernel</dd></div>
           <div class="spec-row"><dt>Boot</dt><dd>systemd-boot, UEFI only</dd></div>
-          <div class="spec-row"><dt>Desktop</dt><dd>MintDE 2.5 on DRM and libinput first, then a Wayland compositor</dd></div>
+          <div class="spec-row"><dt>Desktop</dt><dd>MintDE 2.5 on the Linux framebuffer, running as a Wayland window server</dd></div>
           <div class="spec-row"><dt>Installer</dt><dd>archinstall, with a MintOS profile</dd></div>
           <div class="spec-row"><dt>Filesystem</dt><dd>ext4 on installed systems</dd></div>
           <div class="spec-row"><dt>Updates</dt><dd>pacman, from a MintOS package repository</dd></div>
-          <div class="spec-row"><dt>Version</dt><dd>27.0. The codename is not chosen yet.</dd></div>
+          <div class="spec-row"><dt>Version</dt><dd>27.0. Codename Vltava.</dd></div>
         </dl>
       </div>
     </section>
@@ -268,6 +268,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=7"></script>
+  <script src="../js/main.js?v=8"></script>
 </body>
 </html>
