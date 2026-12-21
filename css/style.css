@@ -868,3 +868,13 @@ a:hover { text-decoration: underline; }
   .pulse { animation: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* ---------- MintOS 27 tagline ---------- */
+.tagline { margin-top: 18px; font-size: 32px; line-height: 1.2; letter-spacing: -0.015em; color: var(--ink); }
+.tagline span { font-weight: 600; }
+.tagline span + span { margin-left: 0.45em; }
+.tagline .tagline-light { font-weight: 300; }
+.tagline .tagline-bold { font-weight: 800; font-style: italic; }
+.tagline-sm { margin: 4px 0 10px; font-size: 20px; color: inherit; }
+.tagline-banner { display: block; width: 100%; max-width: 1000px; height: auto; margin: 0 auto 48px; }
+@media (max-width: 600px) { .tagline { font-size: 24px; } }
