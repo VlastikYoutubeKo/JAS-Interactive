@@ -684,6 +684,17 @@ a:hover { text-decoration: underline; }
 .lang-switch a:hover { color: var(--ink); text-decoration: underline; }
 .lang-switch a[aria-current="true"] { color: var(--ink); font-weight: 600; text-decoration: none; }
 
+.notice {
+  margin: 0;
+  padding: 9px 22px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink-2);
+  background: var(--bg-soft);
+  border-bottom: 1px solid var(--hairline);
+}
+.notice a { color: var(--link); }
+
 /* ---------- Reveal on scroll (only when JavaScript runs) ---------- */
 
 .js .reveal {
