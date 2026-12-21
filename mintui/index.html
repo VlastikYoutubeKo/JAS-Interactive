@@ -7,8 +7,22 @@
   <meta name="description" content="mintUI for Android is a family of Android apps that carry the look and feel of MintDE to phones and tablets: a launcher, a keyboard and a weather app. In development.">
   <meta name="theme-color" content="#f5f5f7">
 
+  <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintui/">
+  <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/mintui/">
+  <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintui/">
+  <script>
+    /* Language: a choice saved in the footer wins; otherwise the first browser language decides. */
+    (function () {
+      var cs = document.querySelector('link[rel="alternate"][hreflang="cs"]');
+      if (!cs || document.documentElement.lang !== 'en') return;
+      var saved = null;
+      try { saved = localStorage.getItem('jas-lang'); } catch (e) {}
+      var first = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+      if (saved ? saved === 'cs' : /^cs/i.test(first)) location.replace(cs.href);
+    })();
+  </script>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/style.css?v=3">
+  <link rel="stylesheet" href="../css/style.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -344,10 +358,15 @@
         <a href="../mintos27/">MintOS 27</a>
         <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
       </nav>
+      <nav class="lang-switch" aria-label="Language">
+        <span>Language:</span>
+        <a href="index.html" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a>
+        <a href="../cs/mintui/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a>
+      </nav>
       <p>Copyright &copy; 2026 J.A.S. Interactive. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="../js/main.js"></script>
+  <script src="../js/main.js?v=5"></script>
 </body>
 </html>

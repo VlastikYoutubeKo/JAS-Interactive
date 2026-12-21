@@ -7,8 +7,22 @@
   <meta name="description" content="MintOS 27 is a desktop distribution built on Arch Linux. It keeps the MintDE desktop and the MintOS apps and runs them on the Arch kernel and userland. In progress.">
   <meta name="theme-color" content="#f5f5f7">
 
+  <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
+  <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/mintos27/">
+  <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
+  <script>
+    /* Language: a choice saved in the footer wins; otherwise the first browser language decides. */
+    (function () {
+      var cs = document.querySelector('link[rel="alternate"][hreflang="cs"]');
+      if (!cs || document.documentElement.lang !== 'en') return;
+      var saved = null;
+      try { saved = localStorage.getItem('jas-lang'); } catch (e) {}
+      var first = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+      if (saved ? saved === 'cs' : /^cs/i.test(first)) location.replace(cs.href);
+    })();
+  </script>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/style.css?v=3">
+  <link rel="stylesheet" href="../css/style.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -190,10 +204,15 @@
         <a href="#phases">MintOS 27 roadmap</a>
         <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
       </nav>
+      <nav class="lang-switch" aria-label="Language">
+        <span>Language:</span>
+        <a href="index.html" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a>
+        <a href="../cs/mintos27/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a>
+      </nav>
       <p>Copyright &copy; 2026 J.A.S. Interactive. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="../js/main.js?v=4"></script>
+  <script src="../js/main.js?v=5"></script>
 </body>
 </html>

@@ -7,6 +7,7 @@
   'use strict';
 
   document.documentElement.classList.add('js');
+  var IS_CS = document.documentElement.lang === 'cs';
 
   /* ---------- Navigation ---------- */
 
@@ -23,7 +24,9 @@
     if (!nav || !toggle) return;
     nav.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    toggle.setAttribute('aria-label', open
+      ? (IS_CS ? 'Zavřít menu' : 'Close menu')
+      : (IS_CS ? 'Otevřít menu' : 'Open menu'));
   }
 
   if (toggle) {
@@ -56,7 +59,7 @@
 
   /* ---------- MintOS 27 roadmap ---------- */
 
-  var PHASES = [
+  var PHASES_EN = [
     {
       name: 'Preparation',
       current: false,
@@ -115,6 +118,68 @@
     }
   ];
 
+  var PHASES_CS = [
+    {
+      name: 'Příprava',
+      current: false,
+      state: 'Hotovo',
+      goal: 'Napsat plán, sepsat, co se přenese, namapovat volání platformy a vyřešit otevřená rozhodnutí.',
+      check: 'Je vybrán build host pro Arch. Obraz se nyní sestavuje na Arch Linuxu, na GitHub Actions.',
+      note: 'Hotovo: plán, inventář částí MintOS 26, mapa volání platformy, seznam rozhodnutí a kostra obrazu.'
+    },
+    {
+      name: 'Základ Arch',
+      current: true,
+      state: 'Probíhá',
+      goal: 'Sestavit živý obraz Arch pomocí archiso a spustit ho.',
+      check: 'ISO se spustí do přihlašovací konzole MintOS. Systém se hlásí jako MintOS 27 a pacman -Syu funguje na živém systému.',
+      note: 'Obraz se sestavuje na Arch Linuxu přes GitHub Actions a první obraz se spustí. Původní desktop MintDE z MintOS 26 se na něm spouští. Přihlášení, aktualizace balíčků a další kontroly ukončení se ještě testují.'
+    },
+    {
+      name: 'MintDE na Linuxu',
+      current: false,
+      state: 'Plánováno',
+      goal: 'Spustit desktop MintDE jako relaci DRM, bez X serveru.',
+      check: 'Desktop se objeví ve virtuálním stroji. Ukazatel a klávesnice fungují přes libinput. Soubory ukazují /home a Terminál spouští shell.',
+      note: ''
+    },
+    {
+      name: 'Aplikace na Arch',
+      current: false,
+      state: 'Plánováno',
+      goal: 'Zprovoznit každou aplikaci MintOS na Linuxu.',
+      check: 'Každá aplikace se spustí a dělá svou hlavní věc. Aplikace Web načítá stránky přes systémové TLS a sysinfo čte /proc.',
+      note: ''
+    },
+    {
+      name: 'Wayland',
+      current: false,
+      state: 'Plánováno',
+      goal: 'Proměnit MintDE na Wayland kompozitor postavený na wlroots.',
+      check: 'Běžný klient Waylandu, například foot, běží uvnitř okna MintDE.',
+      note: ''
+    },
+    {
+      name: 'Instalace a balíčky',
+      current: false,
+      state: 'Plánováno',
+      goal: 'Nainstalovat na disk a aktualizovat z balíčkového repozitáře MintOS.',
+      check: 'Obraz se nainstaluje na prázdný virtuální disk a spustí MintDE. pacman -Syu stahuje balíčky z repozitáře mintos.',
+      note: ''
+    },
+    {
+      name: 'Vydání 27.0',
+      current: false,
+      state: 'Plánováno',
+      goal: 'Zveřejnit veřejný obraz.',
+      check: 'Je zveřejněn kontrolní součet ISO, s poznámkami k vydání, balíkem licencí a dokončenou kontrolou názvu.',
+      note: ''
+    }
+  ];
+
+  var PHASES = IS_CS ? PHASES_CS : PHASES_EN;
+  var LABEL_PHASE = IS_CS ? 'Fáze' : 'Phase';
+
   function initRoadmap(tablist) {
     var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
     var panel = document.getElementById('phase-panel');
@@ -137,7 +202,7 @@
       });
       panel.setAttribute('aria-labelledby', tabs[index].id);
 
-      kicker.textContent = 'Phase ' + index;
+      kicker.textContent = LABEL_PHASE + ' ' + index;
       name.textContent = phase.name;
       status.textContent = phase.state;
       status.classList.toggle('is-current', phase.current);
@@ -166,6 +231,14 @@
 
     select(Math.max(0, PHASES.findIndex(function (p) { return p.current; })), false);
   }
+
+  /* ---------- Language switch: remember the choice made in the footer ---------- */
+
+  document.querySelectorAll('.lang-switch a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      try { localStorage.setItem('jas-lang', link.getAttribute('data-lang')); } catch (e) { /* storage may be off */ }
+    });
+  });
 
   var roadmap = document.getElementById('timeline');
   if (roadmap) initRoadmap(roadmap);

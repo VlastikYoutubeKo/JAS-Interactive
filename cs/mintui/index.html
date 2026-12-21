@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mintUI pro Android — J.A.S. Interactive</title>
+  <meta name="description" content="mintUI pro Android je rodina aplikací pro Android, které přenášejí vzhled MintDE na telefony a tablety: launcher, klávesnici a aplikaci počasí. Ve vývoji.">
+  <meta name="theme-color" content="#f5f5f7">
+
+  <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintui/">
+  <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/mintui/">
+  <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintui/">
+
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/style.css?v=4">
+</head>
+<body>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../index.html" aria-label="Domů: J.A.S. Interactive"><span class="brand-jas">J.A.S.</span> Interactive</a>
+      <nav class="nav-links" id="nav-links" aria-label="Hlavní">
+        <a href="#launcher">Launcher</a>
+        <a href="#apps">Aplikace</a>
+        <a href="#look">Vzhled</a>
+        <a href="#status">Stav</a>
+        <a href="#preview">Náhled</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="wordmark reveal" src="../../assets/wordmark-mintui-black.png?v=3" width="220" height="57" alt="MintUI">
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Ve vývoji &middot; 4.4 „Ještěd“</p>
+        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">mintUI pro Android.<br><span class="dim">Vzhled MintDE na vašem tabletu.</span></h1>
+        <p class="lede reveal">MintOS 26 nemůže běžet na telefonech ani tabletech. mintUI přináší jeho vzhled a pocit na Android jako běžné aplikace, zatím ve třech částech.</p>
+        <div class="cta reveal">
+          <a class="btn btn-primary" href="#launcher">Zobrazit launcher</a>
+          <a class="link-arrow" href="../../mintos27/">Přečíst o MintOS 27</a>
+        </div>
+      </div>
+
+      <div class="hero-media reveal">
+        <figure class="screen">
+          <img src="../../assets/mintui-tablet-4-4.jpg" width="1600" height="1000"
+               alt="mintUI 4.4 na tabletu. Nad domovskou obrazovkou je otevřená stránka Aktualizace softwaru, s hodinami, widgetem počasí a mřížkou aplikací.">
+        </figure>
+        <p class="caption">mintUI 4.4 „Ještěd“ na tabletu, se stránkou Aktualizace softwaru nad domovskou obrazovkou.</p>
+      </div>
+    </section>
+
+    <!-- ============ LAUNCHER ============ -->
+    <section class="section section-alt" id="launcher" aria-labelledby="launcher-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">mintUI pro Android</p>
+          <h2 class="h2" id="launcher-title">Domovská obrazovka, přepracovaná.</h2>
+          <p class="lede">Launcher nahrazuje vaši domovskou obrazovku. Je jádrem celé rodiny a je určen hlavně pro Redmi Pad Pro.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Domovská obrazovka</h3>
+            <ul>
+              <li>Stránkovaná mřížka ikon s hodinami a widgetem počasí. Město vyberete v Nastavení, v části Počasí</li>
+              <li>Plovoucí dock s vestavěnými a připnutými aplikacemi, s tečkami pod běžícími aplikacemi</li>
+              <li>Dlouhým stisknutím ikony ji otevřete v okně, přidáte do docku, zobrazíte info o aplikaci nebo ji odinstalujete</li>
+              <li>Vyhledávací pilulka a tečky stránek</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Gesta</h3>
+            <ul>
+              <li>Přejetím shora vpravo otevřete Control Center: Wi-Fi, Nerušit, jas, vzhled a barvu zvýraznění</li>
+              <li>Přejetím shora vlevo nebo uprostřed otevřete Notification Center, který zrcadlí vaše oznámení z Androidu</li>
+              <li>Přejetím nahoru od spodního okraje zobrazíte dock, pak Domů. Dlouhé přejetí otevře přepínač aplikací</li>
+              <li>Raději tlačítka? V Nastavení, v části Dock, je volba tří navigačních tlačítek na obrazovce</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Více úloh</h3>
+            <ul>
+              <li>Výchozí je celá obrazovka: aplikace mintUI se otevírají na celou obrazovku</li>
+              <li>Okna se zapínají v Nastavení, v části Více úloh: aplikace mintUI se otevřou jako přesouvatelná okna s tečkami pro zavření, minimalizaci a zvětšení</li>
+              <li>Ostatní aplikace Androidu se otevřou v oknech, jen pokud jsou v Možnostech pro vývojáře zapnutá volná okna</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VESTAVĚNÉ APLIKACE ============ -->
+    <section class="section" id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Vestavěné aplikace</p>
+          <h2 class="h2" id="apps-title">Aplikace MintOS, upravené pro dotyk.</h2>
+          <p class="lede">Sada aplikací MintOS, přepracovaná tak, aby fungovala prstem.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Soubory a Web</h3>
+            <ul>
+              <li>Soubory s postranním panelem, Koší a prohlížečem obrázků</li>
+              <li>Web s oblíbenými položkami a stahováním</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Poznámky, Terminál a Kalkulačka</h3>
+            <ul>
+              <li>Poznámky ve dvou panelech</li>
+              <li>Terminál, izolovaný shell s asi 25 příkazy, včetně ls, ping a neofetch</li>
+              <li>Kalkulačka</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Nastavení a systém</h3>
+            <ul>
+              <li>Nastavení se seskupenými řádky jako v iPadOS, v 15 sekcích</li>
+              <li>Monitor systému, Informace o systému, Síť, Konzole a O aplikaci</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="extras reveal">Také v balení: vyhledávání Spotlight, zamykací obrazovka a animace spouštění, Asistent nastavení při prvním spuštění, zobrazení hlasitosti a snímky obrazovky, volitelná navigace třemi tlačítky, klávesové zkratky pro hardwarovou klávesnici a logger pádů, jehož poslední pád se zobrazí v Konzoli.</p>
+      </div>
+    </section>
+
+    <!-- ============ RODINA ============ -->
+    <section class="section section-alt" id="family" aria-labelledby="family-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Rodina</p>
+          <h2 class="h2" id="family-title">Zatím tři části.</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>mintUI pro Android</h3>
+            <p>Launcher, popsaný výše.</p>
+          </article>
+          <article class="card reveal">
+            <h3>mintUI Keyboard</h3>
+            <p>Klávesnice na obrazovce ve stylu iPadOS, ve stejném vizuálním směru.</p>
+          </article>
+          <article class="card reveal">
+            <h3>mintUI Weather</h3>
+            <p>Aplikace počasí ve stejném stylu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VZHLED ============ -->
+    <section class="section" id="look" aria-labelledby="look-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Vzhled</p>
+          <h2 class="h2" id="look-title">Jeden vzhled napříč rodinou.</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Směr</h3>
+            <ul>
+              <li>Vizuální směr je iPadOS, s osobitostí MintDE</li>
+              <li>Matné sklo jen u plovoucích prvků</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Písmo a grafika</h3>
+            <ul>
+              <li>Písmo Inter</li>
+              <li>Vaše vlastní ikony a tapety</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Názvy vydání</h3>
+            <ul>
+              <li>Každá hlavní verze dostane název a vlastní tapetu</li>
+              <li>Řada 26.x se jmenuje Ještěd</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STAV ============ -->
+    <section class="section section-dark" aria-label="Stav">
+      <div class="wrap">
+        <p class="statement reveal">Pořád ve vývoji. <span class="dim">Nyní běží na tabletu a stále se testuje.</span></p>
+      </div>
+    </section>
+
+    <section class="section" id="status" aria-labelledby="status-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Stav</p>
+          <h2 class="h2" id="status-title">Kde to stojí.</h2>
+        </header>
+
+        <dl class="specs reveal">
+          <div class="spec-row"><dt>Fáze</dt><dd>Ve vývoji</dd></div>
+          <div class="spec-row"><dt>Verze</dt><dd>4.4 „Ještěd“, build 12</dd></div>
+          <div class="spec-row"><dt>Android</dt><dd>Běží na Androidu 5 a novějším. Sestaveno proti Androidu 14 (SDK 34).</dd></div>
+          <div class="spec-row"><dt>Určeno pro</dt><dd>Hlavně Redmi Pad Pro a další telefony a tablety s Androidem</dd></div>
+          <div class="spec-row"><dt>Dosud ověřeno</dt><dd>Sestavení projde a launcher byl spuštěn na tabletu. Širší testování teprve přijde.</dd></div>
+        </dl>
+
+        <div class="cards reveal" style="margin-top: 56px;">
+          <article class="card">
+            <h3>Známá omezení</h3>
+            <ul>
+              <li>Android nedovolí aplikaci skrýt lištu gest HyperOS</li>
+              <li>Rozmazání pracuje s kopií tapety, ne s tím, co je skutečně za panelem</li>
+              <li>Integrace Počasí a Klávesnice najdou aplikace podle názvu, protože jejich názvy balíčků ještě nejsou napojené</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MINTUI 5.0 ============ -->
+    <section class="section" id="mintui-5" aria-labelledby="mintui-5-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <img class="product-logo reveal" src="../../assets/logo-mintui5.png?v=3" width="256" height="256" alt="Logo UI 5: zaoblený čtverec s číslem 5 nad tyrkysovou vlnou.">
+          <p class="eyebrow">mintUI 5.0</p>
+          <h2 class="h2" id="mintui-5-title">Alfa 2 je k vyzkoušení.</h2>
+          <p class="lede">Nejnovější sestavení je mintUI 5.0 alfa 2, build 14. Je to náhled k testování, ne stabilní vydání, a není doporučen pro běžné použití.</p>
+        </header>
+
+        <div class="shots reveal">
+          <figure class="shot">
+            <img src="../../assets/mintui5-weather.jpg" width="1600" height="1000" loading="lazy" alt="mintUI 5.0 Počasí na tabletu: animovaná deštivá obloha, předpověď na 12 hodin a sedmidenní výhled se sloupci rozsahů.">
+            <figcaption>Počasí: animovaná obloha, hodinová předpověď a sloupce rozsahů.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../../assets/mintui5-calendar.jpg" width="1600" height="1000" loading="lazy" alt="mintUI 5.0 Kalendář v zobrazení týdne, se svátky v prosinci v češtině a angličtině.">
+            <figcaption>Kalendář: zobrazení roku, měsíce, týdne a dne.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../../assets/mintui5-files.jpg" width="1600" height="1000" loading="lazy" alt="mintUI 5.0 Soubory v zobrazení mřížkou, s postranním panelem umístění a složkou souborů.">
+            <figcaption>Soubory: postranní panel, zobrazení mřížkou a seznamem a náhledy obrázků.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../../assets/mintui5-editor.jpg" width="1600" height="1000" loading="lazy" alt="mintUI 5.0 textový editor s krátkou poznámkou, počtem slov a stavem uloženo.">
+            <figcaption>Textový editor: počet slov a stav uloženo.</figcaption>
+          </figure>
+        </div>
+
+        <div class="cards" style="margin-top: 56px;">
+          <article class="card reveal">
+            <h3>Launcher a systém</h3>
+            <ul>
+              <li>Ovládací panel jako mřížka dlaždic 2×2, s posuvníky, barvami zvýraznění a rychlými akcemi</li>
+              <li>Stínítko oznámení seskupuje oznámení podle aplikace a zobrazuje jejich ikony</li>
+              <li>Pole pro odpověď u aplikací, které odpovědi přijímají (vyžaduje přístup k oznámením)</li>
+              <li>Skleněné panely s jemným zrnem a volitelné zvuky rozhraní (ve výchozím nastavení vypnuté)</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Aplikace</h3>
+            <ul>
+              <li>Kalkulačka se závorkami, procenty a znaménkem a živým výsledkem</li>
+              <li>Poznámky se seskupeným seznamem, hledáním, počtem slov a smazáním do Koše</li>
+              <li>Soubory s postranním panelem, hledáním, zobrazením mřížkou a seznamem a Košem</li>
+              <li>Kalendář se zobrazením roku, měsíce, týdne a dne (vyžaduje přístup ke kalendáři)</li>
+              <li>Hudba se seznamem písní a kartou přehrávání (vyžaduje přístup k hudbě)</li>
+              <li>Počasí s animovanou oblohou a sloupci rozsahů barvenými podle teploty</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Postaveno na alfě 1</h3>
+            <ul>
+              <li>Alfa tapeta a logo UI 5 v Aktualizaci softwaru</li>
+              <li>Skleněný horní panel s pilulkou v duchu Dynamic Island pro nová oznámení</li>
+              <li>Jeden středový skleněný dock pro vestavěné a připnuté aplikace</li>
+              <li>Monitor, Konzole, Síť a Informace o systému odstraněny; aplikace Kontrola hlásí pády</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="extras reveal">Ještě netestováno na zařízení: odpovědi na oznámení a přehrávání hudby. Plánováno: přepracovaná sada aplikací, systémová gesta zpět, Domů a nedávné aplikace, skutečné rozmazání skla na Androidu 12 a novějším a další tapety.</p>
+      </div>
+    </section>
+
+    <!-- ============ NÁHLED ============ -->
+    <section class="section section-alt" id="preview" aria-labelledby="preview-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Náhledová sestavení</p>
+          <h2 class="h2" id="preview-title">Vyzkoušejte náhled.</h2>
+          <p class="lede">Náhledová sestavení slouží k testování. Nedoporučujeme je pro běžné použití. Zpětná vazba je vítána.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>mintUI 5.0 alfa 2</h3>
+            <p>Nejnovější náhled, build 14. Přibližně 6 MB. Další náhledy se nainstalují přes tento.</p>
+            <div class="card-links">
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/download/preview/mintui-5.0-alpha-2.apk">Stáhnout APK</a>
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/download/preview/mintui-4.4.apk">Verze 4.4, pro návrat</a>
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/releases/tag/preview">Stránka vydání</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <h3>mintUI Keyboard</h3>
+            <p>Zatím bez náhledu.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Zpětná vazba</h3>
+            <p>Napište nám, co nefunguje, co působí špatně a co byste změnili.</p>
+            <div class="card-links">
+              <a class="link-arrow" href="https://github.com/thejakubruzicka/mintui-launcher/issues">Otevřít issue na GitHubu</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="extras reveal">Nainstalujte na tablet s Androidem. Android může varovat před aplikacemi mimo Obchod Play. Nové náhledy se do launcheru dostanou přes Nastavení, v části Aktualizace softwaru, na kanálu Preview.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <nav class="footer-links" aria-label="Zápatí">
+        <a href="../index.html">J.A.S. Interactive</a>
+        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+        <a href="../mintos27/">MintOS 27</a>
+        <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
+      </nav>
+      <nav class="lang-switch" aria-label="Jazyk">
+        <span>Jazyk:</span>
+        <a href="../../mintui/" hreflang="en" lang="en" data-lang="en">English</a>
+        <a href="index.html" hreflang="cs" lang="cs" data-lang="cs" aria-current="true">Čeština</a>
+      </nav>
+      <p>Copyright &copy; 2026 J.A.S. Interactive. Všechna práva vyhrazena.</p>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js?v=5"></script>
+</body>
+</html>

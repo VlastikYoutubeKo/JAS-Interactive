@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MintOS 27, založený na Arch — J.A.S. Interactive</title>
+  <meta name="description" content="MintOS 27 je desktopová distribuce postavená na Arch Linuxu. Zachovává desktop MintDE a aplikace MintOS a spouští je na jádře a userlandu Arch. Ve vývoji.">
+  <meta name="theme-color" content="#f5f5f7">
+
+  <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
+  <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/mintos27/">
+  <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
+
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/style.css?v=4">
+</head>
+<body>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../index.html" aria-label="Domů: J.A.S. Interactive"><span class="brand-jas">J.A.S.</span> Interactive</a>
+      <nav class="nav-links" id="nav-links" aria-label="Hlavní">
+        <a href="#phases">Plán</a>
+        <a href="#carries-over">Co se mění</a>
+        <a href="#specs">Přehled</a>
+        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="product-logo reveal" src="../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="Logo MintOS 27: zaoblený čtverec s číslem 27 nad tyrkysovou vlnou.">
+        <img class="wordmark reveal" src="../../assets/wordmark-mintos-black.png?v=3" width="220" height="50" alt="MintOS">
+        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Probíhá</p>
+        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintOS 27.<br><span class="dim">Postaveno na Arch.</span></h1>
+        <p class="lede reveal">Desktop MintDE a aplikace MintOS na jádře a userlandu Arch Linuxu. První obraz se spouští s původním desktopem MintDE. Tato stránka ukazuje plán a dosavadní postup.</p>
+        <div class="cta reveal">
+          <a class="btn btn-primary" href="#phases">Sledovat plán</a>
+          <a class="link-arrow" href="https://thejakubruzicka.github.io/MintOS26/">Navštívit původní MintOS 26</a>
+        </div>
+      </div>
+
+      <div class="hero-media reveal">
+        <figure class="screen">
+          <img src="../../assets/mintde-desktop.jpg" width="1600" height="900"
+               alt="Desktop MintDE v tmavém režimu s tapetou Aurora, s otevřeným Nastavením a docem dole.">
+        </figure>
+        <p class="caption">Dnešní MintDE na MintOS 26. MintOS 27 zachovává tento desktop a spouští ho na Arch.</p>
+      </div>
+    </section>
+
+    <!-- ============ PLÁN ============ -->
+    <section class="section section-alt" id="phases" aria-labelledby="phases-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Plán</p>
+          <h2 class="h2" id="phases-title">Sedm fází k 27.0.</h2>
+          <p class="lede">Každá fáze končí písemnou kontrolou, která běží ve virtuálním stroji. Fáze není hotová, dokud kontrola neprojde.</p>
+        </header>
+
+        <div class="reveal">
+          <div class="timeline-scroll">
+            <div class="timeline" id="timeline" role="tablist" aria-label="Fáze MintOS 27">
+              <button class="stop" type="button" role="tab" id="stop-0" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
+                <span class="stop-dot">0</span><span class="stop-label">Příprava</span>
+              </button>
+              <button class="stop is-current" type="button" role="tab" id="stop-1" aria-controls="phase-panel" aria-selected="true" tabindex="0">
+                <span class="stop-dot">1</span><span class="stop-label">Základ Arch</span>
+              </button>
+              <button class="stop" type="button" role="tab" id="stop-2" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
+                <span class="stop-dot">2</span><span class="stop-label">MintDE na Linuxu</span>
+              </button>
+              <button class="stop" type="button" role="tab" id="stop-3" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
+                <span class="stop-dot">3</span><span class="stop-label">Aplikace na Arch</span>
+              </button>
+              <button class="stop" type="button" role="tab" id="stop-4" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
+                <span class="stop-dot">4</span><span class="stop-label">Wayland</span>
+              </button>
+              <button class="stop" type="button" role="tab" id="stop-5" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
+                <span class="stop-dot">5</span><span class="stop-label">Instalace a balíčky</span>
+              </button>
+              <button class="stop" type="button" role="tab" id="stop-6" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
+                <span class="stop-dot">6</span><span class="stop-label">Vydání 27.0</span>
+              </button>
+            </div>
+          </div>
+
+          <article class="phase-card" id="phase-panel" role="tabpanel" aria-labelledby="stop-1" tabindex="0">
+            <div class="phase-head">
+              <p class="kicker" id="phase-kicker">Fáze 1</p>
+              <span class="status pill is-current" id="phase-state">Probíhá</span>
+            </div>
+            <h3 class="phase-name" id="phase-name">Základ Arch</h3>
+            <div class="phase-grid">
+              <div>
+                <h4>Cíl</h4>
+                <p id="phase-goal"></p>
+              </div>
+              <div>
+                <h4>Kontrola ukončení</h4>
+                <p id="phase-check"></p>
+              </div>
+            </div>
+            <p class="phase-note" id="phase-note" hidden></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CO SE MĚNÍ ============ -->
+    <section class="section" id="carries-over" aria-labelledby="carries-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Co se mění</p>
+          <h2 class="h2" id="carries-title">Co zůstává.</h2>
+          <p class="lede">Zachováváme desktop a aplikace. Arch převezme operační vrstvu pod nimi.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Přeneseno z MintOS 26</h3>
+            <ul>
+              <li>MintDE 2.5: desktop, widgety a nastavení</li>
+              <li>Soubory, Poznámky, Terminál, Nastavení, Web, TextEdit, Náhled, Archiv, Kalkulačka, Monitor systému a Síť</li>
+              <li>Webový engine, bez JavaScriptu a videa na stránkách, jako ve verzi 26.6</li>
+              <li>Písmo Inter, ikony, tapety a zvuky</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Dodává Arch</h3>
+            <ul>
+              <li>Jádro Linuxu, jeho ovladače a podpora hardwaru</li>
+              <li>systemd-boot pro start v UEFI</li>
+              <li>NetworkManager, se systémovou knihovnou TLS pro aplikaci Web</li>
+              <li>Mesa, libdrm a libinput pro grafiku a vstup</li>
+              <li>PipeWire pro zvuk a ext4 na nainstalovaných systémech</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Nepřenáší se</h3>
+            <ul>
+              <li>Jádro MintOS 26 a jeho ovladače</li>
+              <li>MintFS a ovladač FAT16</li>
+              <li>Zavaděč MintOS</li>
+              <li>Diagnostické stránky hardwaru MintOS 26</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRINCIP ============ -->
+    <section class="section section-dark" aria-label="Princip">
+      <div class="wrap">
+        <p class="statement reveal">Arch dělá práci operačního systému. <span class="dim">My máme desktop, aplikace a branding.</span></p>
+      </div>
+    </section>
+
+    <!-- ============ PŘEHLED ============ -->
+    <section class="section" id="specs" aria-labelledby="specs-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Přehled</p>
+          <h2 class="h2" id="specs-title">Plánovaný systém.</h2>
+        </header>
+
+        <dl class="specs reveal">
+          <div class="spec-row"><dt>Základ</dt><dd>Arch Linux se standardním jádrem linux</dd></div>
+          <div class="spec-row"><dt>Zavádění</dt><dd>systemd-boot, pouze UEFI</dd></div>
+          <div class="spec-row"><dt>Desktop</dt><dd>MintDE 2.5 přes DRM a libinput, později Wayland kompozitor</dd></div>
+          <div class="spec-row"><dt>Instalátor</dt><dd>archinstall s profilem MintOS</dd></div>
+          <div class="spec-row"><dt>Souborový systém</dt><dd>ext4 na nainstalovaných systémech</dd></div>
+          <div class="spec-row"><dt>Aktualizace</dt><dd>pacman, z balíčkového repozitáře MintOS</dd></div>
+          <div class="spec-row"><dt>Verze</dt><dd>27.0. Kódové označení zatím není vybráno.</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <nav class="footer-links" aria-label="Zápatí">
+        <a href="../index.html">J.A.S. Interactive</a>
+        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+        <a href="#phases">Plán MintOS 27</a>
+        <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
+      </nav>
+      <nav class="lang-switch" aria-label="Jazyk">
+        <span>Jazyk:</span>
+        <a href="../../mintos27/" hreflang="en" lang="en" data-lang="en">English</a>
+        <a href="index.html" hreflang="cs" lang="cs" data-lang="cs" aria-current="true">Čeština</a>
+      </nav>
+      <p>Copyright &copy; 2026 J.A.S. Interactive. Všechna práva vyhrazena.</p>
+    </div>
+  </footer>
+
+  <script src="../../js/main.js?v=5"></script>
+</body>
+</html>
