@@ -702,6 +702,9 @@ a:hover { text-decoration: underline; }
 .desk .lede { color: #a1a1a6; }
 .desk .eyebrow { color: #86868b; }
 .desk .h2 { color: #f5f5f7; }
+.desk .card { background: #1d1d1f; }
+.desk .card h3 { color: #f5f5f7; }
+.desk .card p { color: #a1a1a6; }
 .desk-thumbs {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
