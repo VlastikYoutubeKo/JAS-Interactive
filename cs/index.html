@@ -4,16 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>J.A.S. Interactive</title>
-  <meta name="description" content="J.A.S. Interactive vyvíjí MintOS: operační systém napsaný od nuly (MintOS 26) a MintOS 27, další vydání postavené na Arch Linuxu.">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="J.A.S. Interactive tvoří MintOS 27, desktop MintDE a mintUI pro Android. Malé studio, celé systémy.">
+  <meta name="theme-color" content="#fbfbfd">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/">
   <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/">
   <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/">
-
   <link rel="icon" href="../assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/jas-icon.png">
-  <link rel="stylesheet" href="../css/style.css?v=13">
+  <link rel="stylesheet" href="../css/style.css?v=14">
 </head>
 <body>
   <a class="skip-link" href="#main">Přeskočit na obsah</a>
@@ -21,184 +20,115 @@
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="index.html" aria-label="Domů: J.A.S. Interactive"><img class="brand-logo" src="../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
-      <nav class="nav-links" id="nav-links" aria-label="Hlavní">
-        <a href="#products">Produkty</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+      <nav class="pages" aria-label="Stránky">
         <a href="mintos27/">MintOS 27</a>
+        <a href="mintde/">MintDE</a>
         <a href="mintui/">mintUI</a>
+        <a href="mintos27/download/">Náhled</a>
       </nav>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu">
-        <span></span><span></span>
-      </button>
     </div>
   </header>
 
-  <p class="notice">MintOS 26 se vyřazuje z provozu. <a href="mintos27/">MintOS 27 je jeho nástupce.</a></p>
-
   <main id="main">
     <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="hero-title" style="padding-bottom: 72px;">
       <div class="wrap">
-        <h1 class="display reveal" id="hero-title">Software postavený<br>od základů.</h1>
-        <p class="lede reveal">Vyvíjíme MintOS, operační systém napsaný od nuly, a MintOS 27, další vydání postavené na Arch Linuxu.</p>
-        <div class="cta reveal">
-          <a class="btn btn-primary" href="mintos27/">Prozkoumat MintOS 27</a>
-          <a class="link-arrow" href="mintui/">Prozkoumat mintUI</a>
-        </div>
-      </div>
-
-      <div class="hero-media reveal">
-        <figure class="screen">
-          <img src="../assets/mintos27-desktop-target.webp?v=2" width="1920" height="1080"
-               alt="Cílový vzhled MintDE 6.0: tmavá tapeta se zářícím 27, plovoucí tmavé pilulky v horní liště a tmavý skleněný dok s Launchpadem a aplikacemi MintOS dole.">
-        </figure>
-        <p class="caption">MintDE 6.0, nový desktop MintOS 27. Cílový vzhled, ne snímek běžícího systému.</p>
+        <h1 class="display reveal" id="hero-title">Malé studio.<br>Celé systémy.</h1>
+        <p class="lede reveal">Navrhujeme desktop, aplikace i všechno mezi tím. A pak dbáme na to, aby to celé drželo pohromadě.</p>
       </div>
     </section>
 
-    <!-- ============ PRODUKTY ============ -->
-    <section class="section section-alt" id="products" aria-labelledby="products-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Produkty</p>
-          <h2 class="h2" id="products-title">Stavíme to, co přijde.</h2>
-        </header>
-
-        <div class="tiles">
-          <article class="tile tile-dark reveal">
-            <div class="tile-media" aria-hidden="true">
-              <span class="numeral">27</span>
-            </div>
-            <div class="tile-body">
-              <p class="kicker">Další &middot; ve vývoji</p>
-              <h3>MintOS 27</h3>
-              <p class="tagline tagline-sm"><span>Jednoduchý</span> <span class="tagline-light">Lehký</span> <span class="tagline-bold">Moderní</span></p>
-              <p class="tile-text">MintDE 6.0, nový desktopový shell na KWin, a nové aplikace MintOS na Arch Linuxu. Arch dodává jádro a systém; my děláme desktop, aplikace a branding.</p>
-              <div class="tile-links">
-                <a class="link-arrow" href="mintos27/">Více o MintOS 27</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="tile reveal">
-            <div class="tile-media" aria-hidden="true">
-              <span class="numeral">5</span>
-            </div>
-            <div class="tile-body">
-              <p class="kicker">mintUI &middot; pozastaveno po betě 1</p>
-              <h3>mintUI 5</h3>
-              <p class="tile-text">Launcher pro Android s ostrovem, panelem widgetů, seskupeným stínítkem oznámení a živým rozmazáním skla. Beta 1 je zatím poslední sestavení: práce se přesouvá na vlastní ROM.</p>
-              <div class="tile-links">
-                <a class="link-arrow" href="mintui/#mintui-5">Více o mintUI 5</a>
-              </div>
-            </div>
-          </article>
+    <!-- ============ PRODUCTS ============ -->
+    <div class="shelf" id="products">
+      <article class="poster poster-wide poster-dark reveal">
+        <img class="poster-icon" src="../assets/logo-mintos27.png?v=3" width="72" height="72" alt="">
+        <h2>MintOS 27</h2>
+        <p class="line">Svěží až do jádra.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="mintos27/">Více</a>
+          <a class="link-arrow" href="mintos27/download/">O náhledu</a>
         </div>
-      </div>
-    </section>
+        <img class="shot-img" src="../assets/m27-calendar.webp" width="1280" height="800" alt="Plocha MintDE v tmavém režimu: otevřené Počasí a kalendář s oznámeními pod hodinami.">
+      </article>
 
-    <!-- ============ MINTUI PRO ANDROID ============ -->
-    <section class="section" id="mintui" aria-labelledby="mintui-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Pozastaveno kvůli vlastní ROM</p>
-          <h2 class="h2" id="mintui-title">mintUI pro Android.</h2>
-          <p class="lede">MintDE nemůže běžet na telefonech ani tabletech, takže mintUI přináší jeho vzhled a pocit na Android jako běžné aplikace. Launcher je po 5.0 beta 1 pozastaven a práce se přesouvá na vlastní ROM pro Android, která tyto aplikace zabuduje přímo do systému.</p>
-        </header>
+      <article class="poster poster-mint reveal">
+        <h2>MintDE 6.0</h2>
+        <p class="line">Průhledný. A přehledný.</p>
+        <div class="cta"><a class="btn btn-primary" href="mintde/">Více</a></div>
+        <img class="shot-img" src="../assets/m27-clock-light.webp" width="1280" height="800" loading="lazy" alt="Plocha MintDE ve světlém režimu s otevřenými Hodinami.">
+      </article>
 
-        <div class="cards">
-          <article class="card reveal">
-            <h3>mintUI pro Android</h3>
-            <p>Launcher a jádro celé rodiny. Domovská obrazovka ve stylu iPadu s písmem Inter, s vlastními ikonami a tapetami.</p>
-            <ul>
-              <li>Stránkovaná mřížka aplikací a plovoucí dock, s hledáním</li>
-              <li>Control Center a Notification Center</li>
-              <li>Vestavěné aplikace přepracované pro dotyk: Soubory, Web, Poznámky, Terminál, Nastavení</li>
-              <li>Aplikace na celou obrazovku jako výchozí, s volitelným režimem oken</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>mintUI Keyboard</h3>
-            <p>Klávesnice na obrazovce ve stylu iPadOS, ve stejném vizuálním směru.</p>
-          </article>
-
-          <article class="card reveal">
-            <h3>mintUI Weather</h3>
-            <p>Aplikace počasí ve stejném stylu.</p>
-          </article>
-        </div>
-
-        <div class="cta reveal">
-          <a class="link-arrow" href="mintui/">Více o mintUI pro Android</a>
-          <a class="link-arrow" href="mintui/#rom">O vlastní ROM</a>
+      <article class="poster reveal">
+        <h2>mintUI</h2>
+        <p class="line">MintDE na dosah prstů. Na Androidu.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="mintui/">Více</a>
           <a class="link-arrow" href="mintui/#preview">Vyzkoušet betu 1</a>
+        </div>
+        <img class="shot-img" src="../assets/mintui5-widgets.jpg" width="1600" height="1000" loading="lazy" alt="mintUI 5 na tabletu s otevřeným panelem widgetů.">
+      </article>
+    </div>
+
+    <!-- ============ DETAILS ============ -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <h2 class="h2" id="features-title">Velcí na maličkosti.</h2>
+        </header>
+
+        <div class="bento">
+          <article class="bento-card bento-wide bento-teal reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="17" r="7"/><path d="M14 38h20a8 8 0 0 0 1-15.900 11 11 0 0 0-20.500 3A6.500 6.500 0 0 0 14 38z"/></g></svg>
+            <h3>Předpověď s citem</h3>
+            <p>Počasí v MintOS maluje oblohu nad vaším městem. I s nocí a hvězdami.</p>
+          </article>
+          <article class="bento-card reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="13"/><path d="M31 31l10 10"/></g></svg>
+            <h3>Spotlight</h3>
+            <p>Dvě písmena a jste tam.</p>
+          </article>
+          <article class="bento-card bento-tall bento-dark reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="8" stroke-opacity="0.6"/></g></svg>
+            <h3>Sklo s výhledem</h3>
+            <p>Lišta, Dock i nabídky nechají prosvítat vaši tapetu.</p>
+          </article>
+          <article class="bento-card reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></g></svg>
+            <h3>Budík, který přijde</h3>
+            <p>Zazvoní, i když jsou Hodiny zavřené.</p>
+          </article>
+          <article class="bento-card reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="15" width="34" height="18" rx="6"/><path d="M43 21v6"/><path d="M12 24h12" stroke-width="7"/></g></svg>
+            <h3>Barva, která napoví</h3>
+            <p>Zelená, oranžová, červená. Stačí mrknout.</p>
+          </article>
+          <article class="bento-card reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="17" width="32" height="14" rx="7"/><path d="M15 24h.01M22 24h11"/></g></svg>
+            <h3>Ostrov</h3>
+            <p>Hudba, stahování a časovače nahoře v mintUI 5.</p>
+          </article>
+          <article class="bento-card bento-wide reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6a18 18 0 1 0 0 36z" fill="currentColor"/><circle cx="24" cy="24" r="18"/></g></svg>
+            <h3>Dvě nálady, jeden přepínač</h3>
+            <p>Světlý, nebo tmavý. A všechny aplikace MintOS jdou s ním.</p>
+          </article>
+          <article class="bento-card bento-wide bento-dark reveal">
+            <img class="bento-icon-img" src="../assets/logo-mintos27.png?v=3" width="44" height="44" alt="">
+            <h3>Pod kapotou Arch</h3>
+            <p>Jádro a balíčky, kterým věříme. Vzhled, který je jen náš.</p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ============ MINTOS 28 ============ -->
-    <section class="section" id="mintos28" aria-labelledby="mintos28-title">
+    <section class="section section-dark on-dark" id="mintos28" aria-labelledby="mintos28-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Další</p>
-          <h2 class="h2" id="mintos28-title">MintOS 28.</h2>
-          <p class="lede">Příprava začíná v roce 2027 a první sestavení je naplánováno na leden. Další informace přibudou, až se plán zpřesní.</p>
+        <header class="section-head reveal" style="margin-bottom: 0;">
+          <p class="eyebrow">MintOS 28</p>
+          <h2 class="h2" id="mintos28-title">Už ho máme v hlavě.</h2>
+          <p class="lede">Pustíme se do něj v roce 2027 a první sestavení čekáme v lednu.</p>
         </header>
-      </div>
-    </section>
-
-    <!-- ============ FUNKCE ============ -->
-    <section class="section" id="features" aria-labelledby="features-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">V nejnovějších sestaveních</p>
-          <h2 class="h2" id="features-title">Co je uvnitř.</h2>
-        </header>
-
-        <div class="bento">
-          <article class="bento-card bento-wide reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><rect x="6" y="6" width="15" height="15" rx="4"/><rect x="27" y="6" width="15" height="15" rx="4"/><rect x="6" y="27" width="15" height="15" rx="4"/><rect x="27" y="27" width="15" height="15" rx="4"/></g></svg>
-            <h3>Domovská obrazovka, přepracovaná</h3>
-            <p>Stránkovaná mřížka ikon s hodinami a widgetem počasí a plovoucí dock pro vestavěné a připnuté aplikace.</p>
-          </article>
-          <article class="bento-card reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><rect x="6" y="8" width="36" height="32" rx="7"/><path d="M14 20h20M14 28h12"/></g></svg>
-            <h3>Panel widgetů</h3>
-            <p>Počasí, přehrávání, poslední poznámka, dnešek, baterie a úložiště, jedním přejetím z docku.</p>
-          </article>
-          <article class="bento-card bento-tall bento-dark reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="8" stroke-opacity="0.6"/></g></svg>
-            <h3>Živé sklo</h3>
-            <p>Rozmazání ukazuje, co je skutečně za ním, a sleduje obrazovku, když se posouváte a dotýkáte.</p>
-          </article>
-          <article class="bento-card reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="14" r="2.5" fill="currentColor"/><path d="M19 14h18"/><circle cx="11" cy="24" r="2.5" fill="currentColor"/><path d="M19 24h18"/><circle cx="11" cy="34" r="2.5" fill="currentColor"/><path d="M19 34h12"/></g></svg>
-            <h3>Seskupená oznámení</h3>
-            <p>Jedno stínítko, seřazené podle aplikace, nejnovější nahoře. Oznámení odsunete stranou pro smazání.</p>
-          </article>
-          <article class="bento-card bento-teal reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 34V12l20-5v22"/><circle cx="13" cy="34" r="5"/><circle cx="33" cy="29" r="5"/></g></svg>
-            <h3>Hudba na první pohled</h3>
-            <p>Animované sloupce v horním panelu a ovládání přehrávání na zamykací obrazovce i ve stínítku.</p>
-          </article>
-          <article class="bento-card reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><rect x="6" y="11" width="36" height="11" rx="5.5"/><circle cx="34" cy="16.5" r="3" fill="currentColor"/><rect x="6" y="26" width="36" height="11" rx="5.5"/><circle cx="14" cy="31.5" r="3" fill="currentColor"/></g></svg>
-            <h3>Ovládací centrum</h3>
-            <p>Přejetím shora vpravo najdete Wi-Fi, Nerušit, jas a barvu zvýraznění.</p>
-          </article>
-          <article class="bento-card bento-wide reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><rect x="6" y="8" width="36" height="32" rx="5"/><path d="M6 17h36M12 12.5h.01M16 12.5h.01"/></g></svg>
-            <h3>Celá obrazovka, nebo okna</h3>
-            <p>Aplikace se otevírají na celou obrazovku. Plovoucí okna jsou k dispozici, kdykoli je potřebujete.</p>
-          </article>
-          <article class="bento-card bento-wide bento-dark reveal">
-            <img class="bento-icon-img" src="../assets/logo-mintos27.png" width="44" height="44" alt="" aria-hidden="true">
-            <h3>MintOS 27</h3>
-            <p>MintDE 6.0 na Arch Linuxu, s lištou menu, Spotlightem a Nastavením. Velká část práce je ještě před námi.</p>
-            <a class="link-arrow" href="mintos27/">Více o MintOS 27</a>
-          </article>
-        </div>
       </div>
     </section>
   </main>
@@ -207,11 +137,12 @@
     <div class="wrap">
       <img class="footer-logo" src="../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive">
       <nav class="footer-links" aria-label="Zápatí">
-        <a href="index.html">J.A.S. Interactive</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+        <a href="index.html">Domů</a>
         <a href="mintos27/">MintOS 27</a>
-        <a href="mintui/">mintUI pro Android</a>
-        <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
+        <a href="mintde/">MintDE</a>
+        <a href="mintui/">mintUI</a>
+        <a href="mintos27/download/">Náhled MintOS 27</a>
+        <a href="https://github.com/thejakubruzicka">GitHub</a>
       </nav>
       <nav class="lang-switch" aria-label="Jazyk">
         <span>Jazyk:</span>
@@ -222,6 +153,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=5"></script>
+  <script src="../js/main.js?v=12"></script>
 </body>
 </html>

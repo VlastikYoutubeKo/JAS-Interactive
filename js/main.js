@@ -1,7 +1,8 @@
 /* J.A.S. Interactive — small progressive enhancements. No dependencies.
- * - Nav: a hairline appears once the page scrolls; a menu button on small screens.
+ * - Nav: a hairline appears once the page scrolls.
  * - Reveal: sections fade up as they enter the viewport.
- * - MintOS 27 page: the roadmap timeline shows one phase at a time.
+ * - MintOS 27 page: the highlights reel and the roadmap timeline.
+ * - MintDE page: the light and dark switch and the battery demo.
  */
 (function () {
   'use strict';
@@ -12,31 +13,12 @@
   /* ---------- Navigation ---------- */
 
   var nav = document.getElementById('nav');
-  var toggle = nav ? nav.querySelector('.menu-toggle') : null;
 
   function onScroll() {
     if (nav) nav.classList.toggle('is-scrolled', window.scrollY > 4);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
-
-  function setMenu(open) {
-    if (!nav || !toggle) return;
-    nav.classList.toggle('is-open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open
-      ? (IS_CS ? 'Zavřít menu' : 'Close menu')
-      : (IS_CS ? 'Otevřít menu' : 'Open menu'));
-  }
-
-  if (toggle) {
-    toggle.addEventListener('click', function () {
-      setMenu(!nav.classList.contains('is-open'));
-    });
-    nav.querySelectorAll('.nav-links a').forEach(function (link) {
-      link.addEventListener('click', function () { setMenu(false); });
-    });
-  }
 
   /* ---------- Reveal on scroll ---------- */
 
@@ -64,56 +46,56 @@
       name: 'Preparation',
       current: false,
       state: 'Done',
-      goal: 'Write the plan, list what carries over, map the platform calls and settle the open decisions.',
-      check: 'An Arch build host is chosen. The image now builds on Arch Linux, on GitHub Actions.',
-      note: 'Written so far: the plan, the inventory of MintOS 26 parts, the platform-call map, the decision list and the image skeleton.'
+      goal: 'Write the plan and settle the big decisions.',
+      check: 'A place to build the image is chosen.',
+      note: ''
     },
     {
       name: 'Arch base',
       current: false,
       state: 'Done',
-      goal: 'Build the Arch live image with archiso and boot it.',
-      check: 'The ISO boots to a MintOS login console. The system reports itself as MintOS 27, and pacman -Syu works on the live system.',
-      note: 'Done. The image builds on Arch Linux on GitHub Actions and boots to a login in a virtual machine. Installing software works, with signatures checked.'
+      goal: 'Build the Arch image and boot it.',
+      check: 'The image boots, calls itself MintOS 27 and installs software with signatures checked.',
+      note: ''
     },
     {
-      name: 'MintDE 6.0 shell',
+      name: 'MintDE 6.0',
       current: true,
       state: 'In progress',
-      goal: 'Boot the image into the MintDE 6.0 session, a Qt Quick shell on KWin.',
-      check: 'The image boots into the MintDE session. The desktop matches the design target. The MintOS menu’s Restart and Shut Down work. A Wayland app, such as foot, opens in a KWin window.',
-      note: 'The first ISO built on the Mac boots in a virtual machine to the boot screen, then the desktop. The menu bar, Spotlight, the Launchpad, the Dock, Settings and the login and lock screens are checked in a virtual machine. The newest fixes are not yet in a booted image.'
+      goal: 'Boot straight into our own desktop.',
+      check: 'The image boots into MintDE, the desktop matches the design, and Restart and Shut Down work.',
+      note: 'The first image boots into the desktop in a virtual machine. The new look and glass still need an image of their own.'
     },
     {
       name: 'MintOS apps',
       current: false,
       state: 'In progress',
-      goal: 'Build the MintOS apps in Qt Quick, and the menu bar, on the new shell.',
-      check: 'Each Dock app launches and does its main task. The top bar shows the focused app’s menus. Windows have MintOS title bars.',
-      note: 'Settings, Files, Firefox and the Terminal are in the image. The top bar shows the focused app’s name and menus, and every window has a MintOS title bar. The other MintOS apps are planned and stay hidden until they exist.'
+      goal: 'Give the desktop apps that feel like one family.',
+      check: 'Every app in the Dock opens and does its job, and the top bar shows its menus.',
+      note: 'Settings, Clock and Weather are our own. Text Editor, Photos, Documents, Archives, Screenshot and Calculator are KDE apps in a MintOS skin. Our own calculator is next.'
     },
     {
       name: 'Polish',
       current: false,
       state: 'In progress',
-      goal: 'Blur, running-app dots, and Settings for appearance and displays.',
-      check: 'The Dock blurs the windows behind it. Light and dark switch from Settings.',
-      note: 'Running-app dots and the display settings are in. The blur is not done yet.'
+      goal: 'Glass, Dock dots, light and dark.',
+      check: 'The Dock blurs what is behind it. Light and dark switch from Settings.',
+      note: 'All of it runs in a virtual machine. Next comes a real graphics card.'
     },
     {
-      name: 'Install and packages',
+      name: 'Install',
       current: false,
       state: 'Planned',
-      goal: 'Install to a disk and update from the MintOS package repository.',
-      check: 'The image installs to a blank virtual disk and boots into MintDE. pacman -Syu pulls packages from the mintos repository.',
-      note: ''
+      goal: 'Put MintOS on a disk and keep it up to date.',
+      check: 'The image installs to an empty virtual disk and boots from it. Updates come from the MintOS repository.',
+      note: 'The first experiments stay on virtual disks.'
     },
     {
       name: 'Release 27.0',
       current: false,
       state: 'Planned',
-      goal: 'Publish a public image.',
-      check: 'The ISO checksum is published, with release notes, the licence bundle, and the name check done.',
+      goal: 'An image for everyone.',
+      check: 'The checksum, release notes and licences are published with it.',
       note: ''
     }
   ];
@@ -123,56 +105,56 @@
       name: 'Příprava',
       current: false,
       state: 'Hotovo',
-      goal: 'Napsat plán, sepsat, co se přenese, namapovat volání platformy a vyřešit otevřená rozhodnutí.',
-      check: 'Je vybrán build host pro Arch. Obraz se nyní sestavuje na Arch Linuxu, na GitHub Actions.',
-      note: 'Hotovo: plán, inventář částí MintOS 26, mapa volání platformy, seznam rozhodnutí a kostra obrazu.'
+      goal: 'Napsat plán a rozhodnout velké věci.',
+      check: 'Je vybráno místo, kde se obraz sestavuje.',
+      note: ''
     },
     {
       name: 'Základ Arch',
       current: false,
       state: 'Hotovo',
-      goal: 'Sestavit živý obraz Arch pomocí archiso a spustit ho.',
-      check: 'ISO se spustí do přihlašovací konzole MintOS. Systém se hlásí jako MintOS 27 a pacman -Syu funguje na živém systému.',
-      note: 'Hotovo. Obraz se sestavuje na Arch Linuxu přes GitHub Actions a spouští se do přihlášení ve virtuálním stroji. Instalace softwaru funguje, s ověřenými podpisy.'
+      goal: 'Sestavit obraz na Archi a spustit ho.',
+      check: 'Obraz se spustí, hlásí se jako MintOS 27 a instaluje software s ověřenými podpisy.',
+      note: ''
     },
     {
-      name: 'Shell MintDE 6.0',
+      name: 'MintDE 6.0',
       current: true,
       state: 'Probíhá',
-      goal: 'Spustit relaci MintDE 6.0, shell v Qt Quick na KWin.',
-      check: 'Obraz se spustí do relace MintDE. Desktop odpovídá cílovému obrazu. Restartovat a Vypnout v systémovém menu fungují. Aplikace pro Wayland, například foot, se otevře v okně KWin.',
-      note: 'První ISO sestavené na Macu se ve virtuálním stroji spustí do spouštěcí obrazovky a pak do desktopu. Lišta menu, Spotlight, Launchpad, Dok, Nastavení a přihlašovací a zamykací obrazovka jsou ověřené ve virtuálním stroji. Nejnovější opravy zatím nejsou ve spuštěném obrazu.'
+      goal: 'Nastartovat rovnou do vlastního desktopu.',
+      check: 'Obraz se spustí do MintDE, plocha odpovídá návrhu a funguje Restartovat i Vypnout.',
+      note: 'První obraz se ve virtuálním stroji spustí až na plochu. Nový vzhled a sklo na vlastní obraz teprve čekají.'
     },
     {
-      name: 'Aplikace MintOS',
+      name: 'Aplikace',
       current: false,
       state: 'Probíhá',
-      goal: 'Postavit aplikace MintOS v Qt Quick a lištu menu na novém shellu.',
-      check: 'Každá aplikace z doku se spustí a splní svůj hlavní úkol. Horní lišta ukazuje menu aktivní aplikace. Okna mají titulkové lišty MintOS.',
-      note: 'V obrazu jsou Nastavení, Soubory, Firefox a Terminál. Horní lišta ukazuje název a nabídky aktivní aplikace a každé okno má titulkovou lištu MintOS. Ostatní aplikace MintOS jsou naplánované a zůstávají skryté, dokud neexistují.'
+      goal: 'Dát desktopu aplikace, které působí jako jedna rodina.',
+      check: 'Každá aplikace v Docku se otevře a dělá, co má. Horní lišta ukazuje její nabídky.',
+      note: 'Nastavení, Hodiny a Počasí jsou naše vlastní. Textový editor, Fotky, Dokumenty, Archivy, Snímek obrazovky a Kalkulačka jsou aplikace KDE v kabátu MintOS. Vlastní kalkulačka je další na řadě.'
     },
     {
       name: 'Vyladění',
       current: false,
       state: 'Probíhá',
-      goal: 'Rozostření, tečky běžících aplikací a nastavení vzhledu a displejů.',
-      check: 'Dok rozostřuje okna za sebou. Světlý a tmavý režim se přepínají v Nastavení.',
-      note: 'Tečky běžících aplikací a nastavení displejů už jsou hotové. Rozostření zatím ne.'
+      goal: 'Sklo, tečky v Docku, světlý a tmavý režim.',
+      check: 'Dock rozostří, co je za ním. Světlý a tmavý režim se přepíná v Nastavení.',
+      note: 'Všechno běží ve virtuálním stroji. Teď je na řadě skutečná grafická karta.'
     },
     {
-      name: 'Instalace a balíčky',
+      name: 'Instalace',
       current: false,
-      state: 'Plánováno',
-      goal: 'Nainstalovat na disk a aktualizovat z balíčkového repozitáře MintOS.',
-      check: 'Obraz se nainstaluje na prázdný virtuální disk a spustí MintDE. pacman -Syu stahuje balíčky z repozitáře mintos.',
-      note: ''
+      state: 'V plánu',
+      goal: 'Dostat MintOS na disk a udržovat ho aktuální.',
+      check: 'Obraz se nainstaluje na prázdný virtuální disk a naběhne z něj. Aktualizace chodí z repozitáře MintOS.',
+      note: 'První pokusy zůstanou na virtuálních discích.'
     },
     {
       name: 'Vydání 27.0',
       current: false,
-      state: 'Plánováno',
-      goal: 'Zveřejnit veřejný obraz.',
-      check: 'Je zveřejněn kontrolní součet ISO, s poznámkami k vydání, balíkem licencí a dokončenou kontrolou názvu.',
+      state: 'V plánu',
+      goal: 'Obraz pro všechny.',
+      check: 'Spolu s ním vyjde kontrolní součet, poznámky k vydání a licence.',
       note: ''
     }
   ];
@@ -240,40 +222,6 @@
     });
   });
 
-  /* ---------- Desktop gallery (mintUI page): thumbnails switch the large picture ---------- */
-
-  document.querySelectorAll('[data-gallery]').forEach(function (group) {
-    var big = document.getElementById(group.getAttribute('data-target'));
-    var caption = document.getElementById(group.getAttribute('data-caption-target'));
-    var thumbs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
-    if (!big || !caption) return;
-
-    function show(index, moveFocus) {
-      var thumb = thumbs[index];
-      big.src = thumb.getAttribute('data-src');
-      big.alt = thumb.getAttribute('data-alt');
-      caption.textContent = thumb.getAttribute('data-caption');
-      thumbs.forEach(function (t, i) {
-        t.setAttribute('aria-selected', i === index ? 'true' : 'false');
-        t.setAttribute('tabindex', i === index ? '0' : '-1');
-      });
-      if (moveFocus) thumb.focus();
-    }
-
-    thumbs.forEach(function (thumb, i) {
-      thumb.addEventListener('click', function () { show(i, false); });
-      thumb.addEventListener('keydown', function (event) {
-        var next = null;
-        if (event.key === 'ArrowRight') next = (i + 1) % thumbs.length;
-        else if (event.key === 'ArrowLeft') next = (i - 1 + thumbs.length) % thumbs.length;
-        if (next !== null) {
-          event.preventDefault();
-          show(next, true);
-        }
-      });
-    });
-  });
-
   /* ---------- Option switch (mintUI page): one panel shown at a time ---------- */
 
   document.querySelectorAll('[data-tabs]').forEach(function (group) {
@@ -303,6 +251,114 @@
       });
     });
   });
+
+  /* ---------- Highlights reel: swipe, dots, and a play button ---------- */
+
+  document.querySelectorAll('[data-reel]').forEach(function (box) {
+    var track = box.querySelector('.reel');
+    var slides = Array.prototype.slice.call(track.children);
+    var dots = box.querySelector('.reel-dots');
+    var play = box.querySelector('.reel-play');
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var current = 0;
+    var wanted = !still;
+
+    function mark(index) {
+      current = index;
+      Array.prototype.forEach.call(dots.children, function (dot, i) {
+        dot.setAttribute('aria-current', i === index ? 'true' : 'false');
+      });
+    }
+    function go(index) {
+      var slide = slides[index];
+      track.scrollTo({
+        left: slide.offsetLeft - (track.clientWidth - slide.offsetWidth) / 2,
+        behavior: still ? 'auto' : 'smooth'
+      });
+      mark(index);
+    }
+    function setPlaying(on) {
+      box.classList.toggle('is-playing', on);
+      play.setAttribute('aria-label', on
+        ? (IS_CS ? 'Pozastavit přehrávání' : 'Pause')
+        : (IS_CS ? 'Přehrát ukázky' : 'Play'));
+    }
+
+    slides.forEach(function (slide, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', (IS_CS ? 'Ukázka ' : 'Highlight ') + (i + 1));
+      dot.innerHTML = '<i><b></b></i>';
+      dot.addEventListener('click', function () { go(i); });
+      dots.appendChild(dot);
+    });
+    mark(0);
+    setPlaying(false);
+
+    dots.addEventListener('animationend', function () {
+      if (current < slides.length - 1) go(current + 1);
+      else { wanted = false; setPlaying(false); }
+    });
+    play.addEventListener('click', function () {
+      wanted = !box.classList.contains('is-playing');
+      if (wanted && current === slides.length - 1) go(0);
+      setPlaying(wanted);
+    });
+
+    /* Swiping or arrow keys move the reel too, so the dots follow the scroll. */
+    var timer = null;
+    track.addEventListener('scroll', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        var middle = track.scrollLeft + track.clientWidth / 2;
+        var near = 0;
+        slides.forEach(function (slide, i) {
+          var d = Math.abs(slide.offsetLeft + slide.offsetWidth / 2 - middle);
+          if (d < Math.abs(slides[near].offsetLeft + slides[near].offsetWidth / 2 - middle)) near = i;
+        });
+        if (near !== current) mark(near);
+      }, 120);
+    }, { passive: true });
+
+    /* Plays only while it is on screen. */
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        setPlaying(wanted && entries[0].isIntersecting);
+      }, { threshold: 0.4 }).observe(track);
+    }
+  });
+
+  /* ---------- Light and dark: two captures of the same screen ---------- */
+
+  document.querySelectorAll('[data-mood]').forEach(function (group) {
+    var stage = document.getElementById(group.getAttribute('data-mood'));
+    var buttons = group.querySelectorAll('button');
+    buttons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        stage.classList.toggle('show-dark', button.value === 'dark');
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b === button)); });
+      });
+    });
+  });
+
+  /* ---------- Battery demo: the colours of the MintDE status bar ---------- */
+
+  var meter = document.getElementById('meter');
+  if (meter) {
+    var level = document.getElementById('meter-level');
+    var charging = document.getElementById('meter-charging');
+    var updateMeter = function () {
+      var v = Number(level.value);
+      meter.style.setProperty('--level', v + '%');
+      meter.querySelector('output').textContent = v + (IS_CS ? ' %' : '%');
+      meter.classList.toggle('is-charging', charging.checked);
+      meter.classList.toggle('is-empty', !charging.checked && v <= 20);
+      meter.classList.toggle('is-low', !charging.checked && v > 20 && v <= 40);
+    };
+    level.addEventListener('input', updateMeter);
+    charging.addEventListener('change', updateMeter);
+    updateMeter();
+  }
 
   var roadmap = document.getElementById('timeline');
   if (roadmap) initRoadmap(roadmap);

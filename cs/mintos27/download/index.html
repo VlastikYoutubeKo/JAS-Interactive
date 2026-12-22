@@ -4,188 +4,116 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Náhled MintOS 27 — J.A.S. Interactive</title>
-  <meta name="description" content="První náhled MintOS 27: živý obraz s MintDE 6.0 na Arch Linuxu, k testování. Alfa, ne pro každodenní použití.">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="První náhled MintOS 27: živý obraz, který běží bez instalace. Co potřebuje a jak ho vyzkoušet.">
+  <meta name="theme-color" content="#161617">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/download/">
   <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/mintos27/download/">
   <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/download/">
-
   <link rel="icon" href="../../../assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="../../../assets/jas-icon.png">
-  <link rel="stylesheet" href="../../../css/style.css?v=13">
+  <link rel="stylesheet" href="../../../css/style.css?v=14">
 </head>
-<body>
+<body class="dark">
   <a class="skip-link" href="#main">Přeskočit na obsah</a>
 
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="../../index.html" aria-label="Domů: J.A.S. Interactive"><img class="brand-logo" src="../../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
-      <nav class="nav-links" id="nav-links" aria-label="Hlavní">
-        <a href="#download">Stažení</a>
-        <a href="#before">Než začnete</a>
-        <a href="#how">Jak to vyzkoušet</a>
-        <a href="#inside">Co je uvnitř</a>
-        <a href="../">MintOS 27</a>
+      <a class="brand" href="../../index.html" aria-label="Domů: J.A.S. Interactive"><img class="brand-logo" src="../../../assets/jas-logo-dark.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
+      <nav class="pages" aria-label="Stránky">
+        <a href="../../mintos27/">MintOS 27</a>
+        <a href="../../mintde/">MintDE</a>
+        <a href="../../mintui/">mintUI</a>
+        <a href="../../mintos27/download/" aria-current="page">Náhled</a>
       </nav>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu">
-        <span></span><span></span>
-      </button>
     </div>
   </header>
 
   <main id="main">
     <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero hero-dark on-dark" aria-labelledby="hero-title">
       <div class="wrap">
-        <img class="product-logo reveal" src="../../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="Logo MintOS 27: zaoblený čtverec s číslem 27 nad tyrkysovou vlnou.">
-        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Náhled &middot; alfa</p>
-        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">Vyzkoušejte MintOS 27.<br><span class="dim">První náhled.</span></h1>
-        <p class="tagline reveal"><span>Jednoduchý</span> <span class="tagline-light">Lehký</span> <span class="tagline-bold">Moderní</span></p>
-        <p class="lede reveal">Živý obraz MintOS 27: spustí se z ISO přímo do MintDE 6.0, bez instalace. Je to alfa k testování, ne pro každodenní použití.</p>
+        <img class="hero-icon reveal" src="../../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="">
+        <p class="hero-name reveal">Náhled MintOS 27</p>
+        <h1 class="display reveal" id="hero-title">Ochutnejte ho,<br>než dozraje.</h1>
+        <p class="lede reveal">Spusťte ho, porozhlédněte se a zase ho vypněte. Nic se neinstaluje.</p>
         <div class="cta reveal">
           <span class="btn btn-primary is-disabled" aria-disabled="true">Ke stažení brzy</span>
           <a class="link-arrow" href="#before">Nejdřív si přečtěte</a>
         </div>
       </div>
-
-      <div class="hero-media reveal">
-        <figure class="screen">
-          <img src="../../../assets/mintos27-desktop-target.webp?v=2" width="1920" height="1080"
-               alt="Cílový vzhled MintDE: tmavá tapeta se zářícím 27, plovoucí tmavé pilulky v horní liště s počasím a hodinami a tmavý skleněný dok s Launchpadem a aplikacemi MintOS dole.">
-        </figure>
-        <p class="caption">Cílový vzhled. Náhled k němu míří a v některých částech se ještě liší.</p>
-      </div>
+      <figure class="reveal">
+        <div class="monitor"><img src="../../../assets/m27-desktop-dark.webp" width="1280" height="800" alt="Plocha MintOS 27: tmavá tyrkysová tapeta se zářícím 27, horní lišta a Dock."></div>
+        <figcaption class="caption">Snímek z testovacího virtuálního stroje.</figcaption>
+      </figure>
     </section>
 
-    <!-- ============ STAŽENÍ ============ -->
-    <section class="section section-alt" id="download" aria-labelledby="download-title">
+    <!-- ============ BEFORE YOU START ============ -->
+    <section class="section section-white" id="before" aria-labelledby="before-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Stažení</p>
-          <h2 class="h2" id="download-title">Obraz náhledu.</h2>
-          <p class="lede">Obraz se právě sestavuje a testuje. Odkaz ke stažení a kontrolní součet se objeví tady, až bude zveřejněn.</p>
+          <h2 class="h2" id="before-title">Je to alfa. Buďte na ni hodní.</h2>
+          <p class="lede">Něco se pokazí. Od toho náhled je.</p>
         </header>
-
-        <dl class="specs reveal">
-          <div class="spec-row"><dt>Vydání</dt><dd>Náhled MintOS 27, alfa. Kódové označení Vltava.</dd></div>
-          <div class="spec-row"><dt>Soubor</dt><dd>Obraz ISO, přibližně 1,9 GB</dd></div>
-          <div class="spec-row"><dt>Počítač</dt><dd>64bitové PC (x86-64) nebo virtuální stroj, který startuje přes UEFI. Počítače jen s BIOSem nejsou podporované.</dd></div>
-          <div class="spec-row"><dt>Kontrolní součet</dt><dd>Součet SHA-256 bude zveřejněn spolu se stažením</dd></div>
-          <div class="spec-row"><dt>Stav</dt><dd>Zatím nezveřejněno</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- ============ NEŽ ZAČNETE ============ -->
-    <section class="section" id="before" aria-labelledby="before-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Než začnete</p>
-          <h2 class="h2" id="before-title">Je to alfa.</h2>
-          <p class="lede">Počítejte s tím, že se věci rozbijí. Nejdřív to zkuste ve virtuálním stroji.</p>
-        </header>
-
         <div class="cards">
           <article class="card reveal">
-            <h3>Jen živý obraz</h3>
-            <p>Instalátor zatím není. MintOS 27 běží z obrazu a vaše změny po vypnutí zmizí.</p>
+            <h3>Zapomíná</h3>
+            <p>Instalátor zatím není. Co změníte, po vypnutí zmizí.</p>
           </article>
           <article class="card reveal">
             <h3>Bez hesel</h3>
-            <p>Živý uživatel je mintos, bez hesla, a může používat sudo bez hesla. Nepřihlašujte se do svých účtů a neukládejte na něj osobní soubory.</p>
+            <p>Uživatel mintos nemá heslo a smí všechno. Nepřihlašujte se do svých účtů a neukládejte na něj osobní soubory.</p>
           </article>
           <article class="card reveal">
-            <h3>Zatím otestováno</h3>
-            <p>Ověřeno v QEMU. VMware odhalil problém s přihlášením, který toto sestavení opravuje, ale oprava ve VMware ještě vyzkoušená není. Skutečný hardware otestovaný není.</p>
+            <h3>Nejdřív virtuálně</h3>
+            <p>Testujeme ve virtuálních strojích. Na skutečné počítače ještě nedošlo.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ JAK TO VYZKOUŠET ============ -->
-    <section class="section section-alt" id="how" aria-labelledby="how-title">
+    <!-- ============ HOW TO TRY IT ============ -->
+    <section class="section section-alt" style="color: var(--ink);" id="how" aria-labelledby="how-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Jak to vyzkoušet</p>
-          <h2 class="h2" id="how-title">Ve virtuálním stroji nebo z USB disku.</h2>
+          <h2 class="h2" id="how-title">Čtyři kroky. Jeden Enter.</h2>
         </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>Virtuální stroj</h3>
+        <div class="ledger reveal">
+          <div>
+            <h3>Ve virtuálním stroji</h3>
             <ol class="steps">
-              <li>Vytvořte nový virtuální stroj pro 64bitový Linux, například „Arch Linux“</li>
-              <li>V jeho nastavení zapněte firmware UEFI (EFI)</li>
-              <li>Připojte ISO jako jeho mechaniku CD nebo DVD</li>
-              <li>Spusťte ho. Na přihlašovací obrazovce stiskněte Enter</li>
+              <li>Vytvořte stroj pro 64bitový Linux</li>
+              <li>V nastavení zapněte UEFI (EFI)</li>
+              <li>Připojte ISO jako mechaniku CD</li>
+              <li>Spusťte ho a na přihlašovací obrazovce stiskněte Enter</li>
             </ol>
-          </article>
-
-          <article class="card reveal">
-            <h3>USB disk</h3>
+          </div>
+          <div>
+            <h3>Z USB disku</h3>
             <ol class="steps">
-              <li>Zapište ISO na USB disk nástrojem jako balenaEtcher. Disk se tím vymaže</li>
-              <li>V nastavení firmwaru počítače vypněte Secure Boot: obraz není podepsaný</li>
+              <li>Zapište ISO na USB disk, třeba přes balenaEtcher. Disk se tím vymaže</li>
+              <li>Vypněte Secure Boot: obraz není podepsaný</li>
               <li>Spusťte počítač z USB disku v režimu UEFI</li>
               <li>Na přihlašovací obrazovce stiskněte Enter</li>
             </ol>
-          </article>
-
-          <article class="card reveal">
-            <h3>Kontrola stažení</h3>
-            <p>Porovnejte součet SHA-256 souboru se součtem na této stránce. Na Macu nebo v Linuxu:</p>
-            <p><code class="inline">shasum -a 256 mintos-27-preview.iso</code></p>
-            <p>Ve Windows: <code class="inline">certutil -hashfile mintos-27-preview.iso SHA256</code></p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ CO JE UVNITŘ ============ -->
-    <section class="section" id="inside" aria-labelledby="inside-title">
+    <!-- ============ THE FILE ============ -->
+    <section class="section section-white" id="download" aria-labelledby="download-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Co je uvnitř</p>
-          <h2 class="h2" id="inside-title">MintDE 6.0 na Arch Linuxu.</h2>
+          <h2 class="h2" id="download-title">Drobným písmem.</h2>
         </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>Desktop</h3>
-            <ul>
-              <li>Lišta menu s nabídkami aktivní aplikace</li>
-              <li>Spotlight (Meta+Mezerník) a Launchpad (Meta+A)</li>
-              <li>Dok s tečkami, menu na pravé tlačítko a přeřazováním</li>
-              <li>Kalendář s oznámeními a menu sítě</li>
-              <li>Spouštěcí, přihlašovací a zamykací obrazovka MintOS</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Aplikace</h3>
-            <ul>
-              <li>Nastavení, uspořádané jako Nastavení GNOME</li>
-              <li>Soubory, Firefox a Terminál</li>
-              <li>Textový editor, Fotky, Dokumenty, Archivy, Snímek obrazovky a Kalkulačka</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Známá omezení</h3>
-            <ul>
-              <li>Obrazovky MintOS jsou anglicky. Změna jazyka v Nastavení ovlivní jen ostatní aplikace</li>
-              <li>Běžné aplikace mají zatím jen lehkou kůži MintOS</li>
-              <li>Za Dockem zatím není rozostření</li>
-              <li>Zatím bez instalátoru a bez repozitáře balíčků MintOS</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="cta reveal">
-          <a class="link-arrow" href="../#progress">Deník postupu</a>
-          <a class="link-arrow" href="../../mintde/">O MintDE 6.0</a>
-        </div>
+        <dl class="specs reveal">
+          <div class="spec-row"><dt>Stav</dt><dd>Zatím nezveřejněno. Odkaz i kontrolní součet se objeví tady.</dd></div>
+          <div class="spec-row"><dt>Soubor</dt><dd>Obraz ISO, přibližně 2 GB</dd></div>
+          <div class="spec-row"><dt>Počítač</dt><dd>64bitový (x86-64) s UEFI. Na počítačích jen s BIOSem se nespustí.</dd></div>
+          <div class="spec-row"><dt>Jazyk</dt><dd>MintOS zatím mluví anglicky</dd></div>
+          <div class="spec-row"><dt>Kontrola souboru</dt><dd>Mac a Linux: <code class="inline">shasum -a 256 soubor.iso</code><br>Windows: <code class="inline">certutil -hashfile soubor.iso SHA256</code></dd></div>
+        </dl>
       </div>
     </section>
   </main>
@@ -194,10 +122,12 @@
     <div class="wrap">
       <img class="footer-logo" src="../../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive">
       <nav class="footer-links" aria-label="Zápatí">
-        <a href="../../index.html">J.A.S. Interactive</a>
-        <a href="../">MintOS 27</a>
+        <a href="../../index.html">Domů</a>
+        <a href="../../mintos27/">MintOS 27</a>
         <a href="../../mintde/">MintDE</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+        <a href="../../mintui/">mintUI</a>
+        <a href="../../mintos27/download/">Náhled MintOS 27</a>
+        <a href="https://github.com/thejakubruzicka">GitHub</a>
       </nav>
       <nav class="lang-switch" aria-label="Jazyk">
         <span>Jazyk:</span>
@@ -208,6 +138,6 @@
     </div>
   </footer>
 
-  <script src="../../../js/main.js?v=11"></script>
+  <script src="../../../js/main.js?v=12"></script>
 </body>
 </html>

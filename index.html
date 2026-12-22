@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>J.A.S. Interactive</title>
-  <meta name="description" content="J.A.S. Interactive makes MintOS: an operating system written from scratch (MintOS 26), and MintOS 27, the next release built on Arch Linux.">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="J.A.S. Interactive makes MintOS 27, the MintDE desktop and mintUI for Android. Small studio, whole systems.">
+  <meta name="theme-color" content="#fbfbfd">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/">
   <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/">
@@ -23,7 +23,7 @@
   </script>
   <link rel="icon" href="assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/jas-icon.png">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=14">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,182 +31,115 @@
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="index.html" aria-label="J.A.S. Interactive home"><img class="brand-logo" src="assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
-      <nav class="nav-links" id="nav-links" aria-label="Primary">
-        <a href="#products">Products</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+      <nav class="pages" aria-label="Pages">
         <a href="mintos27/">MintOS 27</a>
+        <a href="mintde/">MintDE</a>
         <a href="mintui/">mintUI</a>
+        <a href="mintos27/download/">Preview</a>
       </nav>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
     </div>
   </header>
 
-  <p class="notice">MintOS 26 is being sunset. <a href="mintos27/">MintOS 27 is its successor.</a></p>
-
   <main id="main">
     <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="hero-title" style="padding-bottom: 72px;">
       <div class="wrap">
-        <h1 class="display reveal" id="hero-title">Software, built<br>from the ground up.</h1>
-        <p class="lede reveal">We make MintOS, an operating system written from scratch, and MintOS 27, the next release, built on Arch Linux.</p>
-        <div class="cta reveal">
-          <a class="btn btn-primary" href="mintos27/">Explore MintOS 27</a>
-          <a class="link-arrow" href="mintui/">Explore mintUI</a>
-        </div>
-      </div>
-
-      <div class="hero-media reveal">
-        <figure class="screen">
-          <img src="assets/mintos27-desktop-target.webp?v=2" width="1920" height="1080"
-               alt="The MintDE 6.0 design target: a dark wallpaper with a glowing 27, floating dark menu pills across the top and a dark glass Dock with the Launchpad and the MintOS apps along the bottom.">
-        </figure>
-        <p class="caption">MintDE 6.0, the new desktop of MintOS 27. Design target, not a capture of the running system.</p>
+        <h1 class="display reveal" id="hero-title">Small studio.<br>Whole systems.</h1>
+        <p class="lede reveal">We design the desktop, the apps and everything in between. Then we make them feel like one thing.</p>
       </div>
     </section>
 
     <!-- ============ PRODUCTS ============ -->
-    <section class="section section-alt" id="products" aria-labelledby="products-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Products</p>
-          <h2 class="h2" id="products-title">What we are building next.</h2>
-        </header>
-
-        <div class="tiles">
-          <article class="tile tile-dark reveal">
-            <div class="tile-media" aria-hidden="true">
-              <span class="numeral">27</span>
-            </div>
-            <div class="tile-body">
-              <p class="kicker">Next &middot; in development</p>
-              <h3>MintOS 27</h3>
-              <p class="tagline tagline-sm"><span>Simple</span> <span class="tagline-light">Lightweight</span> <span class="tagline-bold">Modern</span></p>
-              <p class="tile-text">MintDE 6.0, a new desktop shell on KWin, and new MintOS apps, running on Arch Linux. Arch supplies the kernel and the system; we make the desktop, the apps and the branding.</p>
-              <div class="tile-links">
-                <a class="link-arrow" href="mintos27/">Learn more about MintOS 27</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="tile reveal">
-            <div class="tile-media" aria-hidden="true">
-              <span class="numeral">5</span>
-            </div>
-            <div class="tile-body">
-              <p class="kicker">mintUI &middot; paused after beta 1</p>
-              <h3>mintUI 5</h3>
-              <p class="tile-text">The launcher for Android, with the island, a widget panel, a grouped notification shade and live glass blur. Beta 1 is the last build for now: the work moves to a custom ROM.</p>
-              <div class="tile-links">
-                <a class="link-arrow" href="mintui/#mintui-5">Learn more about mintUI 5</a>
-              </div>
-            </div>
-          </article>
+    <div class="shelf" id="products">
+      <article class="poster poster-wide poster-dark reveal">
+        <img class="poster-icon" src="assets/logo-mintos27.png?v=3" width="72" height="72" alt="">
+        <h2>MintOS 27</h2>
+        <p class="line">Fresh to the core.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="mintos27/">Learn more</a>
+          <a class="link-arrow" href="mintos27/download/">About the preview</a>
         </div>
-      </div>
-    </section>
+        <img class="shot-img" src="assets/m27-calendar.webp" width="1280" height="800" alt="The MintDE desktop in dark mode: Weather is open, and the calendar with notifications hangs from the clock.">
+      </article>
 
-    <!-- ============ MINTUI FOR ANDROID ============ -->
-    <section class="section" id="mintui" aria-labelledby="mintui-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Paused for a custom ROM</p>
-          <h2 class="h2" id="mintui-title">mintUI for Android.</h2>
-          <p class="lede">MintDE can&rsquo;t run on phone or tablet hardware, so mintUI brings its look and feel to Android as ordinary apps. The launcher is paused after 5.0 beta 1, and the work moves to a custom Android ROM that builds these apps into the system.</p>
-        </header>
+      <article class="poster poster-mint reveal">
+        <h2>MintDE 6.0</h2>
+        <p class="line">Clear. In every sense.</p>
+        <div class="cta"><a class="btn btn-primary" href="mintde/">Learn more</a></div>
+        <img class="shot-img" src="assets/m27-clock-light.webp" width="1280" height="800" loading="lazy" alt="The MintDE desktop in light mode with the Clock app open.">
+      </article>
 
-        <div class="cards">
-          <article class="card reveal">
-            <h3>mintUI for Android</h3>
-            <p>The launcher, and the core of the family. An iPad-style home screen in the Inter font, with your own icons and wallpapers.</p>
-            <ul>
-              <li>A paged app grid and a floating dock, with search</li>
-              <li>Control Center and Notification Center</li>
-              <li>Built-in apps rebuilt for touch: Files, Web, Notes, Terminal, Settings</li>
-              <li>Full-screen apps by default, with an optional window mode</li>
-            </ul>
-          </article>
-          <article class="card reveal">
-            <h3>mintUI Keyboard</h3>
-            <p>An iPadOS-style on-screen keyboard in the same visual direction.</p>
-          </article>
-          <article class="card reveal">
-            <h3>mintUI Weather</h3>
-            <p>A weather app in the same style.</p>
-          </article>
-        </div>
-
-        <div class="cta reveal">
-          <a class="link-arrow" href="mintui/">Learn more about mintUI for Android</a>
-          <a class="link-arrow" href="mintui/#rom">About the custom ROM</a>
+      <article class="poster reveal">
+        <h2>mintUI</h2>
+        <p class="line">MintDE at your fingertips. On Android.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="mintui/">Learn more</a>
           <a class="link-arrow" href="mintui/#preview">Try beta 1</a>
+        </div>
+        <img class="shot-img" src="assets/mintui5-widgets.jpg" width="1600" height="1000" loading="lazy" alt="mintUI 5 on a tablet with the widget panel open.">
+      </article>
+    </div>
+
+    <!-- ============ DETAILS ============ -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <h2 class="h2" id="features-title">Big on little things.</h2>
+        </header>
+
+        <div class="bento">
+          <article class="bento-card bento-wide bento-teal reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="17" r="7"/><path d="M14 38h20a8 8 0 0 0 1-15.900 11 11 0 0 0-20.500 3A6.500 6.500 0 0 0 14 38z"/></g></svg>
+            <h3>A forecast with feeling</h3>
+            <p>MintOS Weather paints the sky above your city, night and stars included.</p>
+          </article>
+          <article class="bento-card reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="13"/><path d="M31 31l10 10"/></g></svg>
+            <h3>Spotlight</h3>
+            <p>Two letters and you’re there.</p>
+          </article>
+          <article class="bento-card bento-tall bento-dark reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="8" stroke-opacity="0.6"/></g></svg>
+            <h3>Glass with a view</h3>
+            <p>The bar, the Dock and the menus let your wallpaper shine through.</p>
+          </article>
+          <article class="bento-card reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></g></svg>
+            <h3>Alarms that show up</h3>
+            <p>They ring even when Clock is closed.</p>
+          </article>
+          <article class="bento-card reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="15" width="34" height="18" rx="6"/><path d="M43 21v6"/><path d="M12 24h12" stroke-width="7"/></g></svg>
+            <h3>Colour that counts</h3>
+            <p>Green, amber or red. You know at a glance.</p>
+          </article>
+          <article class="bento-card reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="17" width="32" height="14" rx="7"/><path d="M15 24h.01M22 24h11"/></g></svg>
+            <h3>The island</h3>
+            <p>Music, downloads and timers, on top in mintUI 5.</p>
+          </article>
+          <article class="bento-card bento-wide reveal">
+            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6a18 18 0 1 0 0 36z" fill="currentColor"/><circle cx="24" cy="24" r="18"/></g></svg>
+            <h3>Two moods, one switch</h3>
+            <p>Light or dark, and every MintOS app comes along.</p>
+          </article>
+          <article class="bento-card bento-wide bento-dark reveal">
+            <img class="bento-icon-img" src="assets/logo-mintos27.png?v=3" width="44" height="44" alt="">
+            <h3>Powered by Arch</h3>
+            <p>A kernel and packages we trust. A look that’s all ours.</p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ============ MINTOS 28 ============ -->
-    <section class="section" id="mintos28" aria-labelledby="mintos28-title">
+    <section class="section section-dark on-dark" id="mintos28" aria-labelledby="mintos28-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Next</p>
-          <h2 class="h2" id="mintos28-title">MintOS 28.</h2>
-          <p class="lede">Preparation starts in 2027, and the first build is due in January. More will follow as the plan takes shape.</p>
+        <header class="section-head reveal" style="margin-bottom: 0;">
+          <p class="eyebrow">MintOS 28</p>
+          <h2 class="h2" id="mintos28-title">Already on our minds.</h2>
+          <p class="lede">Work starts in 2027, and the first build is due in January.</p>
         </header>
-      </div>
-    </section>
-
-    <!-- ============ FEATURES ============ -->
-    <section class="section" id="features" aria-labelledby="features-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">In the latest builds</p>
-          <h2 class="h2" id="features-title">What is inside.</h2>
-        </header>
-
-        <div class="bento">
-          <article class="bento-card bento-wide reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><rect x="6" y="6" width="15" height="15" rx="4"/><rect x="27" y="6" width="15" height="15" rx="4"/><rect x="6" y="27" width="15" height="15" rx="4"/><rect x="27" y="27" width="15" height="15" rx="4"/></g></svg>
-            <h3>Home screen, rebuilt</h3>
-            <p>A paged icon grid with a clock and a weather widget, and a floating dock for your built-in and pinned apps.</p>
-          </article>
-          <article class="bento-card reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><rect x="6" y="8" width="36" height="32" rx="7"/><path d="M14 20h20M14 28h12"/></g></svg>
-            <h3>Widget panel</h3>
-            <p>Weather, now playing, the latest note, today, and battery and storage, one swipe from the dock.</p>
-          </article>
-          <article class="bento-card bento-tall bento-dark reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="8" stroke-opacity="0.6"/></g></svg>
-            <h3>Live glass</h3>
-            <p>Blur that shows what is really behind it, and follows the screen as you touch and scroll.</p>
-          </article>
-          <article class="bento-card reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="14" r="2.5" fill="currentColor"/><path d="M19 14h18"/><circle cx="11" cy="24" r="2.5" fill="currentColor"/><path d="M19 24h18"/><circle cx="11" cy="34" r="2.5" fill="currentColor"/><path d="M19 34h12"/></g></svg>
-            <h3>Grouped notifications</h3>
-            <p>One shade, sorted by app, newest first. Swipe a notification sideways to clear it.</p>
-          </article>
-          <article class="bento-card bento-teal reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 34V12l20-5v22"/><circle cx="13" cy="34" r="5"/><circle cx="33" cy="29" r="5"/></g></svg>
-            <h3>Music at a glance</h3>
-            <p>Animated bars in the top bar, and media controls on the lock screen and in the shade.</p>
-          </article>
-          <article class="bento-card reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><rect x="6" y="11" width="36" height="11" rx="5.5"/><circle cx="34" cy="16.5" r="3" fill="currentColor"/><rect x="6" y="26" width="36" height="11" rx="5.5"/><circle cx="14" cy="31.5" r="3" fill="currentColor"/></g></svg>
-            <h3>Control Center</h3>
-            <p>Swipe from the top right for Wi-Fi, Do Not Disturb, brightness and accent colour.</p>
-          </article>
-          <article class="bento-card bento-wide reveal">
-            <svg class="bento-icon" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><rect x="6" y="8" width="36" height="32" rx="5"/><path d="M6 17h36M12 12.5h.01M16 12.5h.01"/></g></svg>
-            <h3>Full screen, or windows</h3>
-            <p>Apps open full screen by default. Floating windows are there whenever you want them.</p>
-          </article>
-          <article class="bento-card bento-wide bento-dark reveal">
-            <img class="bento-icon-img" src="assets/logo-mintos27.png" width="44" height="44" alt="" aria-hidden="true">
-            <h3>MintOS 27</h3>
-            <p>MintDE 6.0 on Arch Linux, with a menu bar, Spotlight and Settings. Much of the work is still ahead.</p>
-            <a class="link-arrow" href="mintos27/">Learn more about MintOS 27</a>
-          </article>
-        </div>
       </div>
     </section>
   </main>
@@ -215,11 +148,12 @@
     <div class="wrap">
       <img class="footer-logo" src="assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive">
       <nav class="footer-links" aria-label="Footer">
-        <a href="index.html">J.A.S. Interactive</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+        <a href="index.html">Home</a>
         <a href="mintos27/">MintOS 27</a>
-        <a href="mintui/">mintUI for Android</a>
-        <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
+        <a href="mintde/">MintDE</a>
+        <a href="mintui/">mintUI</a>
+        <a href="mintos27/download/">MintOS 27 preview</a>
+        <a href="https://github.com/thejakubruzicka">GitHub</a>
       </nav>
       <nav class="lang-switch" aria-label="Language">
         <span>Language:</span>
@@ -230,6 +164,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=5"></script>
+  <script src="js/main.js?v=12"></script>
 </body>
 </html>

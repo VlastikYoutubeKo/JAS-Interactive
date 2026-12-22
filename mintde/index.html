@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MintDE 6.0, the desktop of MintOS 27 — J.A.S. Interactive</title>
-  <meta name="description" content="MintDE 6.0 is the desktop of MintOS 27: a shell written in Qt Quick, run by Quickshell, on KWin. In development.">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="MintDE 6.0: clear, in every sense. The glass desktop of MintOS 27, with a Dock, Spotlight and one look for every app.">
+  <meta name="theme-color" content="#161617">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintde/">
   <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/mintde/">
@@ -23,274 +23,172 @@
   </script>
   <link rel="icon" href="../assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/jas-icon.png">
-  <link rel="stylesheet" href="../css/style.css?v=13">
+  <link rel="stylesheet" href="../css/style.css?v=14">
 </head>
-<body>
+<body class="dark">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="../index.html" aria-label="J.A.S. Interactive home"><img class="brand-logo" src="../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
-      <nav class="nav-links" id="nav-links" aria-label="Primary">
-        <a href="#look">The look</a>
-        <a href="#how">How it works</a>
-        <a href="#apps">Apps</a>
-        <a href="#status">Status</a>
+      <a class="brand" href="../index.html" aria-label="J.A.S. Interactive home"><img class="brand-logo" src="../assets/jas-logo-dark.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
+      <nav class="pages" aria-label="Pages">
         <a href="../mintos27/">MintOS 27</a>
+        <a href="../mintde/" aria-current="page">MintDE</a>
+        <a href="../mintui/">mintUI</a>
+        <a href="../mintos27/download/">Preview</a>
       </nav>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
     </div>
   </header>
 
-  <p class="notice">MintOS 26 is being sunset. MintOS 27 is its successor.</p>
-
   <main id="main">
     <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero hero-dark on-dark" aria-labelledby="hero-title">
       <div class="wrap">
-        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>In development</p>
-        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintDE 6.0.<br><span class="dim">The desktop of MintOS 27.</span></h1>
-        <p class="lede reveal">MintDE is the desktop shell of MintOS 27. It is written in Qt Quick and run by Quickshell, and KWin manages the windows. It is a new desktop, not a port of MintDE 2.5.</p>
+        <p class="hero-name reveal">MintDE 6.0</p>
+        <h1 class="display reveal" id="hero-title">Clear.<br>In every sense.</h1>
+        <p class="lede reveal">The desktop of MintOS 27. Glass where it helps, quiet where it counts, and nothing on screen just for show.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="#look">See how it looks</a>
+          <a class="btn btn-primary" href="#colour">Take a look</a>
+          <a class="link-arrow" href="../mintos27/">Explore MintOS 27</a>
         </div>
       </div>
-
-      <div class="hero-media reveal">
-        <figure class="screen">
-          <img src="../assets/mintos27-desktop-target.webp?v=2" width="1920" height="1080"
-               alt="The MintDE design target: a dark wallpaper with a glowing 27, floating dark menu pills across the top with the weather and the clock, and a dark glass Dock with the Launchpad and the MintOS apps along the bottom.">
-        </figure>
-        <p class="caption">Design target. This is the look MintDE 6.0 is being built towards. It is not a capture of the running system.</p>
-      </div>
+      <figure class="reveal">
+        <div class="monitor"><img src="../assets/m27-calendar.webp" width="1280" height="800" alt="The MintDE desktop in dark mode: Weather is open, and the calendar with notifications hangs from the clock."></div>
+        <figcaption class="caption">Captured in a test virtual machine. Glass needs a graphics card. Without one, MintDE draws solid colours.</figcaption>
+      </figure>
     </section>
 
-    <!-- ============ THE LOOK ============ -->
-    <section class="section section-dark desk" id="look" aria-labelledby="look-title">
+    <!-- ============ STATUS BAR ============ -->
+    <section class="section section-graphite on-dark" id="colour" aria-labelledby="colour-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">The look</p>
-          <h2 class="h2" id="look-title">Pills, glass and two wallpapers.</h2>
-          <p class="lede">The top bar floats as dark pills, and the Dock is dark glass with white icons. The look follows the design target, and the apps switch with it.</p>
+          <h2 class="h2" id="colour-title">Know it by colour.</h2>
+          <p class="lede">Green, you’re good. Amber, plan ahead. Red, find a charger. Go on, drag it.</p>
         </header>
-
-        <div class="cards reveal">
-          <article class="card">
-            <h3>The top bar</h3>
-            <p>Floating dark pills. The focused app’s name and its File, View and Window menus sit on the left, and the menus act through KWin. The magnifier, the status pill and the clock sit on the right.</p>
-          </article>
-          <article class="card">
-            <h3>The Dock</h3>
-            <p>A dark glass strip along the bottom, with white app icons and a soft shadow. It shows only apps that are installed, plus an Apps tile that opens the Launchpad. Open apps get a dot, a right-click menu offers Show, Hide, Quit and more, and pinned tiles can be dragged into a new order.</p>
-          </article>
-          <article class="card">
-            <h3>The system menu</h3>
-            <p>About MintOS, System Settings, Force Quit, Sleep, Restart, Shut Down and Log Out User. Restart, Shut Down and Log Out ask first.</p>
-          </article>
+        <div class="demo reveal">
+          <div class="meter" id="meter"><div class="meter-fill"></div><output for="meter-level">80%</output></div>
+          <div class="demo-row">
+            <label>Battery <input type="range" id="meter-level" min="5" max="100" value="80"></label>
+            <label><input type="checkbox" id="meter-charging"> Charging</label>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ WALLPAPER ============ -->
-    <section class="section" id="wallpaper" aria-labelledby="wallpaper-title">
+    <!-- ============ SPOTLIGHT ============ -->
+    <section class="section section-black on-dark" id="spotlight" aria-labelledby="spotlight-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Wallpaper</p>
-          <h2 class="h2" id="wallpaper-title">Light and dark.</h2>
-          <p class="lede">The MintOS 27 wallpaper comes in a light version and a dark version.</p>
+        <header class="section-head reveal" style="margin-bottom: 0;">
+          <h2 class="h2" id="spotlight-title">Two letters.<br>You’re there.</h2>
+          <p class="lede">Meta+Space opens Spotlight. Apps, settings, files, sums and the web, all from one line.</p>
         </header>
+      </div>
+      <div class="monitor reveal"><img src="../assets/m27-spotlight.webp" width="1280" height="800" loading="lazy" alt="Spotlight open over the desktop. Two letters typed, and Settings is the first result."></div>
+    </section>
 
-        <div class="shots reveal">
-          <figure class="shot">
-            <img src="../assets/mintos27-wallpaper-light.webp" width="1920" height="1080" loading="lazy"
-                 alt="The MintOS 27 wallpaper in light mode: pale green waves and a glowing 27 at the bottom.">
-            <figcaption>Light</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="../assets/mintos27-wallpaper-dark.webp" width="1920" height="1080" loading="lazy"
-                 alt="The MintOS 27 wallpaper in dark mode: teal waves and a glowing 27 at the bottom.">
-            <figcaption>Dark</figcaption>
-          </figure>
-        </div>
+    <!-- ============ LIGHT AND DARK ============ -->
+    <section class="section section-white" id="mood" aria-labelledby="mood-title">
+      <div class="wrap">
+        <header class="section-head reveal" style="margin-bottom: 36px;">
+          <h2 class="h2" id="mood-title">Two moods. One switch.</h2>
+          <p class="lede">Wallpaper, windows and apps change together. Try it.</p>
+        </header>
+        <div class="seg-row"><div class="seg" data-mood="mood-stage" role="group" aria-label="Appearance">
+          <button type="button" value="light" aria-pressed="true">Light</button>
+          <button type="button" value="dark" aria-pressed="false">Dark</button>
+        </div></div>
+      </div>
+      <div class="monitor mood reveal" id="mood-stage" style="margin-top: 32px;">
+        <img src="../assets/m27-clock-light.webp" width="1280" height="800" loading="lazy" alt="The Clock app on the MintDE desktop, in light and in dark mode.">
+        <img class="is-dark" src="../assets/m27-clock-dark.webp" width="1280" height="800" loading="lazy" alt="">
       </div>
     </section>
 
-    <!-- ============ HOW IT WORKS ============ -->
-    <section class="section section-alt" id="how" aria-labelledby="how-title">
+    <!-- ============ DETAILS ============ -->
+    <section class="section section-white" style="padding-top: 0;" aria-labelledby="details-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">How it works</p>
-          <h2 class="h2" id="how-title">A shell on KWin.</h2>
-          <p class="lede">KWin is the window manager. MintDE is the shell on top of it: the top bar, the Dock, the menus and the look.</p>
+        <header class="head-left reveal">
+          <h2 class="h2" id="details-title">Small things. Done properly.</h2>
         </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>KWin manages windows</h3>
-            <p>KWin places and stacks the windows, and it draws their title bars from MintOS themes: a centred title, a soft shadow and the buttons on the right, in dark and light. A KWin script tells the shell which app has the focus.</p>
+        <div class="finds">
+          <article class="find reveal">
+            <span class="glyph"><img src="../assets/icons/launchpad.svg" width="30" height="30" alt=""></span>
+            <p><strong>A Dock that remembers.</strong> A dot marks what’s open. Click to bring it back, drag to put it in your order.</p>
           </article>
-          <article class="card reveal">
-            <h3>The shell</h3>
-            <p>MintDE is written in Qt Quick and run by Quickshell. KWin only manages windows, and MintDE is designed not to look like KDE Plasma. Plasma’s desktop never runs; only the support for KWin’s screen locker is installed.</p>
+          <article class="find reveal">
+            <span class="glyph"><img src="../assets/icons/appearance.svg" width="30" height="30" alt=""></span>
+            <p><strong>Windows without the noise.</strong> Four round corners, three round buttons, and no title bar text.</p>
           </article>
-          <article class="card reveal">
-            <h3>Login</h3>
-            <p>A MintOS boot screen, then a MintOS login screen on SDDM, on KWin like the desktop. The lock screen has the same design. On the live image, Enter logs in the user mintos.</p>
+          <article class="find reveal">
+            <img src="../assets/icons/clock.svg" width="58" height="58" alt="">
+            <p><strong>Time for a breather.</strong> Click the clock for the calendar, your notifications and Do Not Disturb.</p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ APPS ============ -->
-    <section class="section" id="apps" aria-labelledby="apps-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Apps</p>
-          <h2 class="h2" id="apps-title">In the image, and planned.</h2>
-          <p class="lede">Settings, Files, Firefox, the Terminal and six everyday KDE apps are in the image. The other MintOS apps are planned and stay hidden until they exist. One switch changes all apps between light and dark.</p>
-        </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>In the image</h3>
-            <ul>
-              <li>Settings, a MintOS app in Qt Quick, organised like GNOME Settings</li>
-              <li>Files, PCManFM-Qt in a MintOS skin</li>
-              <li>Firefox, in the Dock’s browser tile</li>
-              <li>Terminal, foot in MintOS colours</li>
-              <li>Text Editor, Photos, Documents, Archives, Screenshot and Calculator: KDE apps in the MintOS colours</li>
-            </ul>
+          <article class="find reveal">
+            <span class="glyph"><img src="../assets/icons/search.svg" width="30" height="30" alt=""></span>
+            <p><strong>Menus that belong to the app.</strong> The top bar always shows what’s in front of you.</p>
           </article>
-
-          <article class="card reveal">
-            <h3>Planned MintOS apps</h3>
-            <ul>
-              <li>Mail</li>
-              <li>Calculator</li>
-              <li>Paint</li>
-              <li>Notes</li>
-              <li>Camera</li>
-              <li>Weather</li>
-              <li>Music</li>
-              <li>Messages</li>
-            </ul>
+          <article class="find reveal">
+            <span class="glyph"><img src="../assets/icons/bolt.svg" width="30" height="30" alt=""></span>
+            <p><strong>Rest when you do.</strong> Nothing moving on screen? MintDE stops drawing.</p>
           </article>
-
-          <article class="card reveal">
-            <h3>One look</h3>
-            <p>The switch gives Qt apps a MintOS palette and style sheet, and GTK apps Adwaita, dark or light. Icons are Papirus with cyan folders, and Inter is the interface font.</p>
+          <article class="find reveal">
+            <img src="../assets/icons/settings.svg" width="58" height="58" alt="">
+            <p><strong>Back on its feet.</strong> If the desktop crashes, it comes back and your apps stay open.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ STATUS ============ -->
-    <section class="section section-alt" id="status" aria-labelledby="status-title">
+    <!-- ============ APP FAMILY ============ -->
+    <section class="section section-black on-dark" id="apps" aria-labelledby="apps-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Status</p>
-          <h2 class="h2" id="status-title">What has been checked.</h2>
-          <p class="lede">These results come from the MintOS 27 progress log. The virtual-machine checks ran with the new files copied into a running image.</p>
+          <h2 class="h2" id="apps-title">One family. Many talents.</h2>
+          <p class="lede">Settings, Clock and Weather are our own. The rest are trusted KDE and Linux apps, dressed by us. Our own calculator is next.</p>
         </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>Checked in CI</h3>
-            <ul>
-              <li>Files opens in its MintOS skin, and its context menu is styled</li>
-              <li>Files follows a live switch to light</li>
-              <li>Settings starts with no QML errors</li>
-              <li>Settings changes page, shows the wallpaper pictures and follows the switch to light</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>MintDE 6.0, checked in a virtual machine</h3>
-            <ul>
-              <li>Spotlight and the Launchpad open from the keyboard, and Spotlight finds apps and files</li>
-              <li>Clicks on Dock tiles and in the Launchpad</li>
-              <li>The menu bar shows the app name, Window &gt; Tile Left and Quit work</li>
-              <li>The power question appears, and Esc cancels it</li>
-              <li>Every Settings page opens, and the clock options change the top bar</li>
-              <li>The boot and login screens draw, and a test account logs in</li>
-              <li>The first ISO built on the Mac boots to the boot screen, then the desktop</li>
-              <li>The Dock’s dots, right-click menu and reordering, Force Quit and full screen</li>
-              <li>The calendar with notifications, the network menu, and resolution, layout and language in Settings</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Not checked yet</h3>
-            <ul>
-              <li>An image built with the newest fixes, and those fixes in VMware</li>
-              <li>Real hardware</li>
-              <li>The desktop against the design target</li>
-              <li>MintOS screens in other languages: they are in English for now</li>
-              <li>Blur behind the Dock (phase 4)</li>
-            </ul>
-          </article>
-        </div>
+        <ul class="family reveal">
+          <li><img src="../assets/icons/settings.svg" width="76" height="76" loading="lazy" alt="">Settings</li>
+          <li><img src="../assets/icons/clock.svg" width="76" height="76" loading="lazy" alt="">Clock</li>
+          <li><img src="../assets/icons/weather.svg" width="76" height="76" loading="lazy" alt="">Weather</li>
+          <li><img src="../assets/icons/files.svg" width="76" height="76" loading="lazy" alt="">Files</li>
+          <li><img src="../assets/icons/texteditor.svg" width="76" height="76" loading="lazy" alt="">Text Editor</li>
+          <li><img src="../assets/icons/photos.svg" width="76" height="76" loading="lazy" alt="">Photos</li>
+          <li><img src="../assets/icons/documents.svg" width="76" height="76" loading="lazy" alt="">Documents</li>
+          <li><img src="../assets/icons/archives.svg" width="76" height="76" loading="lazy" alt="">Archives</li>
+          <li><img src="../assets/icons/screenshot.svg" width="76" height="76" loading="lazy" alt="">Screenshot</li>
+          <li><img src="../assets/icons/calculator.svg" width="76" height="76" loading="lazy" alt="">Calculator</li>
+          <li><img src="../assets/icons/terminal.svg" width="76" height="76" loading="lazy" alt="">Terminal</li>
+        </ul>
       </div>
     </section>
 
-    <!-- ============ MINTDE 2.5 (REFERENCE) ============ -->
-    <section class="section section-dark desk" id="reference" aria-labelledby="reference-title">
+    <!-- ============ WHERE IT'S HEADING ============ -->
+    <section class="section section-graphite on-dark" id="next" aria-labelledby="next-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">MintDE 2.5</p>
-          <h2 class="h2" id="reference-title">The port we retired.</h2>
-          <p class="lede">MintDE 2.5 was the desktop of MintOS 26. The port to Arch was retired on 21 December, and MintDE 6.0 replaces it. The screenshots are from MintOS 26, for reference.</p>
+        <header class="section-head reveal" style="margin-bottom: 0;">
+          <h2 class="h2" id="next-title">And this is where it’s going.</h2>
+          <p class="lede">The picture we hold the desktop up against. More of our own apps, and icons to match.</p>
         </header>
-
-        <figure class="screen desk-main reveal">
-          <img id="ref-img" src="../assets/mintde-desktop.jpg" width="1600" height="900" alt="MintDE 2.5 in Dark mode with the Aurora wallpaper and Settings open on the wallpaper collection.">
-        </figure>
-        <p class="caption" id="ref-caption">MintDE 2.5 in Dark mode, with the Aurora wallpaper and Settings open. Captured on MintOS 26.</p>
-
-        <div class="desk-thumbs reveal" role="tablist" aria-label="MintDE 2.5 screenshots" data-gallery data-target="ref-img" data-caption-target="ref-caption">
-          <button type="button" role="tab" aria-selected="true" tabindex="0" data-src="../assets/mintde-desktop.jpg" data-alt="MintDE 2.5 in Dark mode with the Aurora wallpaper and Settings open on the wallpaper collection." data-caption="MintDE 2.5 in Dark mode, with the Aurora wallpaper and Settings open. Captured on MintOS 26.">
-            <img src="../assets/mintde-desktop.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Desktop</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-notes.jpg" data-alt="The Notes app with one note titled Merged release check." data-caption="Notes, a simple editor for your notes. Captured on MintOS 26.">
-            <img src="../assets/mintde-notes.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Notes</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-web.jpg" data-alt="The MintOS Web app showing a Wikipedia article over HTTPS, with styled text, links and an infobox photo." data-caption="The Web app, rendering a page over HTTPS. Captured on MintOS 26.">
-            <img src="../assets/mintde-web.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Web</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-terminal.jpg" data-alt="The MintDE Terminal running hello, sysinfo and Lua scripts." data-caption="The Terminal, running small programs and scripts. Captured on MintOS 26.">
-            <img src="../assets/mintde-terminal.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Terminal</span>
-          </button>
-          <button type="button" role="tab" aria-selected="false" tabindex="-1" data-src="../assets/mintde-setup.jpg" data-alt="The MintOS Setup Assistant welcome page with a large greeting and a Get Started button." data-caption="The Setup Assistant, on first start. Captured on MintOS 26.">
-            <img src="../assets/mintde-setup.jpg" width="1600" height="900" loading="lazy" alt="">
-            <span>Setup</span>
-          </button>
-        </div>
       </div>
+      <figure class="reveal">
+        <div class="monitor"><img src="../assets/mintos27-desktop-target.webp?v=2" width="1920" height="1080" loading="lazy" alt="The design for MintDE: a dark wallpaper with a glowing 27, a floating top bar with the weather, and a Dock full of MintOS apps."></div>
+        <figcaption class="caption">A design, not a capture.</figcaption>
+      </figure>
     </section>
 
-    <!-- ============ SPECS ============ -->
-    <section class="section" id="specs" aria-labelledby="specs-title">
+    <!-- ============ UNDER THE HOOD ============ -->
+    <section class="section section-white" id="specs" aria-labelledby="specs-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">At a glance</p>
-          <h2 class="h2" id="specs-title">The desktop, in short.</h2>
+          <h2 class="h2" id="specs-title">Under the glass.</h2>
         </header>
-
         <dl class="specs reveal">
-          <div class="spec-row"><dt>What it is</dt><dd>The desktop of MintOS 27, version 6.0</dd></div>
-          <div class="spec-row"><dt>Shell</dt><dd>Qt Quick, run by Quickshell</dd></div>
-          <div class="spec-row"><dt>Windows</dt><dd>KWin, with MintOS title bars</dd></div>
-          <div class="spec-row"><dt>Look</dt><dd>Light and dark, following the design target</dd></div>
-          <div class="spec-row"><dt>Login</dt><dd>MintOS login and lock screens on SDDM</dd></div>
-          <div class="spec-row"><dt>Apps</dt><dd>Settings, Files, Firefox, the Terminal and six KDE apps in the image. More MintOS apps are planned.</dd></div>
-          <div class="spec-row"><dt>Before</dt><dd>MintDE 2.5 on MintOS 26. The port is retired.</dd></div>
-          <div class="spec-row"><dt>Status</dt><dd>In development (alpha). See Status above.</dd></div>
+          <div class="spec-row"><dt>Shell</dt><dd>Our own, written in Qt Quick and run by Quickshell</dd></div>
+          <div class="spec-row"><dt>Windows</dt><dd>KWin, on Wayland, with MintOS window frames</dd></div>
+          <div class="spec-row"><dt>Login and lock</dt><dd>SDDM and KWin’s screen locker, in one design</dd></div>
+          <div class="spec-row"><dt>Weather data</dt><dd>Open-Meteo. Only the position of the city you pick is sent.</dd></div>
+          <div class="spec-row"><dt>Font</dt><dd>Inter</dd></div>
+          <div class="spec-row"><dt>Status</dt><dd>Alpha. Checked in a virtual machine, not yet on a real laptop. <a class="link-arrow" href="../mintos27/#phases">See the roadmap</a></dd></div>
         </dl>
       </div>
     </section>
@@ -300,10 +198,12 @@
     <div class="wrap">
       <img class="footer-logo" src="../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive">
       <nav class="footer-links" aria-label="Footer">
-        <a href="../index.html">J.A.S. Interactive</a>
+        <a href="../index.html">Home</a>
         <a href="../mintos27/">MintOS 27</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
-        <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
+        <a href="../mintde/">MintDE</a>
+        <a href="../mintui/">mintUI</a>
+        <a href="../mintos27/download/">MintOS 27 preview</a>
+        <a href="https://github.com/thejakubruzicka">GitHub</a>
       </nav>
       <nav class="lang-switch" aria-label="Language">
         <span>Language:</span>
@@ -314,6 +214,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=11"></script>
+  <script src="../js/main.js?v=12"></script>
 </body>
 </html>

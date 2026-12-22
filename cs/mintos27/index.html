@@ -3,132 +3,158 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MintOS 27, založený na Arch — J.A.S. Interactive</title>
-  <meta name="description" content="MintOS 27 je desktopová distribuce postavená na Arch Linuxu. Jeho desktop, MintDE 6.0, je nový shell na KWin. Ve vývoji.">
-  <meta name="theme-color" content="#f5f5f7">
+  <title>MintOS 27 — J.A.S. Interactive</title>
+  <meta name="description" content="MintOS 27: svěží až do jádra. Nový desktop, vlastní aplikace a Arch Linux pod kapotou. Ve vývoji.">
+  <meta name="theme-color" content="#161617">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
   <link rel="alternate" hreflang="cs" href="https://thejakubruzicka.github.io/JAS-Interactive/cs/mintos27/">
   <link rel="alternate" hreflang="x-default" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/">
-
   <link rel="icon" href="../../assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="../../assets/jas-icon.png">
-  <link rel="stylesheet" href="../../css/style.css?v=13">
+  <link rel="stylesheet" href="../../css/style.css?v=14">
 </head>
-<body>
+<body class="dark">
   <a class="skip-link" href="#main">Přeskočit na obsah</a>
 
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="../index.html" aria-label="Domů: J.A.S. Interactive"><img class="brand-logo" src="../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
-      <nav class="nav-links" id="nav-links" aria-label="Hlavní">
+      <a class="brand" href="../index.html" aria-label="Domů: J.A.S. Interactive"><img class="brand-logo" src="../../assets/jas-logo-dark.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
+      <nav class="pages" aria-label="Stránky">
+        <a href="../mintos27/" aria-current="page">MintOS 27</a>
         <a href="../mintde/">MintDE</a>
-        <a href="download/">Náhled</a>
-        <a href="#phases">Plán</a>
-        <a href="#progress">Postup</a>
-        <a href="#changes">Co se mění</a>
-        <a href="#specs">Přehled</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+        <a href="../mintui/">mintUI</a>
+        <a href="../mintos27/download/">Náhled</a>
       </nav>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu">
-        <span></span><span></span>
-      </button>
     </div>
   </header>
 
-  <p class="notice">MintOS 26 se vyřazuje z provozu. MintOS 27 je jeho nástupce.</p>
-
   <main id="main">
     <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero hero-dark on-dark" aria-labelledby="hero-title">
       <div class="wrap">
-        <img class="product-logo reveal" src="../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="Logo MintOS 27: zaoblený čtverec s číslem 27 nad tyrkysovou vlnou.">
-        <img class="wordmark reveal" src="../../assets/wordmark-mintos-black.png?v=3" width="220" height="50" alt="MintOS">
-        <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Ve vývoji</p>
-        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">MintOS 27.<br><span class="dim">Postaveno na Arch.</span></h1>
-        <p class="tagline reveal"><span>Jednoduchý</span> <span class="tagline-light">Lehký</span> <span class="tagline-bold">Moderní</span></p>
-        <p class="lede reveal">Operační systém na jádře a userlandu Arch Linuxu s desktopem MintDE 6.0, novým shellem na KWin. Obraz se spouští do přihlášení a nový desktop se na něm staví. Velká část systému je ještě nedokončená.</p>
+        <img class="hero-icon reveal" src="../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="">
+        <p class="hero-name reveal">MintOS 27 Vltava</p>
+        <h1 class="display reveal" id="hero-title">Svěží<br>až do jádra.</h1>
+        <p class="trio reveal"><span>Jednoduchý.</span> <span class="thin">Lehký.</span> <span class="bold">Moderní.</span></p>
+        <p class="lede reveal">Nový desktop. Vlastní aplikace. A pod tím Arch Linux. MintOS 27 ještě roste a vy můžete být u toho.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="download/">Získat náhled</a>
-          <a class="link-arrow" href="../mintde/">O MintDE 6.0</a>
+          <a class="btn btn-primary" href="download/">O náhledu</a>
+          <a class="link-arrow" href="../mintde/">Poznejte MintDE</a>
         </div>
       </div>
-
-      <div class="hero-media reveal">
-        <figure class="screen">
-          <img src="../../assets/mintos27-desktop-target.webp?v=2" width="1920" height="1080"
-               alt="Cílový vzhled MintDE: tmavá tapeta se zářícím 27, plovoucí tmavé pilulky v horní liště s počasím a hodinami a tmavý skleněný dok s Launchpadem a aplikacemi MintOS dole.">
-        </figure>
-        <p class="caption">Cílový vzhled MintDE. Tak má desktop vypadat a k tomu se blížíme. Nejde o snímek běžícího systému.</p>
-      </div>
+      <figure class="reveal">
+        <div class="monitor"><img src="../../assets/m27-clock-dark.webp" width="1280" height="800" alt="Hodiny v MintOS: mapa světa s hranicí dne a noci a hodiny pro Londýn, New York a Tokio."></div>
+        <figcaption class="caption">Snímek z testovacího virtuálního stroje.</figcaption>
+      </figure>
     </section>
 
-    <!-- ============ DESKTOP ============ -->
-    <section class="section section-dark desk" id="desktop" aria-labelledby="desktop-title">
+    <!-- ============ HIGHLIGHTS ============ -->
+    <section class="section section-graphite on-dark" id="new" aria-labelledby="new-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Desktop</p>
-          <h2 class="h2" id="desktop-title">MintDE 6.0, nový shell na KWin.</h2>
-          <p class="lede">MintDE 6.0 je shell napsaný v Qt Quick. KWin spravuje okna a MintDE nevypadá jako KDE Plasma. Vzhled vychází z cílového obrazu výše. Deník postupu říká, co je ověřeno.</p>
+        <header class="head-left reveal">
+          <h2 class="h2" id="new-title">Podívejte se, co je čerstvé.</h2>
         </header>
-
-        <div class="cta reveal">
-          <a class="btn btn-primary" href="../mintde/">O MintDE 6.0</a>
+      </div>
+      <div data-reel role="group" aria-label="To nejlepší z MintOS 27">
+        <div class="reel" tabindex="0">
+          <article class="slide slide-night">
+            <p class="slide-copy">Počasí, které umí navodit náladu. <span>Mraky, hvězdy i Měsíc přesně pro město, které si vyberete. Bez účtu. Bez reklam.</span></p>
+            <img src="../../assets/m27-weather.webp" width="1060" height="666" loading="lazy" alt="Počasí v MintOS: noční Tokio s Měsícem, příštích 24 hodin a příštích 7 dní. V postranním panelu je Praha.">
+          </article>
+          <article class="slide ">
+            <p class="slide-copy">Celý svět. Právě teď. <span>Sledujte, jak se přes mapu přelévá noc. Budík zazvoní, i když jsou Hodiny zavřené.</span></p>
+            <img src="../../assets/m27-clock-dark.webp" width="1280" height="800" loading="lazy" alt="Hodiny v MintOS: mapa světa s hranicí dne a noci a hodiny pro Londýn, New York a Tokio.">
+          </article>
+          <article class="slide slide-ink">
+            <p class="slide-copy">Dvě písmena. A jste tam. <span>Spotlight najde aplikace, nastavení i soubory. A k tomu ještě počítá.</span></p>
+            <img src="../../assets/m27-spotlight.webp" width="1280" height="800" loading="lazy" alt="Spotlight otevřený nad plochou. Napsaná dvě písmena a první výsledek je Nastavení.">
+          </article>
+          <article class="slide slide-night">
+            <p class="slide-copy">Lišta, která mluví barvami. <span>Baterie, jas a zvuk. Stačí jeden pohled.</span></p>
+            <img src="../../assets/m27-status.webp" width="1280" height="800" loading="lazy" alt="Stavové menu: zelená baterie, žlutý jas a modrá hlasitost.">
+          </article>
+          <article class="slide slide-mint">
+            <p class="slide-copy">Nastavení, ve kterém se neztratíte. <span>Přehledné skupiny, hledání a cesta zpět, když se změna obrazovky nepovede.</span></p>
+            <img src="../../assets/m27-settings.webp" width="1280" height="800" loading="lazy" alt="Nastavení MintOS ve světlém režimu na stránce s informacemi a logem MintOS 27.">
+          </article>
         </div>
-
-        <div class="cards reveal">
-          <article class="card">
-            <h3>Horní lišta</h3>
-            <p>Název aktivní aplikace s nabídkami Soubor, Zobrazení a Okno, které pracují přes KWin. Lupa otevře Spotlight, vpravo jsou hodiny.</p>
-          </article>
-          <article class="card">
-            <h3>Dok</h3>
-            <p>Tmavý skleněný pruh dole, s tečkou pod otevřenými aplikacemi a menu na pravé tlačítko. Ukazuje jen nainstalované aplikace a dlaždici Aplikace pro Launchpad.</p>
-          </article>
-          <article class="card">
-            <h3>Okna</h3>
-            <p>KWin kreslí titulkovou lištu každého okna podle motivu MintOS: vycentrovaný název, jemný stín a tlačítka vpravo, ve světlé i tmavé verzi.</p>
-          </article>
+        <div class="reel-bar">
+          <div class="reel-dots"></div>
+          <button class="reel-play" type="button"><svg class="i-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg><svg class="i-pause" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></button>
         </div>
       </div>
     </section>
 
-    <!-- ============ TAPETA ============ -->
-    <section class="section" id="wallpaper" aria-labelledby="wallpaper-title">
+    <!-- ============ ARCH ============ -->
+    <section class="section section-black on-dark" id="arch" aria-labelledby="arch-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Tapeta</p>
-          <h2 class="h2" id="wallpaper-title">Světlá a tmavá.</h2>
-          <p class="lede">Tapeta MintOS 27 má světlou verzi a tmavou verzi.</p>
+          <h2 class="h2" id="arch-title">Dřinu obstará Arch.<br>Šarm dodáme my.</h2>
+          <p class="lede">Linuxové jádro, ovladače a tisíce balíčků dodává Arch Linux. Vzhled a pocit z něj dodáváme my.</p>
         </header>
+        <img class="banner-img reveal" src="../../assets/mintos27-tagline.webp" width="2000" height="490" loading="lazy" alt="MintOS 27. Simple, Lightweight, Modern.">
+      </div>
+    </section>
 
-        <div class="shots reveal">
-          <figure class="shot">
-            <img src="../../assets/mintos27-wallpaper-light.webp" width="1920" height="1080" loading="lazy"
-                 alt="Tapeta MintOS 27 ve světlé verzi: pastelově zelené vlny a zářící 27 dole.">
-            <figcaption>Světlá</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="../../assets/mintos27-wallpaper-dark.webp" width="1920" height="1080" loading="lazy"
-                 alt="Tapeta MintOS 27 v tmavé verzi: tyrkysové vlny a zářící 27 dole.">
-            <figcaption>Tmavá</figcaption>
-          </figure>
+    <!-- ============ MORE ============ -->
+    <section class="section section-white" id="more" aria-labelledby="more-title">
+      <div class="wrap">
+        <header class="head-left reveal">
+          <h2 class="h2" id="more-title">A to pořád není všechno.</h2>
+        </header>
+        <div class="finds">
+          <article class="find reveal">
+            <img src="../../assets/icons/files.svg" width="58" height="58" alt="">
+            <p><strong>Soubory na svém místě.</strong> Složky, disky i stažené věci v jednom uklizeném okně.</p>
+          </article>
+          <article class="find reveal">
+            <img src="../../assets/icons/texteditor.svg" width="58" height="58" alt="">
+            <p><strong>Hoďte to na papír.</strong> Textový editor se rychle otevře a nepřekáží.</p>
+          </article>
+          <article class="find reveal">
+            <img src="../../assets/icons/photos.svg" width="58" height="58" alt="">
+            <p><strong>Fotky v hlavní roli.</strong> Stačí dvojklik a zbytek zařídí aplikace Fotky.</p>
+          </article>
+          <article class="find reveal">
+            <span class="glyph"><img src="../../assets/icons/launchpad.svg" width="30" height="30" alt=""></span>
+            <p><strong>Všechny aplikace na jeden stisk.</strong> Stiskněte Meta+A a Launchpad je rozloží před vás.</p>
+          </article>
+          <article class="find reveal">
+            <img src="../../assets/icons/settings.svg" width="58" height="58" alt="">
+            <p><strong>Měňte rozlišení beze strachu.</strong> Do 15 sekund se neozvete? MintOS vrátí původní.</p>
+          </article>
+          <article class="find reveal">
+            <span class="glyph"><img src="../../assets/icons/globe.svg" width="30" height="30" alt=""></span>
+            <p><strong>Pište po svém.</strong> Přidejte rozložení klávesnice a přepínejte je přes Meta+Alt+K. MintOS sám zatím mluví anglicky.</p>
+          </article>
+          <article class="find reveal">
+            <img src="../../assets/icons/screenshot.svg" width="58" height="58" alt="">
+            <p><strong>Zachyťte ten okamžik.</strong> Snímek obrazovky vezme celou plochu, okno i jen její roh.</p>
+          </article>
+          <article class="find reveal">
+            <img src="../../assets/icons/terminal.svg" width="58" height="58" alt="">
+            <p><strong>Pro ty, kdo rádi píšou.</strong> Terminál v barvách MintOS a za ním celý Arch.</p>
+          </article>
+          <article class="find reveal">
+            <img src="../../assets/icons/archives.svg" width="58" height="58" alt="">
+            <p><strong>Rozbalte to bez dramat.</strong> Archivy otevřou zabalené soubory jedním kliknutím.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ PLÁN ============ -->
-    <section class="section section-alt" id="phases" aria-labelledby="phases-title">
+    <!-- ============ ROADMAP ============ -->
+    <section class="section section-alt" style="color: var(--ink);" id="phases" aria-labelledby="phases-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="eyebrow">Plán</p>
-          <h2 class="h2" id="phases-title">Sedm fází k 27.0.</h2>
-          <p class="lede">Každá fáze končí písemnou kontrolou, která běží ve virtuálním stroji. Fáze není hotová, dokud kontrola neprojde.</p>
+          <h2 class="h2" id="phases-title">Čerstvé. Ale ještě nezralé.</h2>
+          <p class="lede">MintOS 27 je alfa. Tohle je cesta k verzi 27.0 v sedmi krocích.</p>
         </header>
 
         <div class="reveal">
           <div class="timeline-scroll">
-            <div class="timeline" id="timeline" role="tablist" aria-label="Fáze MintOS 27">
+            <div class="timeline" id="timeline" role="tablist" aria-label="Kroky k MintOS 27.0">
               <button class="stop" type="button" role="tab" id="stop-0" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
                 <span class="stop-dot">0</span><span class="stop-label">Příprava</span>
               </button>
@@ -136,16 +162,16 @@
                 <span class="stop-dot">1</span><span class="stop-label">Základ Arch</span>
               </button>
               <button class="stop is-current" type="button" role="tab" id="stop-2" aria-controls="phase-panel" aria-selected="true" tabindex="0">
-                <span class="stop-dot">2</span><span class="stop-label">Shell MintDE 6.0</span>
+                <span class="stop-dot">2</span><span class="stop-label">MintDE 6.0</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-3" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
-                <span class="stop-dot">3</span><span class="stop-label">Aplikace MintOS</span>
+                <span class="stop-dot">3</span><span class="stop-label">Aplikace</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-4" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
                 <span class="stop-dot">4</span><span class="stop-label">Vyladění</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-5" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
-                <span class="stop-dot">5</span><span class="stop-label">Instalace a balíčky</span>
+                <span class="stop-dot">5</span><span class="stop-label">Instalace</span>
               </button>
               <button class="stop" type="button" role="tab" id="stop-6" aria-controls="phase-panel" aria-selected="false" tabindex="-1">
                 <span class="stop-dot">6</span><span class="stop-label">Vydání 27.0</span>
@@ -158,125 +184,52 @@
               <p class="kicker" id="phase-kicker">Fáze 2</p>
               <span class="status pill is-current" id="phase-state">Probíhá</span>
             </div>
-            <h3 class="phase-name" id="phase-name">Shell MintDE 6.0</h3>
+            <h3 class="phase-name" id="phase-name">MintDE 6.0</h3>
             <div class="phase-grid">
               <div>
                 <h4>Cíl</h4>
                 <p id="phase-goal"></p>
               </div>
               <div>
-                <h4>Kontrola ukončení</h4>
+                <h4>Hotovo, když</h4>
                 <p id="phase-check"></p>
               </div>
             </div>
             <p class="phase-note" id="phase-note" hidden></p>
           </article>
+
+          <div class="ledger" id="progress">
+            <div>
+              <h3>Dnes už funguje</h3>
+              <ul>
+                <li>První obraz se ve virtuálním stroji spustí až na plochu</li>
+                <li>Hodiny, Počasí a Nastavení, světlé i tmavé</li>
+                <li>Dock, Spotlight, kalendář a oznámení</li>
+                <li>Přihlašovací a zamykací obrazovka</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Ještě musíme ověřit</h3>
+              <ul>
+                <li>Obraz s nejnovějším vzhledem, spuštěný od začátku do konce</li>
+                <li>Skutečný notebook: baterie, jas a Wi-Fi</li>
+                <li>Sklo na skutečné grafické kartě</li>
+                <li>Instalace na disk</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ POSTUP ============ -->
-    <section class="section" id="progress" aria-labelledby="progress-title">
+    <!-- ============ PREVIEW ============ -->
+    <section class="section section-black on-dark" aria-labelledby="try-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Postup</p>
-          <h2 class="h2" id="progress-title">Deník po dnech.</h2>
-          <p class="lede">Datované výsledky z deníku postupu MintOS 27.</p>
+        <header class="section-head reveal" style="margin-bottom: 0;">
+          <h2 class="h2" id="try-title">Ochutnejte.</h2>
+          <p class="lede">První náhled je na cestě. Podívejte se, co k němu budete potřebovat.</p>
+          <div class="cta"><a class="btn btn-primary" href="download/">O náhledu</a></div>
         </header>
-
-        <dl class="specs reveal">
-          <div class="spec-row"><dt><time datetime="2026-12-20">20. prosince 2026</time></dt><dd>Napsán plán, inventář a kostra obrazu. Živé ISO Arch Linux 2026.12.01 je staženo a jeho součet SHA-256 se shoduje s oficiálním.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-20">20. prosince 2026</time></dt><dd>Obraz se sestavuje na GitHub Actions, na nativním Arch. Sestavené ISO se přes UEFI spustí do přihlášení MintOS a systém se hlásí jako MintOS 27.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Přidána klíčenka pro pacman. Balíčky se instalují s ověřenými podpisy a nano se nainstaluje.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Na prvním portu desktopu, který byl ještě tentýž den zrušen: desktop se na obrazu spustí ve virtuálním stroji, foot a Firefox 162 běží v oknech a druhý disk si po restartu udrží nainstalovaný software a domovskou složku.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Panel Displeje je opraven: ukazuje jen aktivní režim. Přepnutí rozlišení nikdy nefungovalo, takže dřívější výsledek byl chybný.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>MintDE 6.0 nahrazuje port: shell v Qt Quick na KWin, podle cílového obrazu. Náhled v CI vykresluje desktop pro srovnání s cílem.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Soubory, Nastavení a Firefox jsou v Docku, Terminál používá barvy MintOS a každé okno má titulkovou lištu MintOS. Ověřeno v CI na virtuálním displeji, jako běžný uživatel.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Lišta menu s názvem a nabídkami aktivní aplikace, Spotlight (Meta+Mezerník) a Launchpad (Meta+A). Dok ukazuje jen nainstalované aplikace. Restartovat, Vypnout a Odhlásit se nejdřív zeptají. Ověřeno ve virtuálním stroji, se soubory nakopírovanými do běžícího obrazu.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Nastavení je uspořádané jako Nastavení GNOME, s volbami hodin v horní liště, automatickým časem a stránkou Klávesnice. Ověřeno ve virtuálním stroji: každá stránka se otevře a volby hodin hned změní horní lištu.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Spouštěcí a přihlašovací obrazovka MintOS. Ověřeno ve virtuálním stroji: obě vypadají jako návrh, špatné heslo se ohlásí a testovací účet se přihlásí do vlastního desktopu.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>První ISO sestavené na Macu se ve virtuálním stroji spustí do spouštěcí obrazovky MintOS a pak do desktopu.</dd></div>
-          <div class="spec-row"><dt><time datetime="2026-12-21">21. prosince 2026</time></dt><dd>Opravy z prvního vnějšího testu: tečky v Docku, menu na pravé tlačítko a přeřazování, Vynutit ukončení pro otevřené aplikace, celá obrazovka, kalendář s oznámeními, menu sítě a v Nastavení rozlišení, rozložení klávesnice a jazyk. Textový editor, Fotky, Dokumenty a další aplikace KDE v barvách MintOS. Přihlašovací a zamykací obrazovka na SDDM. Ověřeno ve virtuálním stroji.</dd></div>
-        </dl>
-        <p class="caption reveal">Ještě neověřeno: obraz s nejnovějšími opravami, VMware s těmito opravami, skutečný hardware a desktop oproti novému návrhu.</p>
-      </div>
-    </section>
-
-    <!-- ============ CO SE MĚNÍ ============ -->
-    <section class="section section-alt" id="changes" aria-labelledby="changes-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Co se mění</p>
-          <h2 class="h2" id="changes-title">Co je nové a co ne.</h2>
-          <p class="lede">Desktop je nový. Arch převezme operační systém pod ním.</p>
-        </header>
-
-        <div class="cards">
-          <article class="card reveal">
-            <h3>Nový desktop</h3>
-            <ul>
-              <li>MintDE 6.0, shell v Qt Quick, spouštěný přes Quickshell</li>
-              <li>KWin spravuje okna s titulkovými lištami MintOS</li>
-              <li>Lišta menu, Spotlight a Launchpad</li>
-              <li>Nastavení, Soubory, Firefox, Terminál a běžné aplikace KDE, v podobě MintOS</li>
-              <li>Další aplikace MintOS v Qt Quick jsou naplánované</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Dodává Arch</h3>
-            <ul>
-              <li>Jádro Linux, jeho ovladače a podpora hardwaru</li>
-              <li>systemd-boot pro start v UEFI</li>
-              <li>NetworkManager pro síť</li>
-              <li>Mesa, libdrm a libinput pro grafiku a vstup</li>
-              <li>SDDM, který ukazuje přihlašovací a zamykací obrazovku MintOS</li>
-              <li>pacman pro balíčky a ext4 na nainstalovaných systémech</li>
-            </ul>
-          </article>
-
-          <article class="card reveal">
-            <h3>Nepřenáší se</h3>
-            <ul>
-              <li>Jádro MintOS 26 a jeho ovladače</li>
-              <li>MintFS a ovladač FAT16</li>
-              <li>Bootloader MintOS</li>
-              <li>Diagnostické stránky hardwaru z MintOS 26</li>
-              <li>Desktop MintDE 2.5 a jeho aplikace, které byly zrušeny</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PRINCIP ============ -->
-    <section class="section section-dark" aria-label="Princip">
-      <div class="wrap">
-        <img class="tagline-banner reveal" src="../../assets/mintos27-tagline.webp" width="2000" height="490" loading="lazy" alt="MintOS 27 s logem MintOS 27. Simple, Lightweight, Modern: jednoduchý, lehký, moderní.">
-        <p class="statement reveal">Arch dělá práci operačního systému. <span class="dim">My máme desktop, aplikace a branding.</span></p>
-      </div>
-    </section>
-
-    <!-- ============ PŘEHLED ============ -->
-    <section class="section" id="specs" aria-labelledby="specs-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Přehled</p>
-          <h2 class="h2" id="specs-title">Plánovaný systém.</h2>
-        </header>
-
-        <dl class="specs reveal">
-          <div class="spec-row"><dt>Základ</dt><dd>Arch Linux se standardním jádrem linux</dd></div>
-          <div class="spec-row"><dt>Zavádění</dt><dd>systemd-boot, pouze UEFI</dd></div>
-          <div class="spec-row"><dt>Desktop</dt><dd>MintDE 6.0, shell v Qt Quick na KWin</dd></div>
-          <div class="spec-row"><dt>Vzhled</dt><dd>Světlý a tmavý režim podle cílového obrazu. Aplikace se přepínají s ním.</dd></div>
-          <div class="spec-row"><dt>Aplikace</dt><dd>Nastavení, Soubory, Firefox, Terminál, Textový editor, Fotky, Dokumenty, Archivy, Snímek obrazovky a Kalkulačka. Další aplikace MintOS jsou naplánované.</dd></div>
-          <div class="spec-row"><dt>Přihlášení</dt><dd>Přihlašovací a zamykací obrazovka MintOS na SDDM. Na živém obrazu přihlásí uživatele mintos klávesa Enter.</dd></div>
-          <div class="spec-row"><dt>Instalátor</dt><dd>archinstall s profilem MintOS</dd></div>
-          <div class="spec-row"><dt>Souborový systém</dt><dd>ext4 na nainstalovaných systémech</dd></div>
-          <div class="spec-row"><dt>Aktualizace</dt><dd>pacman, z balíčkového repozitáře MintOS</dd></div>
-          <div class="spec-row"><dt>Verze</dt><dd>27.0. Kódové označení: Vltava.</dd></div>
-        </dl>
       </div>
     </section>
   </main>
@@ -285,12 +238,12 @@
     <div class="wrap">
       <img class="footer-logo" src="../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive">
       <nav class="footer-links" aria-label="Zápatí">
-        <a href="../index.html">J.A.S. Interactive</a>
+        <a href="../index.html">Domů</a>
+        <a href="../mintos27/">MintOS 27</a>
         <a href="../mintde/">MintDE</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
-        <a href="download/">Náhled MintOS 27</a>
-        <a href="#phases">Plán MintOS 27</a>
-        <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
+        <a href="../mintui/">mintUI</a>
+        <a href="../mintos27/download/">Náhled MintOS 27</a>
+        <a href="https://github.com/thejakubruzicka">GitHub</a>
       </nav>
       <nav class="lang-switch" aria-label="Jazyk">
         <span>Jazyk:</span>
@@ -301,6 +254,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=11"></script>
+  <script src="../../js/main.js?v=12"></script>
 </body>
 </html>

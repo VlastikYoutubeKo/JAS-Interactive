@@ -13,7 +13,7 @@
 
   <link rel="icon" href="../../assets/jas-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="../../assets/jas-icon.png">
-  <link rel="stylesheet" href="../../css/style.css?v=13">
+  <link rel="stylesheet" href="../../css/style.css?v=14">
 </head>
 <body>
   <a class="skip-link" href="#main">Přeskočit na obsah</a>
@@ -21,21 +21,14 @@
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="../index.html" aria-label="Domů: J.A.S. Interactive"><img class="brand-logo" src="../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive"></a>
-      <nav class="nav-links" id="nav-links" aria-label="Hlavní">
-        <a href="#launcher">Launcher</a>
-        <a href="#apps">Aplikace</a>
-        <a href="#look">Vzhled</a>
-        <a href="#status">Stav</a>
-        <a href="#rom">Vlastní ROM</a>
-        <a href="#preview">Beta 1</a>
+      <nav class="pages" aria-label="Stránky">
+        <a href="../mintos27/">MintOS 27</a>
+        <a href="../mintde/">MintDE</a>
+        <a href="../mintui/" aria-current="page">mintUI</a>
+        <a href="../mintos27/download/">Náhled</a>
       </nav>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Otevřít menu">
-        <span></span><span></span>
-      </button>
     </div>
   </header>
-
-  <p class="notice">MintOS 26 se vyřazuje z provozu. <a href="../mintos27/">MintOS 27 je jeho nástupce.</a></p>
 
   <main id="main">
     <!-- ============ HERO ============ -->
@@ -43,12 +36,12 @@
       <div class="wrap">
         <img class="wordmark reveal" src="../../assets/wordmark-mintui-black.png?v=3" width="220" height="57" alt="MintUI">
         <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Pozastaveno &middot; 5.0 beta 1 „Vltava“</p>
-        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">mintUI pro Android.<br><span class="dim">Vzhled MintDE na vašem tabletu.</span></h1>
+        <h1 class="display reveal" id="hero-title" style="margin-top: 22px;">mintUI pro Android.<br><span class="dim">MintDE na dosah prstů.</span></h1>
         <p class="lede reveal">MintDE nemůže běžet na telefonech ani tabletech. mintUI přináší jeho vzhled a pocit na Android jako běžné aplikace, zatím ve třech částech.</p>
         <p class="lede reveal"><strong>Vývoj launcheru je po 5.0 beta 1 pozastaven.</strong> Práce se přesouvá na vlastní ROM pro Android, která tyto aplikace zabuduje přímo do systému.</p>
         <div class="cta reveal">
           <a class="btn btn-primary" href="#launcher">Zobrazit launcher</a>
-          <a class="link-arrow" href="../../mintos27/">Přečíst o MintOS 27</a>
+          <a class="link-arrow" href="../mintos27/">Přečíst o MintOS 27</a>
         </div>
       </div>
 
@@ -221,7 +214,7 @@
             <h3>Názvy vydání</h3>
             <ul>
               <li>Každá hlavní verze dostane název a vlastní tapetu</li>
-              <li>Řada 26.x se jmenuje Vltava</li>
+              <li>mintUI 5.0 beta 1 sdílí název Vltava s MintOS 27</li>
             </ul>
           </article>
         </div>
@@ -231,7 +224,7 @@
     <!-- ============ STAV ============ -->
     <section class="section section-dark" aria-label="Stav">
       <div class="wrap">
-        <p class="statement reveal">Pozastaveno po betě 1. <span class="dim">Dál: vlastní ROM s těmito aplikacemi uvnitř.</span></p>
+        <p class="statement reveal">Z aplikace <span class="dim">celým systémem.</span></p>
       </div>
     </section>
 
@@ -240,7 +233,7 @@
       <div class="wrap">
         <header class="section-head reveal">
           <p class="eyebrow">Co bude dál</p>
-          <h2 class="h2" id="rom-title">Od launcheru k vlastní ROM.</h2>
+          <h2 class="h2" id="rom-title">Launcher nám začal být malý.</h2>
           <p class="lede">Launcher je běžná aplikace. Nemůže ovládat stavový řádek, oznámení, zamykací obrazovku ani systémová nastavení. Vlastní ROM to dokáže, a tak se aplikace mintUI přesouvají přímo do systému.</p>
         </header>
 
@@ -251,7 +244,7 @@
           </article>
           <article class="card reveal">
             <h3>Vlastní ROM</h3>
-            <p>Systém Android s aplikacemi a vzhledem mintUI uvnitř. Zařízení, základ ani název zatím nejsou vybrané.</p>
+            <p>Systém Android s aplikacemi a vzhledem mintUI uvnitř. Víc prozradíme, až bude co ukázat.</p>
           </article>
           <article class="card reveal">
             <h3>Zpětná vazba pořád pomáhá</h3>
@@ -408,10 +401,12 @@
     <div class="wrap">
       <img class="footer-logo" src="../../assets/jas-logo.png?v=1" width="951" height="100" alt="J.A.S. Interactive">
       <nav class="footer-links" aria-label="Zápatí">
-        <a href="../index.html">J.A.S. Interactive</a>
-        <a href="https://thejakubruzicka.github.io/MintOS26/">MintOS 26</a>
+        <a href="../index.html">Domů</a>
         <a href="../mintos27/">MintOS 27</a>
-        <a href="https://github.com/thejakubruzicka/MintOS26">GitHub</a>
+        <a href="../mintde/">MintDE</a>
+        <a href="../mintui/">mintUI</a>
+        <a href="../mintos27/download/">Náhled MintOS 27</a>
+        <a href="https://github.com/thejakubruzicka">GitHub</a>
       </nav>
       <nav class="lang-switch" aria-label="Jazyk">
         <span>Jazyk:</span>
@@ -422,6 +417,6 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=6"></script>
+  <script src="../../js/main.js?v=12"></script>
 </body>
 </html>
