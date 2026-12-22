@@ -64,7 +64,7 @@
       state: 'In progress',
       goal: 'Boot straight into our own desktop.',
       check: 'The image boots into MintDE, the desktop matches the design, and Restart and Shut Down work.',
-      note: 'The first image boots into the desktop in a virtual machine. The new look and glass still need an image of their own.'
+      note: 'It runs in virtual machines and has met its first real laptop. The new look arrives with beta 1.'
     },
     {
       name: 'MintOS apps',
@@ -72,7 +72,7 @@
       state: 'In progress',
       goal: 'Give the desktop apps that feel like one family.',
       check: 'Every app in the Dock opens and does its job, and the top bar shows its menus.',
-      note: 'Settings, Clock and Weather are our own. Text Editor, Photos, Documents, Archives, Screenshot and Calculator are KDE apps in a MintOS skin. Our own calculator is next.'
+      note: 'The Store, Settings, Clock and Weather are our own. Text Editor, Photos, Documents, Archives, Screenshot and Calculator are KDE apps in a MintOS skin. Music and our own calculator are next.'
     },
     {
       name: 'Polish',
@@ -80,15 +80,15 @@
       state: 'In progress',
       goal: 'Glass, Dock dots, light and dark.',
       check: 'The Dock blurs what is behind it. Light and dark switch from Settings.',
-      note: 'All of it runs in a virtual machine. Next comes a real graphics card.'
+      note: 'All of it works. Now the light look, the side panel and the Control Centre are getting their shine for beta 1.'
     },
     {
       name: 'Install',
       current: false,
-      state: 'Planned',
+      state: 'In progress',
       goal: 'Put MintOS on a disk and keep it up to date.',
       check: 'The image installs to an empty virtual disk and boots from it. Updates come from the MintOS repository.',
-      note: 'The first experiments stay on virtual disks.'
+      note: 'Our installer already puts MintOS on a virtual disk. Real disks come once it has earned it.'
     },
     {
       name: 'Release 27.0',
@@ -123,7 +123,7 @@
       state: 'Probíhá',
       goal: 'Nastartovat rovnou do vlastního desktopu.',
       check: 'Obraz se spustí do MintDE, plocha odpovídá návrhu a funguje Restartovat i Vypnout.',
-      note: 'První obraz se ve virtuálním stroji spustí až na plochu. Nový vzhled a sklo na vlastní obraz teprve čekají.'
+      note: 'Běží ve virtuálních strojích a má za sebou první skutečný notebook. Nový vzhled přijde s betou 1.'
     },
     {
       name: 'Aplikace',
@@ -131,7 +131,7 @@
       state: 'Probíhá',
       goal: 'Dát desktopu aplikace, které působí jako jedna rodina.',
       check: 'Každá aplikace v Docku se otevře a dělá, co má. Horní lišta ukazuje její nabídky.',
-      note: 'Nastavení, Hodiny a Počasí jsou naše vlastní. Textový editor, Fotky, Dokumenty, Archivy, Snímek obrazovky a Kalkulačka jsou aplikace KDE v kabátu MintOS. Vlastní kalkulačka je další na řadě.'
+      note: 'Obchod, Nastavení, Hodiny a Počasí jsou naše vlastní. Textový editor, Fotky, Dokumenty, Archivy, Snímek obrazovky a Kalkulačka jsou aplikace KDE v kabátu MintOS. Na řadě je Hudba a vlastní kalkulačka.'
     },
     {
       name: 'Vyladění',
@@ -139,15 +139,15 @@
       state: 'Probíhá',
       goal: 'Sklo, tečky v Docku, světlý a tmavý režim.',
       check: 'Dock rozostří, co je za ním. Světlý a tmavý režim se přepíná v Nastavení.',
-      note: 'Všechno běží ve virtuálním stroji. Teď je na řadě skutečná grafická karta.'
+      note: 'Všechno funguje. Světlý vzhled, boční panel a Ovládací centrum teď ladíme pro betu 1.'
     },
     {
       name: 'Instalace',
       current: false,
-      state: 'V plánu',
+      state: 'Probíhá',
       goal: 'Dostat MintOS na disk a udržovat ho aktuální.',
       check: 'Obraz se nainstaluje na prázdný virtuální disk a naběhne z něj. Aktualizace chodí z repozitáře MintOS.',
-      note: 'První pokusy zůstanou na virtuálních discích.'
+      note: 'Náš instalátor už MintOS na virtuální disk dostane. Na skutečné ho pustíme, až si to zaslouží.'
     },
     {
       name: 'Vydání 27.0',
@@ -337,6 +337,21 @@
       button.addEventListener('click', function () {
         stage.classList.toggle('show-dark', button.value === 'dark');
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b === button)); });
+      });
+    });
+  });
+
+  /* ---------- Weather scenes: each button shows its own picture ---------- */
+
+  document.querySelectorAll('[data-scenes]').forEach(function (group) {
+    var pictures = document.getElementById(group.getAttribute('data-scenes')).children;
+    var buttons = Array.prototype.slice.call(group.querySelectorAll('button'));
+    buttons.forEach(function (button, index) {
+      button.addEventListener('click', function () {
+        buttons.forEach(function (b, i) {
+          b.setAttribute('aria-pressed', String(i === index));
+          pictures[i].classList.toggle('is-on', i === index);
+        });
       });
     });
   });
