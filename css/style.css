@@ -840,7 +840,7 @@ html:not(.js) .reel-bar { display: none; }
   .h2 { font-size: 36px; }
   .finds { grid-template-columns: 1fr; }
   .slide { height: 480px; }
-  .slide img { width: auto; max-width: none; height: 300px; margin: auto 0 0 22px; border-radius: 12px 0 0 0; }
+  .slide img { width: calc(100% - 22px); height: 300px; object-fit: cover; object-position: left top; margin: auto 0 0 22px; border-radius: 12px 0 0 0; }
   .monitor { padding: 6px; border-radius: 16px; margin-top: 48px; }
   .monitor img { border-radius: 11px; }
   .mood .is-dark { inset: 6px; width: calc(100% - 12px); }
