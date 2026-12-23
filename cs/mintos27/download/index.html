@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Náhled MintOS 27 — J.A.S. Interactive</title>
-  <meta name="description" content="První náhled MintOS 27: živý obraz, který běží bez instalace. Co potřebuje a jak ho vyzkoušet.">
+  <title>Stáhnout MintOS 27 beta 1 — J.A.S. Interactive</title>
+  <meta name="description" content="Stáhněte si MintOS 27 beta 1. Spusťte ho z USB disku, nebo ho nainstalujte. Co potřebuje, jak ho vyzkoušet a jeho kontrolní součet.">
   <meta name="theme-color" content="#161617">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/download/">
@@ -24,7 +24,7 @@
         <a href="../../mintos27/">MintOS 27</a>
         <a href="../../mintde/">MintDE</a>
         <a href="../../mintui/">mintUI</a>
-        <a href="../../mintos27/download/" aria-current="page">Náhled</a>
+        <a href="../../mintos27/download/" aria-current="page">Stáhnout</a>
       </nav>
     </div>
   </header>
@@ -34,17 +34,18 @@
     <section class="hero hero-dark on-dark" aria-labelledby="hero-title">
       <div class="wrap">
         <img class="hero-icon reveal" src="../../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="">
-        <p class="hero-name reveal">Náhled MintOS 27</p>
+        <p class="hero-name reveal">MintOS 27 beta 1</p>
         <h1 class="display reveal" id="hero-title">Ochutnejte ho,<br>než dozraje.</h1>
-        <p class="lede reveal">Spusťte ho, porozhlédněte se a zase ho vypněte. Nic se neinstaluje.</p>
+        <p class="lede reveal">Spusťte ho z USB disku a porozhlédněte se. Líbí se vám? Teď si ho můžete i nainstalovat.</p>
         <div class="cta reveal">
-          <span class="btn btn-primary is-disabled" aria-disabled="true">Ke stažení brzy</span>
+          <a class="btn btn-primary" href="https://mintos.lowtech.cz/iso/mintos27-27.0-beta1-2026.12.23-x86_64.iso?v=beta1">Stáhnout betu 1</a>
           <a class="link-arrow" href="#before">Nejdřív si přečtěte</a>
         </div>
+        <p class="caption reveal">Obraz ISO, 2,44 GB, 23. prosince 2026. Pro 64bitová PC s UEFI.</p>
       </div>
       <figure class="reveal">
-        <div class="monitor"><img src="../../../assets/b1-desktop.webp" width="1280" height="800" alt="Plocha MintOS 27: tmavá tyrkysová tapeta se zářícím 27, horní lišta a Dock."></div>
-        <figcaption class="caption">Snímek z testovacího virtuálního stroje.</figcaption>
+        <div class="monitor"><img src="../../../assets/b1-panel-light.webp" width="1280" height="800" alt="MintOS ve světlém režimu: světlá horní lišta i boční panel a Dock s barevnými ikonami."></div>
+        <figcaption class="caption">Vzhled bety 1, snímek z testovacího virtuálního stroje.</figcaption>
       </figure>
     </section>
 
@@ -52,21 +53,21 @@
     <section class="section section-white" id="before" aria-labelledby="before-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <h2 class="h2" id="before-title">Je to alfa. Buďte na ni hodní.</h2>
-          <p class="lede">Něco se pokazí. Od toho náhled je.</p>
+          <h2 class="h2" id="before-title">Je to beta. Buďte na ni hodní.</h2>
+          <p class="lede">Něco se pokazí. Zatím ji nedávejte na svůj jediný počítač.</p>
         </header>
         <div class="cards">
           <article class="card reveal">
-            <h3>Zapomíná</h3>
-            <p>Alfa nemá instalátor, takže co změníte, po vypnutí zmizí. Přinese ho až beta 1.</p>
+            <h3>Zabere celý disk</h3>
+            <p>Instalátor smaže všechno na disku, který vyberete, i Windows. Použijte prázdný disk nebo virtuální stroj a předem zálohujte.</p>
           </article>
           <article class="card reveal">
-            <h3>Bez hesel</h3>
-            <p>Uživatel mintos nemá heslo a smí všechno. Nepřihlašujte se do svých účtů a neukládejte na něj osobní soubory.</p>
+            <h3>Z USB zapomíná</h3>
+            <p>Když MintOS běží z USB disku, změny po vypnutí zmizí. Jeho uživatel nemá heslo, takže se tam nepřihlašujte do svých účtů.</p>
           </article>
           <article class="card reveal">
             <h3>Nejdřív virtuálně</h3>
-            <p>Ve virtuálních strojích je MintOS doma. Skutečný notebook zatím poznal jen jeden, takže ten váš nás může překvapit.</p>
+            <p>Betu 1 jsme zkoušeli ve virtuálních strojích. Skutečný notebook zatím poznala jen alfa, takže ten váš nás může překvapit.</p>
           </article>
         </div>
       </div>
@@ -77,6 +78,7 @@
       <div class="wrap">
         <header class="section-head reveal">
           <h2 class="h2" id="how-title">Čtyři kroky. Jeden Enter.</h2>
+          <p class="lede">Když se jen rozhlížíte, na počítači se nic nezmění. To dělá až instalátor.</p>
         </header>
         <div class="ledger reveal">
           <div>
@@ -91,11 +93,31 @@
           <div>
             <h3>Z USB disku</h3>
             <ol class="steps">
-              <li>Zapište ISO na USB disk, třeba přes balenaEtcher. Disk se tím vymaže</li>
+              <li>Zapište ISO na USB disk s kapacitou aspoň 4 GB, třeba přes balenaEtcher. USB disk se tím vymaže</li>
               <li>Vypněte Secure Boot: obraz není podepsaný</li>
-              <li>Spusťte počítač z USB disku v režimu UEFI</li>
+              <li>Spusťte počítač z USB disku v režimu UEFI. Zůstane obrazovka černá? Spusťte ho znovu a vyberte „safe graphics“</li>
               <li>Na přihlašovací obrazovce stiskněte Enter</li>
             </ol>
+          </div>
+        </div>
+        <div class="ledger reveal" id="install">
+          <div>
+            <h3>Chcete se nastěhovat?</h3>
+            <ol class="steps">
+              <li>Nejdřív zálohujte. Instalátor se otevře sám a najdete ho i v Docku</li>
+              <li>Vyberte jazyk, klávesnici a město</li>
+              <li>Zvolte disk s kapacitou aspoň 20 GB. <strong>Všechno na něm se smaže</strong></li>
+              <li>Vytvořte si účet, zkontrolujte souhrn, nainstalujte a restartujte</li>
+            </ol>
+          </div>
+          <div>
+            <h3>O čem už víme</h3>
+            <ul>
+              <li>Když MintOS běží z USB disku, první aplikace, která ukládá heslo, chce vymyslet nové heslo ke klíčence</li>
+              <li>Na stránce s heslem v instalátoru klikněte na Pokračovat. Enter tam nic neudělá</li>
+              <li>Tisk zatím chybí. Aplikace umějí uložit PDF</li>
+              <li>Novější verze se instaluje znovu a to smaže celý disk</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -108,11 +130,13 @@
           <h2 class="h2" id="download-title">Drobným písmem.</h2>
         </header>
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Stav</dt><dd>Zatím nezveřejněno. Odkaz i kontrolní součet se objeví tady.</dd></div>
-          <div class="spec-row"><dt>Soubor</dt><dd>Obraz ISO, přibližně 2,3 GB</dd></div>
-          <div class="spec-row"><dt>Počítač</dt><dd>64bitový (x86-64) s UEFI. Na počítačích jen s BIOSem se nespustí.</dd></div>
-          <div class="spec-row"><dt>Jazyk</dt><dd>MintOS zatím mluví anglicky</dd></div>
+          <div class="spec-row"><dt>Verze</dt><dd>27.0 beta 1, 23. prosince 2026</dd></div>
+          <div class="spec-row"><dt>Soubor</dt><dd><code class="inline" style="overflow-wrap: anywhere;">mintos27-27.0-beta1-2026.12.23-x86_64.iso</code><br>2,44 GB (2 441 740 288 bajtů)</dd></div>
+          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" style="overflow-wrap: anywhere;">ab19874ffa3912c07195edcd95c9c581c83d602c04555a30de6b16786075a3b3</code></dd></div>
           <div class="spec-row"><dt>Kontrola souboru</dt><dd>Mac a Linux: <code class="inline">shasum -a 256 soubor.iso</code><br>Windows: <code class="inline">certutil -hashfile soubor.iso SHA256</code></dd></div>
+          <div class="spec-row"><dt>Počítač</dt><dd>64bitový (x86-64) s UEFI. Na počítačích jen s BIOSem se nespustí. K instalaci je potřeba disk s kapacitou aspoň 20 GB.</dd></div>
+          <div class="spec-row"><dt>Jazyk</dt><dd>Čeština a angličtina</dd></div>
+          <div class="spec-row"><dt>Všechny buildy</dt><dd><a class="link-arrow" href="https://mintos.lowtech.cz/">mintos.lowtech.cz</a></dd></div>
         </dl>
       </div>
     </section>
@@ -126,7 +150,7 @@
         <a href="../../mintos27/">MintOS 27</a>
         <a href="../../mintde/">MintDE</a>
         <a href="../../mintui/">mintUI</a>
-        <a href="../../mintos27/download/">Náhled MintOS 27</a>
+        <a href="../../mintos27/download/">Stáhnout MintOS 27</a>
         <a href="https://github.com/thejakubruzicka">GitHub</a>
       </nav>
       <nav class="lang-switch" aria-label="Jazyk">
@@ -138,6 +162,6 @@
     </div>
   </footer>
 
-  <script src="../../../js/site-17.js"></script>
+  <script src="../../../js/site-18.js"></script>
 </body>
 </html>

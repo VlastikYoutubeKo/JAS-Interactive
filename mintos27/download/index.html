@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MintOS 27 preview — J.A.S. Interactive</title>
-  <meta name="description" content="The first MintOS 27 preview: a live image that runs without installing. What it needs and how to try it.">
+  <title>Download MintOS 27 beta 1 — J.A.S. Interactive</title>
+  <meta name="description" content="Download MintOS 27 beta 1. Run it from a USB stick or install it. What it needs, how to try it and its checksum.">
   <meta name="theme-color" content="#161617">
 
   <link rel="alternate" hreflang="en" href="https://thejakubruzicka.github.io/JAS-Interactive/mintos27/download/">
@@ -35,7 +35,7 @@
         <a href="../../mintos27/">MintOS 27</a>
         <a href="../../mintde/">MintDE</a>
         <a href="../../mintui/">mintUI</a>
-        <a href="../../mintos27/download/" aria-current="page">Preview</a>
+        <a href="../../mintos27/download/" aria-current="page">Download</a>
       </nav>
     </div>
   </header>
@@ -45,17 +45,18 @@
     <section class="hero hero-dark on-dark" aria-labelledby="hero-title">
       <div class="wrap">
         <img class="hero-icon reveal" src="../../assets/logo-mintos27.png?v=3" width="256" height="256" alt="">
-        <p class="hero-name reveal">MintOS 27 preview</p>
+        <p class="hero-name reveal">MintOS 27 beta 1</p>
         <h1 class="display reveal" id="hero-title">Try it before<br>it’s ripe.</h1>
-        <p class="lede reveal">Start it, look around, shut it down. Nothing gets installed.</p>
+        <p class="lede reveal">Start it from a USB stick and look around. Like it? Now you can install it too.</p>
         <div class="cta reveal">
-          <span class="btn btn-primary is-disabled" aria-disabled="true">Download coming soon</span>
+          <a class="btn btn-primary" href="https://mintos.lowtech.cz/iso/mintos27-27.0-beta1-2026.12.23-x86_64.iso?v=beta1">Download beta 1</a>
           <a class="link-arrow" href="#before">Read this first</a>
         </div>
+        <p class="caption reveal">ISO image, 2.44 GB, 23 December 2026. For 64-bit PCs with UEFI.</p>
       </div>
       <figure class="reveal">
-        <div class="monitor"><img src="../../assets/b1-desktop.webp" width="1280" height="800" alt="The MintOS 27 desktop: a dark teal wallpaper with a glowing 27, the top bar and the Dock."></div>
-        <figcaption class="caption">Captured in a test virtual machine.</figcaption>
+        <div class="monitor"><img src="../../assets/b1-panel-light.webp" width="1280" height="800" alt="MintOS in light mode: a light top bar and side panel, and a Dock with colourful icons."></div>
+        <figcaption class="caption">The look of beta 1, captured in a test virtual machine.</figcaption>
       </figure>
     </section>
 
@@ -63,21 +64,21 @@
     <section class="section section-white" id="before" aria-labelledby="before-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <h2 class="h2" id="before-title">It’s an alpha. Be gentle.</h2>
-          <p class="lede">Things will break. That’s the point of a preview.</p>
+          <h2 class="h2" id="before-title">It’s a beta. Be gentle.</h2>
+          <p class="lede">Things will break. Don’t make it your only computer yet.</p>
         </header>
         <div class="cards">
           <article class="card reveal">
-            <h3>It forgets</h3>
-            <p>The alpha has no installer, so what you change is gone after you shut down. Beta 1 brings one.</p>
+            <h3>It takes the whole disk</h3>
+            <p>The installer erases everything on the disk you choose, Windows included. Use an empty disk or a virtual machine, and back up first.</p>
           </article>
           <article class="card reveal">
-            <h3>No passwords</h3>
-            <p>The user mintos has no password and full rights. Don’t sign in to your accounts or keep personal files on it.</p>
+            <h3>The stick forgets</h3>
+            <p>Run from a stick, MintOS loses your changes when you shut down. Its user has no password, so don’t sign in to your accounts there.</p>
           </article>
           <article class="card reveal">
             <h3>Virtual first</h3>
-            <p>MintOS is at home in virtual machines. It has met only one real laptop so far, so yours may surprise us.</p>
+            <p>We tested beta 1 in virtual machines. Only the alpha has met a real laptop so far, so yours may surprise us.</p>
           </article>
         </div>
       </div>
@@ -88,6 +89,7 @@
       <div class="wrap">
         <header class="section-head reveal">
           <h2 class="h2" id="how-title">Four steps. One Enter.</h2>
+          <p class="lede">Looking around changes nothing on your computer. Only the installer does.</p>
         </header>
         <div class="ledger reveal">
           <div>
@@ -102,11 +104,31 @@
           <div>
             <h3>From a USB stick</h3>
             <ol class="steps">
-              <li>Write the ISO to a stick, for example with balenaEtcher. This erases it</li>
+              <li>Write the ISO to a stick of 4 GB or more, for example with balenaEtcher. This erases the stick</li>
               <li>Turn off Secure Boot: the image isn’t signed</li>
-              <li>Start the computer from the stick, in UEFI mode</li>
+              <li>Start the computer from the stick, in UEFI mode. If the picture stays black, start again and choose “safe graphics”</li>
               <li>Press Enter at the login screen</li>
             </ol>
+          </div>
+        </div>
+        <div class="ledger reveal" id="install">
+          <div>
+            <h3>Moving in?</h3>
+            <ol class="steps">
+              <li>Back up first. The installer opens by itself, and it’s in the Dock too</li>
+              <li>Pick the language, keyboard and city</li>
+              <li>Choose a disk of 20 GB or more. <strong>Everything on it will be erased</strong></li>
+              <li>Create your account, check the summary, install and restart</li>
+            </ol>
+          </div>
+          <div>
+            <h3>What we already know</h3>
+            <ul>
+              <li>Running from a stick, the first app that saves a password asks you to make up a new one for the password store</li>
+              <li>On the installer’s password page, click Continue. Enter does nothing there</li>
+              <li>Printing isn’t there yet. Apps can save a PDF</li>
+              <li>A newer version means installing again, and that erases the disk</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -119,11 +141,13 @@
           <h2 class="h2" id="download-title">The small print.</h2>
         </header>
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Status</dt><dd>Not published yet. The link and its checksum will appear here.</dd></div>
-          <div class="spec-row"><dt>File</dt><dd>An ISO image, about 2.3 GB</dd></div>
-          <div class="spec-row"><dt>Computer</dt><dd>64-bit (x86-64) with UEFI. BIOS-only computers won’t start it.</dd></div>
-          <div class="spec-row"><dt>Language</dt><dd>MintOS speaks English for now</dd></div>
+          <div class="spec-row"><dt>Version</dt><dd>27.0 beta 1, 23 December 2026</dd></div>
+          <div class="spec-row"><dt>File</dt><dd><code class="inline" style="overflow-wrap: anywhere;">mintos27-27.0-beta1-2026.12.23-x86_64.iso</code><br>2.44 GB (2,441,740,288 bytes)</dd></div>
+          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" style="overflow-wrap: anywhere;">ab19874ffa3912c07195edcd95c9c581c83d602c04555a30de6b16786075a3b3</code></dd></div>
           <div class="spec-row"><dt>Check the file</dt><dd>Mac and Linux: <code class="inline">shasum -a 256 file.iso</code><br>Windows: <code class="inline">certutil -hashfile file.iso SHA256</code></dd></div>
+          <div class="spec-row"><dt>Computer</dt><dd>64-bit (x86-64) with UEFI. BIOS-only computers won’t start it. Installing needs a disk of 20 GB or more.</dd></div>
+          <div class="spec-row"><dt>Language</dt><dd>English and Czech</dd></div>
+          <div class="spec-row"><dt>All builds</dt><dd><a class="link-arrow" href="https://mintos.lowtech.cz/">mintos.lowtech.cz</a> (in Czech)</dd></div>
         </dl>
       </div>
     </section>
@@ -137,7 +161,7 @@
         <a href="../../mintos27/">MintOS 27</a>
         <a href="../../mintde/">MintDE</a>
         <a href="../../mintui/">mintUI</a>
-        <a href="../../mintos27/download/">MintOS 27 preview</a>
+        <a href="../../mintos27/download/">Download MintOS 27</a>
         <a href="https://github.com/thejakubruzicka">GitHub</a>
       </nav>
       <nav class="lang-switch" aria-label="Language">
@@ -149,6 +173,6 @@
     </div>
   </footer>
 
-  <script src="../../js/site-17.js"></script>
+  <script src="../../js/site-18.js"></script>
 </body>
 </html>
