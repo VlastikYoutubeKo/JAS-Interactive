@@ -49,10 +49,11 @@
         <h1 class="display reveal" id="hero-title">Try it before<br>it’s ripe.</h1>
         <p class="lede reveal">Start it from a USB stick and look around. Like it? Now you can install it too.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="https://mintos.lowtech.cz/iso/mintos27-27.0-beta1-2026.12.23-x86_64.iso?v=beta1">Download beta 1</a>
+          <a class="btn btn-primary" id="iso-download" href="https://mintos.lowtech.cz/iso/mintos27-27.0-beta1-2026.12.23-x86_64.iso?v=beta1">Download beta 1</a>
+          <a class="link-arrow" id="iso-drive" href="#" hidden>Download from Google Drive</a>
           <a class="link-arrow" href="#before">Read this first</a>
         </div>
-        <p class="caption reveal">ISO image, 2.44 GB, 23 December 2026. For 64-bit PCs with UEFI.</p>
+        <p class="caption reveal" id="iso-caption">ISO image, 2.44 GB, 23 December 2026. For 64-bit PCs with UEFI.</p>
       </div>
       <figure class="reveal">
         <div class="monitor"><img src="../../assets/b1-panel-light.webp" width="1280" height="800" alt="MintOS in light mode: a light top bar and side panel, and a Dock with colourful icons."></div>
@@ -141,9 +142,9 @@
           <h2 class="h2" id="download-title">The small print.</h2>
         </header>
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Version</dt><dd>27.0 beta 1, 23 December 2026</dd></div>
-          <div class="spec-row"><dt>File</dt><dd><code class="inline" style="overflow-wrap: anywhere;">mintos27-27.0-beta1-2026.12.23-x86_64.iso</code><br>2.44 GB (2,441,740,288 bytes)</dd></div>
-          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" style="overflow-wrap: anywhere;">ab19874ffa3912c07195edcd95c9c581c83d602c04555a30de6b16786075a3b3</code></dd></div>
+          <div class="spec-row"><dt>Version</dt><dd id="iso-version">27.0 beta 1, 23 December 2026</dd></div>
+          <div class="spec-row"><dt>File</dt><dd><code class="inline" id="iso-name" style="overflow-wrap: anywhere;">mintos27-27.0-beta1-2026.12.23-x86_64.iso</code><br><span id="iso-size">2.44 GB (2,441,740,288 bytes)</span></dd></div>
+          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" id="iso-sha" style="overflow-wrap: anywhere;">ab19874ffa3912c07195edcd95c9c581c83d602c04555a30de6b16786075a3b3</code></dd></div>
           <div class="spec-row"><dt>Check the file</dt><dd>Mac and Linux: <code class="inline">shasum -a 256 file.iso</code><br>Windows: <code class="inline">certutil -hashfile file.iso SHA256</code></dd></div>
           <div class="spec-row"><dt>Computer</dt><dd>64-bit (x86-64) with UEFI. BIOS-only computers won’t start it. Installing needs a disk of 20 GB or more.</dd></div>
           <div class="spec-row"><dt>Language</dt><dd>English and Czech</dd></div>
@@ -174,5 +175,6 @@
   </footer>
 
   <script src="../../js/site-18.js"></script>
+  <script src="../../js/download-1.js"></script>
 </body>
 </html>

@@ -38,10 +38,11 @@
         <h1 class="display reveal" id="hero-title">Ochutnejte ho,<br>než dozraje.</h1>
         <p class="lede reveal">Spusťte ho z USB disku a porozhlédněte se. Líbí se vám? Teď si ho můžete i nainstalovat.</p>
         <div class="cta reveal">
-          <a class="btn btn-primary" href="https://mintos.lowtech.cz/iso/mintos27-27.0-beta1-2026.12.23-x86_64.iso?v=beta1">Stáhnout betu 1</a>
+          <a class="btn btn-primary" id="iso-download" href="https://mintos.lowtech.cz/iso/mintos27-27.0-beta1-2026.12.23-x86_64.iso?v=beta1">Stáhnout betu 1</a>
+          <a class="link-arrow" id="iso-drive" href="#" hidden>Stáhnout z Google Drive</a>
           <a class="link-arrow" href="#before">Nejdřív si přečtěte</a>
         </div>
-        <p class="caption reveal">Obraz ISO, 2,44 GB, 23. prosince 2026. Pro 64bitová PC s UEFI.</p>
+        <p class="caption reveal" id="iso-caption">Obraz ISO, 2,44 GB, 23. prosince 2026. Pro 64bitová PC s UEFI.</p>
       </div>
       <figure class="reveal">
         <div class="monitor"><img src="../../../assets/b1-panel-light.webp" width="1280" height="800" alt="MintOS ve světlém režimu: světlá horní lišta i boční panel a Dock s barevnými ikonami."></div>
@@ -130,9 +131,9 @@
           <h2 class="h2" id="download-title">Drobným písmem.</h2>
         </header>
         <dl class="specs reveal">
-          <div class="spec-row"><dt>Verze</dt><dd>27.0 beta 1, 23. prosince 2026</dd></div>
-          <div class="spec-row"><dt>Soubor</dt><dd><code class="inline" style="overflow-wrap: anywhere;">mintos27-27.0-beta1-2026.12.23-x86_64.iso</code><br>2,44 GB (2 441 740 288 bajtů)</dd></div>
-          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" style="overflow-wrap: anywhere;">ab19874ffa3912c07195edcd95c9c581c83d602c04555a30de6b16786075a3b3</code></dd></div>
+          <div class="spec-row"><dt>Verze</dt><dd id="iso-version">27.0 beta 1, 23. prosince 2026</dd></div>
+          <div class="spec-row"><dt>Soubor</dt><dd><code class="inline" id="iso-name" style="overflow-wrap: anywhere;">mintos27-27.0-beta1-2026.12.23-x86_64.iso</code><br><span id="iso-size">2,44 GB (2 441 740 288 bajtů)</span></dd></div>
+          <div class="spec-row"><dt>SHA-256</dt><dd><code class="inline" id="iso-sha" style="overflow-wrap: anywhere;">ab19874ffa3912c07195edcd95c9c581c83d602c04555a30de6b16786075a3b3</code></dd></div>
           <div class="spec-row"><dt>Kontrola souboru</dt><dd>Mac a Linux: <code class="inline">shasum -a 256 soubor.iso</code><br>Windows: <code class="inline">certutil -hashfile soubor.iso SHA256</code></dd></div>
           <div class="spec-row"><dt>Počítač</dt><dd>64bitový (x86-64) s UEFI. Na počítačích jen s BIOSem se nespustí. K instalaci je potřeba disk s kapacitou aspoň 20 GB.</dd></div>
           <div class="spec-row"><dt>Jazyk</dt><dd>Čeština a angličtina</dd></div>
@@ -163,5 +164,6 @@
   </footer>
 
   <script src="../../../js/site-18.js"></script>
+  <script src="../../../js/download-1.js"></script>
 </body>
 </html>
